@@ -258,7 +258,7 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | Labiodental | — | — | — | — | — | — | f[f] | v[v] | — | — |
 | Apical dental | — | — | — | z[ts] | c[tsʰ] | zz[dz] | s[s] | — | — | — |
 | Apical alveolar | d[t] | t[tʰ] | dd[d] | — | — | — | — | — | n[n] | l[l] |
-| Blade | — | — | — | — | — | — | — | — | — | — |
+| Blade | — | — | — | zh[tʃ] | ch[tʃʰ] | — | — | — | — | — |
 | Retroflex | — | — | — | zh[tʂ] | ch[tʂʰ] | zzr[dʐ] | sh[ʂ] | r[ʐ] | n[ɳ] | — |
 | Palatal | — | — | — | j[tɕ] | q[tɕʰ] | jj[dʑ] | x[ɕ] | — | n[ȵ] | — |
 | Palatal central | — | — | — | — | — | — | — | — | — | — |
@@ -733,12 +733,13 @@ The contributor also reports alternative literature notations of 213 for yang le
 | Blade | — | — | — | tr[tʃ] | trh[tʃʰ] | dr[dʒ] | sr[ʃ] | zr[ʒ] | — | — | — | — | — | — |
 | Retroflex | tr[ʈ] | — | dr[ɖ] | tr[tʂ] | trh[tʂʰ] | dr[dʐ] | sr[ʂ] | zr[ʐ] | — | — | — | nr[ɳ] | — | r[ɻ] |
 | Palatal | tj[ȶ] | tjh[ȶʰ] | dj[ȡ] | c[tɕ] | ch[tɕʰ] | dzj[dʑ] | x[ɕ] | zj[ʑ] | — | — | — | nj[ȵ] | — | — |
-| Palatal central | kj[c] | khj[cʰ] | gj[ɟ] | — | — | — | — | — | — | — | — | gn[ɲ] | — | — |
+| Palatal central | k[c] | kh[cʰ] | gj[ɟ] | — | — | — | — | — | — | — | — | gn[ɲ] | — | — |
 | Velar | k[k] | kh[kʰ] | g[ɡ] | — | — | — | h[x] | gh[ɣ] | — | — | — | ng[ŋ] | — | — |
 | Glottal | -h[ʔ] | — | — | — | — | — | h[h] | gh[ɦ] | — | — | — | — | — | — |
 
 - Breathy voiced consonants add `h` after the consonant; both `[ɦ]` and `[ɡʰ]` are written `gh`.
 - When an initial ends in `-j`, the `-i-` medial is omitted.
+- `[c]` and `[cʰ]` are conditional variants of `[k]` and `[kʰ]`; in the second scheme they are written `k` and `kh`. `[ɟ]` and `[ɲ]` remain `gj` and `gn`.
 
 #### Finals
 
