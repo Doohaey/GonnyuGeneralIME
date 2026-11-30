@@ -19,10 +19,10 @@ status = "active"
 path = "regions/fungcen/region.toml"
 
 [[regions]]
-id = "tiqien"
+id = "diqien"
 name_zh = "黎川"
 status = "active"
-path = "regions/tiqien/region.toml"
+path = "regions/diqien/region.toml"
 
 [[regions]]
 id = "sinyi"

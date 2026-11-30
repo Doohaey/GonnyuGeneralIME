@@ -181,7 +181,7 @@ fn whole_syllable_en_matches_ng_in_every_region() {
         "singzi",
         "sinyi",
         "songau",
-        "tiqien",
+        "diqien",
         "xyucuenn",
         "yikyan-henfeng",
     ] {

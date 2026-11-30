@@ -25,7 +25,7 @@ common	onset	zr	zzr			syllable-initial	false	true	primary			none
 common	rime	yueng	yuen			syllable-final	false	true	primary			none
 fungcen	coda		t		八	syllable-final	false	true	fallback			none
 common	rime	ve	yuek			syllable-final	false	true	fallback	jve,nve,qve,xve	普通 e／ir／er→e 级联组合兼容；只接声母	none
-tiqien	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+diqien	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
 xyucuenn	rime	ien	iênn			syllable-final	false	false	primary		鼻化韵普通 e 输入兼容 ê 拼写	none
 common	rime	suon	son		算	syllable-final	false	true	primary			none
 common	rime	wui	wi	ui	为	anywhere	false	true	primary	wui	零声母 wui 旧写兼容 ui 的转写形式，可接续匹配入声韵尾	none
@@ -62,7 +62,7 @@ common	rime	e	et			syllable-final	false	true	fallback	be,ce,fe,gue,jyue,kue,le,n
 common	rime	cuon	con			syllable-final	false	false	primary	cuon	整音节 cuon→con	none
 xyucuenn	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
 common	rime	ou	eu	ɛu	后	syllable-final	false	false	primary	cou,dou,fou,gou,hou,jou,kou,lou,mou,ngou,pou,sou,tou,you,zou	普通话 ou 输入兼容规范 eu	none
-tiqien	coda		p			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+diqien	coda		p			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
 xyucuenn	rime	yuin	yuinn			syllable-final	false	false	primary		遂川鼻化韵可由单 n 韵尾输入匹配 nn 规范写法	none
 common	rime	ii	ï	ɿ	丝	anywhere	false	true	primary		ii 精确输入 ï	none
 xyucuenn	rime	uan	uann			syllable-final	false	false	primary		遂川鼻化韵可由单 n 韵尾输入匹配 nn 规范写法	none
@@ -92,7 +92,7 @@ common	rime	eu	ieu	iɛu	够	syllable-final	false	true	secondary	ng,g,k	g/k/ng �
 common	rime	ou	êu	ɛu	后	syllable-final	false	false	primary	cou,dou,fou,gou,hou,jou,kou,lou,mou,ngou,pou,sou,tou,you,zou	普通话 ou 输入兼容带帽 ê 形式	none
 lancong	coda		k		学	syllable-final	false	true	fallback		入声尾：输入不带尾可模糊匹配带 k 形式（lok）	none
 fungcen	coda	t	p			syllable-final	true	true	secondary			none
-tiqien	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+diqien	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 sinyi	coda		k			syllable-final	false	true	fallback			none
 common	onset	z	zz			syllable-initial	false	true	primary			none
 fungcen	coda		k		插	syllable-final	false	true	fallback			none

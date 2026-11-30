@@ -144,7 +144,7 @@ def test_entering_tone_rules_are_scoped_to_lancong_and_fungcen() -> None:
 
 
 def test_all_regional_entering_codas_preserve_omission_and_interchange() -> None:
-    for region, codas in (("lancong", "tk"), ("fungcen", "tpk"), ("tiqien", "pk"),
+    for region, codas in (("lancong", "tk"), ("fungcen", "tpk"), ("diqien", "pk"),
                           ("sinyi", "tk"), ("songau", "tk"), ("seusong", ""), ("fenni", "")):
         rules = load_rules(RULES_PATH, region)
         expected = {"bae" + coda for coda in codas}
@@ -395,7 +395,7 @@ def test_plain_e_combinations_are_common_terminal_and_preserve_tiers() -> None:
 
 def test_yun_to_yung_compatibility_is_yikyan_only_and_one_way() -> None:
     regions = [None, "fenni", "fungcen", "jingon", "jisuibaedu", "lancong",
-               "seusong", "sinyi", "songau", "tiqien", "xyucuenn", "yikyan-henfeng"]
+               "seusong", "sinyi", "songau", "diqien", "xyucuenn", "yikyan-henfeng"]
     for region in regions:
         rules = load_rules(RULES_PATH, region)
         for source, target in (("yun2", "yung"), ("jyun1", "jyung"),

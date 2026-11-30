@@ -4,7 +4,7 @@
 
 > A digital writing system rooted in the Gon(Gan)–Poyang region.
 
-Currently supports: **Lancong (Nanchang), Fenni (Fenyi), Fungcen (Fengcheng), Tiqien (Lichuan), Sinyi (Xinyu City), Songau (Shanggao), Seusong (Susong), Jingon (Ji'an), Yikyan-Henfeng (Yiyang and Hengfeng), Jisuibaedu (Jishuibadou), Xyucuênn (Suichuan), Singzï (Xingzi), and Goungon (Goungon)**. Contributions are welcome for additional localities and additions to existing regional dictionaries.
+Currently supports: **Lancong (Nanchang), Fenni (Fenyi), Fungcen (Fengcheng), Diqien (Lichuan), Sinyi (Xinyu City), Songau (Shanggao), Seusong (Susong), Jingon (Ji'an), Yikyan-Henfeng (Yiyang and Hengfeng), Jisuibaedu (Jishuibadou), Xyucuênn (Suichuan), Singzï (Xingzi), and Goungon (Goungon)**. Contributions are welcome for additional localities and additions to existing regional dictionaries.
 
 [![Contribute · Contribution guide (Chinese)](https://img.shields.io/badge/Contribute-Guide%20%28Chinese%29-006d77?style=for-the-badge&logo=github&logoColor=white)](CONTRIBUTION.md)
 
@@ -62,7 +62,7 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
       - [Tones](#tones)
         - [Lancong (Nanchang)](#lancong-nanchang)
         - [Fungcen (Fengcheng)](#fungcen-fengcheng)
-        - [Tiqien (Lichuan)](#tiqien-lichuan)
+        - [Diqien (Lichuan)](#diqien-lichuan)
         - [Sinyi (Xinyu City)](#sinyi-xinyu-city)
         - [Songau (Shanggao)](#songau-shanggao)
         - [Seusong (Susong)](#seusong-susong)
@@ -99,7 +99,7 @@ Beyond the dictionaries themselves, the input method currently provides:
 - Cross-references between common Mandarin words and local Gon(Gan) vocabulary. When either side is found, the corresponding expression is also offered as a candidate.
 - Compatible input and clear annotation for literary and colloquial readings, newer and older readings, and other alternate pronunciations.
 
-The project currently maintains 13 regional dictionaries: urban Lancong (Nanchang), Fenni (Fenyi County in Xinyu), Fungcen, Tiqien (Lichuan), Sinyi (Xinyu City), Songau (Shanggao), Seusong (Susong), Jingon (Jian City), Yikyan-Henfeng (Yiyang-Hengfeng), Jisuibaedu (Jishuibadou), Xyucuênn (Suichuan), Singzï (Xingzi), and Goungon (Goungon). We hope to expand substantially to other localities as well. Contributions to add and correct dictionary entries are welcome.
+The project currently maintains 13 regional dictionaries: urban Lancong (Nanchang), Fenni (Fenyi County in Xinyu), Fungcen, Diqien (Lichuan), Sinyi (Xinyu City), Songau (Shanggao), Seusong (Susong), Jingon (Jian City), Yikyan-Henfeng (Yiyang-Hengfeng), Jisuibaedu (Jishuibadou), Xyucuênn (Suichuan), Singzï (Xingzi), and Goungon (Goungon). We hope to expand substantially to other localities as well. Contributions to add and correct dictionary entries are welcome.
 
 ## See Gan in action
 
@@ -265,7 +265,7 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | Velar | g[k] | k[kʰ] | gg[ɡ] | — | — | — | h[x] | — | ng[ŋ] | — |
 | Glottal | — | — | — | — | — | — | h[h] | — | — | — |
 
-| gon-pin | Lancong IPA | Fungcen IPA | Tiqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
+| gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
 | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | ∅ | [] or [ʔ] | [] | [] | [] | [] | [] | [] | [] | [] | [] | [] | [] | — | Zero initial, with [ʔ] as a special case. |
 | b | [p] | [p] | [p] | [p] | [p] | [p] | [p] | [p] | [p] | [p] | [p] | [p] |  |  |
@@ -345,7 +345,7 @@ Checked-tone codas follow these spelling and input rules.
 
 ##### Open finals
 
-| gon-pin | Lancong IPA | Fungcen IPA | Tiqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
+| gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
 | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | ae | - | [æ] | - | - | [æ] | [æ] | - | - | [æ] | [æ] | - | - | — |  |
 | a | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | — |  |
@@ -404,7 +404,7 @@ Checked-tone codas follow these spelling and input rules.
 
 With no initial consonant, namely i-initial (excluding ï): prepend y when i is the only vowel; otherwise i becomes y. iu is written yiu (+ entering-tone coda), to distinguish it from yu.
 
-| gon-pin | Lancong IPA | Fungcen IPA | Tiqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
+| gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
 | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | i* | [ɿ] or [i] | [i] | [ɿ] or [i] | [ɿ] or [i] | [i] | [ʅ] or [ɿ] or [i] | [ɿ] or [i] | [ɿ] or [i] | [ɿ] or [i] | [ɿ] or [i] | [ʅ] or [ɿ] or [i] | [i] | ii (→ ï) |  |
 | iae | - | - | - | - | [iæ] | - | - | - | - | [iæ] | - | - |  |  |
@@ -457,7 +457,7 @@ With no initial consonant, namely i-initial (excluding ï): prepend y when i is 
 
 With no initial consonant, namely u-initial: prepend w when u is the only vowel; otherwise u becomes w. u followed by the central vowel [ɘ~ə] is written wu, with the central vowel not written separately.
 
-| gon-pin | Lancong IPA | Fungcen IPA | Tiqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
+| gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
 | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | u* | [u] | [u] | [u] | [u] | [u] | [u] | [u] | [u] | [u] | [u] | [u] | [u] | - |  |
 | uae | - | - | - | - | - | [uæ] | - | - | [uæ] | - | - | - |  |  |
@@ -506,7 +506,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 
 `yu` is used throughout for [y] and [ʯ].
 
-| gon-pin | Lancong IPA | Fungcen IPA | Tiqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
+| gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
 | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | yu | [y] | [y] | [y] | [y] | - | [ʯ] | [y] | [y] | [y] | [y] | - | - | v (after an initial only), u (after an initial only, never immediately after y) |  |
 | yuae | - | - | - | - | - | [ʯæ] | - | - | - | - | - | - | — |  |
@@ -536,7 +536,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 
 ##### Syllabic laterals and nasals
 
-| gon-pin | Lancong IPA | Fungcen IPA | Tiqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
+| gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Accepted alternative input | Notes |
 | --- | --- | --- | --- | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | m | [m̩] | [m̩] | [m̩] | [m̩] | [m̩] | [m̩] | [m̩] | [m̩] | [m̩] | - | [m̩] | [m̩] | — |  |
 | n | [n̩] | - | - | [n̩] | - | [n̩] | - | [n̩] | - | - | [n̩] | [n̩] | — |  |
@@ -574,9 +574,9 @@ The Fungcen (Fengcheng) dictionary uses six tone markers:
 | 5 | yin checked | 1 |
 | 6 | yang checked | 5 |
 
-##### Tiqien (Lichuan)
+##### Diqien (Lichuan)
 
-The Tiqien (Lichuan) dictionary uses the following tone markers:
+The Diqien (Lichuan) dictionary uses the following tone markers:
 
 | Marker | Tone category | Pitch value |
 | --- | --- | --- |
