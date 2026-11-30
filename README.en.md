@@ -739,7 +739,6 @@ The contributor also reports alternative literature notations of 213 for yang le
 
 - Breathy voiced consonants add `h` after the consonant; both `[ɦ]` and `[ɡʰ]` are written `gh`.
 - When an initial ends in `-j`, the `-i-` medial is omitted.
-- `[c]` and `[cʰ]` are conditional variants of `[k]` and `[kʰ]`; in the second scheme they are written `k` and `kh`. `[ɟ]` and `[ɲ]` remain `gj` and `gn`.
 
 #### Finals
 
