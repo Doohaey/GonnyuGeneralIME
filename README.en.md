@@ -733,7 +733,7 @@ The contributor also reports alternative literature notations of 213 for yang le
 | Blade | — | — | — | tr[tʃ] | trh[tʃʰ] | dr[dʒ] | sr[ʃ] | zr[ʒ] | — | — | — | — | — | — |
 | Retroflex | tr[ʈ] | — | dr[ɖ] | tr[tʂ] | trh[tʂʰ] | dr[dʐ] | sr[ʂ] | zr[ʐ] | — | — | — | nr[ɳ] | — | r[ɻ] |
 | Palatal | tj[ȶ] | tjh[ȶʰ] | dj[ȡ] | c[tɕ] | ch[tɕʰ] | dzj[dʑ] | x[ɕ] | zj[ʑ] | — | — | — | nj[ȵ] | — | — |
-| Palatal central | k[c] | kh[cʰ] | gj[ɟ] | — | — | — | — | — | — | — | — | gn[ɲ] | — | — |
+| Palatal central | k[c] | kh[cʰ] | g[ɟ] | — | — | — | — | — | — | — | — | gn[ɲ] | — | — |
 | Velar | k[k] | kh[kʰ] | g[ɡ] | — | — | — | h[x] | gh[ɣ] | — | — | — | ng[ŋ] | — | — |
 | Glottal | -h[ʔ] | — | — | — | — | — | h[h] | gh[ɦ] | — | — | — | — | — | — |
 
