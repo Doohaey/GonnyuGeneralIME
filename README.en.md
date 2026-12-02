@@ -259,7 +259,7 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | Apical dental | — | — | — | z[ts] | c[tsʰ] | zz[dz] | s[s] | — | — | — |
 | Apical alveolar | d[t] | t[tʰ] | dd[d] | — | — | — | — | — | n[n] | l[l] |
 | Blade | — | — | — | zh[tʃ] | ch[tʃʰ] | — | — | — | — | — |
-| Retroflex | — | — | — | zh[tʂ] | ch[tʂʰ] | zzr[dʐ] | sh[ʂ] | r[ʐ] | n[ɳ] | — |
+| Retroflex | — | — | — | zh[tʂ] | ch[tʂʰ] | zzh[dʐ] | sh[ʂ] | r[ʐ] | n[ɳ] | — |
 | Palatal | — | — | — | j[tɕ] | q[tɕʰ] | jj[dʑ] | x[ɕ] | — | n[ȵ] | — |
 | Palatal central | — | — | — | — | — | — | — | — | — | — |
 | Velar | g[k] | k[kʰ] | gg[ɡ] | — | — | — | h[x] | — | ng[ŋ] | — |
@@ -296,7 +296,7 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | gg | - | - | - | - | - | - | - | - | - | - | [ɡ] | - | g (one-way) |  |
 | jj | - | - | - | - | - | - | - | - | - | - | [dʑ] | - | j (one-way) |  |
 | zz | - | - | - | - | - | - | - | - | - | - | [dz] | - | z (one-way) |  |
-| zzr | - | - | - | - | - | - | - | - | - | - | [dʐ] | - | zr, zh, zzh (one-way) |  |
+| zzh | - | - | - | - | - | - | - | - | - | - | [dʐ] | - | zr, zh (one-way) |  |
 
 #### Finals
 

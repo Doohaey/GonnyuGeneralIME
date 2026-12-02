@@ -522,9 +522,9 @@
           "match": [
             "common",
             "zr",
-            "zzr"
+            "zzh"
           ],
-          "intent": "浊声母 zzr 接受 zr 输入",
+          "intent": "浊声母 zzh 接受 zr 输入",
           "origin": {
             "kind": "explicit"
           }
@@ -534,21 +534,9 @@
           "match": [
             "common",
             "zh",
-            "zzr"
+            "zzh"
           ],
-          "intent": "浊声母 zzr 接受 zh 输入",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
-          "id": "F176",
-          "match": [
-            "common",
-            "zzh",
-            "zzr"
-          ],
-          "intent": "浊声母 zzr 接受 zzh 输入",
+          "intent": "浊声母 zzh 接受 zh 输入",
           "origin": {
             "kind": "explicit"
           }
