@@ -9979,8 +9979,8 @@
 咂	tsat7	zat6	za1	赣			5626		
 咅	tʰɛu3	têu3	pou3	赣			4383		
 咇	pit7	bit6	bie2	赣			5873		
-咈	fɨt8	fet7	fu2	赣			5561		
-咈	fuʔ8	fuk7	fu2	赣			5112		
+咈	fɨt8	fet7	fu2	赣			5561		本1
+咈	fuʔ8	fuk7	fu2	赣			5112		又1
 咉	ŋɔŋ1	ngong1	yang1	赣			5489		
 咉	ŋɔŋ3	ngong3	yang1	赣			5462		
 咊	fo5	fo4	he2	赣			5961		
@@ -10909,7 +10909,7 @@
 幂	mit7	mit6	mi4	赣			4335		
 幋	pʰon2	pon2	pan2	赣			5403		
 幍	tʰau1	tau1	tao1	赣			4610		
-幎	mit7	mit6	mi4	赣	用布蒙住	yong4 bu4 meng2 zhu4	105749		
+幎	mit7	mit6	mi4	赣	用布蒙住	yong4 bu4 meng2 zhu4	139942		
 幏	ka1	ga1	jia4	赣			5038		
 幏	ka5	ga4	jia4	赣			4312		
 幐	tʰɛn2	tên2	teng2	赣			4426		
@@ -11258,7 +11258,7 @@
 憼	tɕin3	jin3	jing3	赣			4391		
 憼	tɕiɔŋ3	jiong3	jing3	赣			4757		
 憽	suŋ1	sung1	song1	赣			4729		
-憿	tɕiaʔ7	jiak6	jiao3	赣	机灵	ji1 ling2	4627		
+憿	tɕiaʔ7	jiak6	jiao3	赣	机灵	ji1 ling2	139942		
 懁	tɕyon5	jyuon4	xuan1	赣			4427		
 懃	tɕʰin2	qin2	qin2	赣			4583		
 懄	tɕʰin2	qin2	qin2	赣			4740		
@@ -12496,7 +12496,7 @@
 渨	ui1	wi1	wei1	赣			5771		
 渰	iɛn3	yên3	yan3	赣			4987		
 渱	fuŋ5	fung4	hong2	赣			4184		
-渳	mit7	mit6	mi3	赣	小口喝	xiao3 kou3 he1	219375		
+渳	mit7	mit6	mi3	赣	小口喝/抿	xiao3 kou3 he1/min3	139942		
 渶	in1	yin1	ying1	赣			5147		
 渷	yon3	yuon3	yan3	赣			4122		
 渹	fɨn1	fen1	hong1	赣			4949		
@@ -22442,7 +22442,7 @@
 𪵱	li6	li5	𪵱5	赣			1724		
 𪶒	lo5	lo4	𪶒5	赣			1027		
 𪷍	tɕʰin6	qin5	𪷍5	赣			1403		
-𪷽	tsan5	zan4	zan4	赣	溅	jian4	158200		
+𪷽	tsan5	zan4	zan4	赣	溅	jian4	139942		
 𪸕	ɕi5	xi4	𪸕5	赣			1922		
 𪸩	fɨn5	fen4	𪸩5	赣			1570		
 𪹀	it7	yit6	𪹀5	赣			1993		
@@ -24002,7 +24002,7 @@
 黄	uɔŋ5	wong4	huang2	白			320000		
 黄	fɔŋ5	fong4	huang2	文			320000		
 鼎	tin3	din3	ding3	文			120000		
-舐	sɿ6	sï5	shi4	文	舔	tian3	100000		
+舐	sɿ6	sï5	shi4	文	舔	tian3	139942		
 微	mi1	mi1	wei1	白			100000		
 㸏	mi5	mi4	mi2	文			100000		
 腿	tʰi3	ti3	tui3	白			125000		
@@ -24014,7 +24014,7 @@
 挫	tso1	zo1	cuo4	白			130516		
 挫	tsʰo3	co3	cuo4	文			125000		
 挤	tse1	zê1	ji3	白			100000		
-舐	se1	sê1	shi4	白	舔	tian3	100000		
+舐	se1	sê1	shi4	白	舔	tian3	139942		
 披	pʰie3	piê3	pi1	白			100000		
 㸏	mie5	miê4	mi2	白			100000		
 㰦	tɕʰie1	qiê1	qu4	白			100000		
@@ -24123,7 +24123,7 @@
 乐	ŋɔʔ7	ngok6	le4	白			180000		
 箬	ȵiɔʔ7	niok6	ruo4	白			100000		
 乐	iɔʔ7	yok6	le4	文			160000		
-伏	pʰuʔ8	puk7	fu2	白	趴	pa1	120000		
+伏	pʰuʔ8	puk7	fu2	白	趴	pa1	139942		
 伏	fuʔ8	fuk7	fu2	文			120000		
 声	sɨn1	sen1	sheng1	文			370000		
 玩	ŋon6	ngon5	wan2	白			370000		
@@ -24231,3 +24231,6 @@
 趴	pʰa1	pa1	pa1	官			120000		
 踢	tʰit7	tit6	ti1	官			100000		
 踹	ton5	don4	chuai4	官			177631		
+抿	min3	min3	min3	官			139942		
+溜	liu1	liu1	liu1	官			139942		
+舔	tʰiɛn3	tiên3	tian3	官			139942		
