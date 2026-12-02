@@ -892,7 +892,8 @@ def build(region: str, output: Path, display_name: str = "short") -> dict[str, i
                  for name in ("chars", "words", "gan_chars", "gan_words")
                  if config["language"].get(name))
     paths.append((region_dir / config["phonology"]["fuzzy_map"]).resolve())
-    key = build_cache.fingerprint(ROOT, paths, display_name)
+    options = f"{VERSION}:{display_name}"
+    key = build_cache.fingerprint(ROOT, paths, options)
     stamp = output / f".gannyu-cache-{region}.json"
     cached = build_cache.load(stamp, output, key)
     if (
@@ -952,7 +953,7 @@ def build(region: str, output: Path, display_name: str = "short") -> dict[str, i
                   or path.name.startswith(f"konny_{region}.")
                   or path.name.startswith(f"konny_{region}_")
                   or path.name in LUA_NAMES or path.name == "LICENSE")]
-    if build_cache.fingerprint(ROOT, paths, display_name) != key:
+    if build_cache.fingerprint(ROOT, paths, options) != key:
         raise RuntimeError(f"[{region}] source changed during generation")
     build_cache.save(stamp, output, key, files, counts)
     return counts
