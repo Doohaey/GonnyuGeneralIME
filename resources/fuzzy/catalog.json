@@ -1401,6 +1401,84 @@
             "kind": "generated",
             "basis": "regional_entering_codas"
           }
+        },
+        {
+          "id": "F321",
+          "match": [
+            "ciangngondengnien",
+            "",
+            "k"
+          ],
+          "intent": "省略入声 k 尾的输入匹配带尾形式",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F322",
+          "match": [
+            "ciangngondengnien",
+            "",
+            "p"
+          ],
+          "intent": "省略入声 p 尾的输入匹配带尾形式",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F323",
+          "match": [
+            "ciangngondengnien",
+            "",
+            "t"
+          ],
+          "intent": "省略入声 t 尾的输入匹配带尾形式",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F324",
+          "match": [
+            "ciangngondengnien",
+            "k",
+            "p"
+          ],
+          "intent": "入声 k/p 尾互兼容",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F325",
+          "match": [
+            "ciangngondengnien",
+            "k",
+            "t"
+          ],
+          "intent": "入声 k/t 尾互兼容",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F326",
+          "match": [
+            "ciangngondengnien",
+            "p",
+            "t"
+          ],
+          "intent": "入声 p/t 尾互兼容",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
         }
       ]
     },

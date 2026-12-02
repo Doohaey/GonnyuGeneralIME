@@ -1,0 +1,156 @@
+[region]
+id = "ciangngondengnien"
+name_zh = "靖安中源"
+status = "active"
+
+[tone_classes]
+1 = { name = "阴平", value = "42" }
+2 = { name = "阳平", value = "13" }
+3 = { name = "上声", value = "35" }
+4 = { name = "阴去", value = "44" }
+5 = { name = "阳去", value = "22" }
+6 = { name = "阴入", value = "5" }
+7 = { name = "阳入", value = "2" }
+
+[ipa_tone_map]
+1 = 1
+2 = 2
+3 = 3
+4 = 4
+5 = 5
+6 = 6
+7 = 7
+
+[ipa_initial_map]
+"f" = "f"
+"h" = "h"
+"k" = "g"
+"kʰ" = "k"
+"l" = "l"
+"m" = "m"
+"n" = "n"
+"p" = "b"
+"pʰ" = "p"
+"s" = "s"
+"t" = "d"
+"ts" = "z"
+"tsʰ" = "c"
+"tɕ" = "j"
+"tɕʰ" = "q"
+"tʂ" = "zh"
+"tʂʰ" = "ch"
+"tʃ" = "zh"
+"tʃʰ" = "ch"
+"tʰ" = "t"
+"tθ" = "tsl"
+"v" = "v"
+"x" = "h"
+"ŋ" = "ng"
+"ȵ" = "n"
+"ɕ" = "x"
+"ɳ" = "n"
+"ɸ" = "f"
+"ɻ" = "r"
+"ʂ" = "sh"
+"ʃ" = "sh"
+"ʈʂ" = "zh"
+"ʈʂʰ" = "ch"
+"ʋ" = "v"
+"ʐ" = "r"
+"ʔ" = ""
+"θ" = "s"
+
+[ipa_final_map]
+"a" = "a"
+"ai" = "ai"
+"am" = "am"
+"an" = "an"
+"ap" = "ap"
+"at" = "at"
+"au" = "au"
+"aŋ" = "ang"
+"aʔ" = "ak"
+"i" = "i"
+"iam" = "iam"
+"iap" = "iap"
+"iaŋ" = "iang"
+"iaʔ" = "iak"
+"im" = "im"
+"in" = "in"
+"iou" = "iou"
+"ip" = "ip"
+"it" = "it"
+"iu" = "iu"
+"iuʔ" = "iuk"
+"iŋ" = "ing"
+"iɔŋ" = "iong"
+"iɔʔ" = "iok"
+"iɛ" = "iê"
+"iɛn" = "iên"
+"iɛt" = "iêt"
+"iɛʔ" = "iêk"
+"iɯŋ" = "ieng"
+"iʔ" = "ik"
+"m̩" = "m"
+"n̩" = "n"
+"ou" = "ou"
+"u" = "u"
+"ua" = "ua"
+"uai" = "uai"
+"uan" = "uan"
+"uat" = "uat"
+"uaŋ" = "uang"
+"uaʔ" = "uak"
+"ui" = "ui"
+"uɔ" = "uo"
+"uɔn" = "uon"
+"uɔt" = "uot"
+"uɔŋ" = "uong"
+"uɔʔ" = "uok"
+"uən" = "uen"
+"uət" = "uet"
+"uɛʔ" = "uêk"
+"uʔ" = "uk"
+"ŋ̍" = "ng"
+"ɔ" = "o"
+"ɔm" = "om"
+"ɔn" = "on"
+"ɔp" = "op"
+"ɔt" = "ot"
+"ɔŋ" = "ong"
+"ɔʔ" = "ok"
+"əm" = "em"
+"ən" = "en"
+"əp" = "ep"
+"ət" = "et"
+"ɛ" = "ê"
+"ɛi" = "êi"
+"ɛm" = "êm"
+"ɛn" = "ên"
+"ɛt" = "êt"
+"ɛu" = "êu"
+"ɛŋ" = "êng"
+"ɛʔ" = "êk"
+"ɯŋ" = "eng"
+"ɵ" = "eo"
+"ɵʔ" = "eok"
+
+[phonology]
+jqx_u_to_yu = true
+syllables = "phonology/syllables.jsonl"
+fuzzy_map = "../../fuzzy_scheme.tsv"
+entering_codas = ["k", "p", "t"]
+
+[language]
+chars = "dictionaries/chars.tsv"
+words = "dictionaries/words.tsv"
+gan_chars = "dictionaries/gan_chars.tsv"
+gan_words = "dictionaries/gan_words.tsv"
+
+[transcription]
+schemes = ["gon-pin", "ipa"]
+default = "gon-pin"
+
+[transcription.ipa]
+ee_e_opposition = false
+oo_o_opposition = false

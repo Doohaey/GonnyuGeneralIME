@@ -126,3 +126,9 @@ goungon	onset	n	l		泥	syllable-initial	false	false	primary	nai,nung,nen,nin,non
 common	rime	er	eo	ɵ	儿	syllable-final	false	false	primary	er	整音节 er 单向兼容 eo	none
 common	rime	ei	ê	e	诶	syllable-final	false	false	primary	ei	整音节 ei 单向兼容帽子 e	none
 common	rime	en	ng	ŋ̍	五	syllable-final	false	false	primary	en	整音节 en 单向兼容 ng	none
+ciangngondengnien	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+ciangngondengnien	coda		p			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+ciangngondengnien	coda		t			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+ciangngondengnien	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+ciangngondengnien	coda	k	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+ciangngondengnien	coda	p	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none

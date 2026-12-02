@@ -77,3 +77,9 @@ id = "goungon"
 name_zh = "高安"
 status = "active"
 path = "regions/goungon/region.toml"
+
+[[regions]]
+id = "ciangngondengnien"
+name_zh = "靖安中源"
+status = "active"
+path = "regions/ciangngondengnien/region.toml"
