@@ -107,7 +107,6 @@ gan_words = "dictionaries/gan_words.tsv"
 [transcription]
 schemes = ["gon-pin", "ipa"]
 default = "gon-pin"
-j_drop_policy = "palatal"
 
 [transcription.ipa]
 uu_u_opposition = false
