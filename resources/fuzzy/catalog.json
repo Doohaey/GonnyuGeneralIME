@@ -425,6 +425,18 @@
           "origin": {
             "kind": "explicit"
           }
+        },
+        {
+          "id": "F327",
+          "match": [
+            "common",
+            "wei",
+            "wê"
+          ],
+          "intent": "零声母 wei 输入兼容 wê（喂 的招呼语读音）",
+          "origin": {
+            "kind": "explicit"
+          }
         }
       ]
     },

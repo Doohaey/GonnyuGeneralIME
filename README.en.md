@@ -466,7 +466,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uae | - | - | - | - | - | [uæ] | - | - | [uæ] | - | - | - | - |  |  |
 | ua | [ua] | [ua] | [ua] | [ua] | - | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | - |  |
 | uo | [uo] | [uo] | [uɔ] | [uo] | - | [uo] | [uo] | [uo] | [uo] | [uo] | [uo] | [uɔ] | [uɔ] | - |  |
-| ue | [ue] | - | [uɛ] | [ue] or [uɛ] | - | - | [uɛ] | [uɛ] | [uɛ] | [ue] | [uɛ] | - | [uɛ] | - |  |
+| ue | [ue] | - | [uɛ] | [ue] or [uɛ] | - | - | [uɛ] | [uɛ] | [uɛ] | [ue] | [uɛ] | - | [uɛ] | wei (no initial) |  |
 | uia | - | - | - | - | - | - | - | - | - | - | [uia] | - | - |  |  |
 | uie | - | [uiɛ] | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | ui | [ui] | [ui] | [ui] | [ui] | - | - | - | [ui] | [ui] | [ui] | - | [ui] | [ui] | — |  |

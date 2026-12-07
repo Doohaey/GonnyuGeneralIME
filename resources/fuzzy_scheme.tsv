@@ -132,3 +132,4 @@ ciangngondengnien	coda		t			syllable-final	false	true	fallback		自动生成：�
 ciangngondengnien	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 ciangngondengnien	coda	k	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 ciangngondengnien	coda	p	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+common	rime	wei	wê	ue	喂	anywhere	false	false	primary	wei	零声母 wei 输入兼容 wê（喂 的招呼语读音）	none
