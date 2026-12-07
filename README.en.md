@@ -853,6 +853,7 @@ The project compiles its regional dictionaries from participants’ everyday lan
 17. 南陸 (srili). Zhihu profile [EB/OL]. <https://www.zhihu.com/people/srili>. Accessed 2026-11-08.
 18. Gu Guolin. *Kaom (Archaic Phonology Micro Mirror)* [EB/OL]. <http://www.kaom.net/>. Accessed 2026-11-10.
 19. Luo Yifan. *A Study on the Gan Dialect in Jing'an (Zhongyuan), Jiangxi Province* (江西靖安（中源）赣方言研究) [D]. Master's thesis, Jiangxi Science & Technology Normal University, 2026.
+20. daizao. Zhihu profile [EB/OL]. <https://www.zhihu.com/people/cao-peng-75>. Accessed 2026-12-08.
 
 ### Reference implementations
 

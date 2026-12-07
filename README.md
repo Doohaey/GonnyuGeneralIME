@@ -852,6 +852,7 @@ cd GonnyuGeneralIME-fcitx5
 17. 南陸（srili）. 知乎主页 [EB/OL]. <https://www.zhihu.com/people/srili>. 访问日期 2026-11-08.
 18. 顾国林. **古音小镜·历史语言学** [EB/OL]. <http://www.kaom.net/>. 访问日期 2026-11-10.
 19. 罗一帆. 《江西靖安（中源）赣方言研究》[D]. 江西科技师范大学硕士学位论文，2026.
+20. daizao. 知乎主页 [EB/OL]. <https://www.zhihu.com/people/cao-peng-75>. 访问日期 2026-12-08.
 
 ### 参考实现
 
