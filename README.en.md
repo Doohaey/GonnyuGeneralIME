@@ -89,7 +89,7 @@ In the second half of 2025, we began thinking about creating a general Gon(Gan) 
 
 “General” has three meanings: use across Gon(Gan) localities, use across Gon(Gan) and Mandarin, and technical support across platforms.
 
-Our project favours etymologically supported and standard character forms while accommodating common vernacular spellings, helping users write local Chinese that combines standard usage with familiar forms.
+Our project favours etymologically supported and standard character forms while accommodating common vernacular spellings. Where possible, it takes the old-school standard pronunciation as its basis while moderately accommodating widely used readings.
 
 ### What it provides
 
