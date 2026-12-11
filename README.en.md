@@ -89,7 +89,7 @@ In the second half of 2025, we began thinking about creating a general Gon(Gan) 
 
 “General” has three meanings: use across Gon(Gan) localities, use across Gon(Gan) and Mandarin, and technical support across platforms.
 
-Our project favours etymologically supported and standard character forms while accommodating common vernacular spellings. Where possible, it takes the old-school standard pronunciation as its basis while moderately accommodating widely used readings.
+Our project favours etymologically supported and standard character forms while accommodating common vernacular spellings. Where possible, it takes the old-school standard pronunciation as its basis while moderately accommodating widely used readings. Note that although the project offers new-style input, it is only an auxiliary support. New-style varieties are numerous and highly varied, and it is neither possible nor necessary to cover them completely. The baseline of all project dictionaries remains the old-school phonology and vocabulary.
 
 ### What it provides
 
