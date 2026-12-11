@@ -24,6 +24,7 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
 ## Release 1.3.10
 
 - data: Adjust character usage in the Lancong (Nanchang) dictionary.
+- data: Clean up the Lancong (Nanchang) new-style phonology.
 
 ## Contents
 
@@ -368,7 +369,7 @@ Checked-tone codas follow these spelling and input rules.
 | an | [an] | [an] | [an] | [an] | [an] | [an] | [an] | [an] | [an] | - | [an] | [an] | [an] | — |  |
 | on | [on] | [on] | [ɔn] | [on] or [ɔn] | [ɔn] | [on] | [on] | [on] | [on] | - | [on] | [ɔn] | [ɔn] | — |  |
 | oen | - | - | - | [øn] | - | - | - | - | - | - | - | - | - | — |  |
-| en | [ɨn] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [ɪn] or [ɛn] | [ən] | [ən] | [ən] | [en] or [ən] or [ɛn] | [ɛn] | - | [en] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | ing (Fungcen) |  |
+| en | [ɨn] or [ən] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [ɪn] or [ɛn] | [ən] | [ən] | [ən] | [en] or [ən] or [ɛn] | [ɛn] | - | [en] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | ing (Fungcen) |  |
 | eon | - | - | - | - | - | - | - | - | - | - | - | [ɵn] | - |  |  |
 | ann* | - | - | - | - | - | - | - | - | - | [ã] | - | - | - | an |  |
 | ang | [ɑŋ] | [ɑŋ] | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | [aŋ] | — |  |
@@ -391,7 +392,7 @@ Checked-tone codas follow these spelling and input rules.
 | ok | [oʔ] or [ɔʔ] | [oʔ] or [ɔʔ] | [ɔʔ] | [ok] or [oʔ] or [ɔʔ] | [ɔʔ] | - | - | [ɔʔ] | - | [oʔ] | - | [ɔʔ] | [ɔʔ] | uok (Yikyan) |  |
 | oek | - | - | - | [øʔ] | - | - | - | - | - | - | - | - | - | — |  |
 | oik | - | - | [ɔiʔ] | - | - | - | - | - | - | - | - | - | - | - |  |
-| ek | - | [ɨʔ] or [ɛʔ] | [ɛʔ] | [əʔ] or [ɛʔ] | - | - | - | [ɪʔ] or [ɛʔ] | - | [eʔ] | - | - | [ɛʔ] | — |  |
+| ek | [əʔ] or [ɛʔ] | [ɨʔ] or [ɛʔ] | [ɛʔ] | [əʔ] or [ɛʔ] | - | - | - | [ɪʔ] or [ɛʔ] | - | [eʔ] | - | - | [ɛʔ] | — |  |
 | eok | - | [ɵʔ] | - | - | - | - | - | - | - | - | - | - | [ɵʔ] | — |  |
 
 \* Nasalized finals are marked with `nn` at the end; a final single `n` can be typed as a one-way alias for `nn`, e.g. `an`→`ann`. The other nasalized finals in the tables follow the same rule. Omit `nn` when a coda follows.
@@ -442,12 +443,12 @@ With no initial consonant, namely i-initial (excluding ï): prepend y when i is 
 | ip | - | [ip] | [ip] | - | - | - | - | - | - | - | - | - | [ip] | - |  |
 | iap | - | [iap] | [iap] | - | - | - | - | - | - | - | - | - | [iap] | - |  |
 | iep | - | [iɛp] | - | - | - | - | - | - | - | - | - | - | - | — |  |
-| ik | [ɿʔ] | [iʔ] | [iʔ] | [ɿʔ] or [iʔ] | [iʔ] | - | - | [iʔ] | - | - | - | - | [iʔ] |  |  |
+| ik | [ɿʔ] or [iʔ] | [iʔ] | [iʔ] | [ɿʔ] or [iʔ] | [iʔ] | - | - | [iʔ] | - | - | - | - | [iʔ] |  |  |
 | iaek | - | - | - | - | [iæʔ] | - | - | - | - | - | - | - | - |  |  |
 | iak | [iaʔ] | [iaʔ] | [iaʔ] | [iaʔ] | [iaʔ] | - | - | [iaʔ] | - | [iaʔ] | - | [iaʔ] | [iaʔ] | - |  |
 | iaik | - | - | - | [iaiʔ] | - | - | - | - | - | - | - | - | - | - |  |
 | iok | [ioʔ] or [iɔʔ] | [iɔʔ] | [iɔʔ] | [ioʔ] or [iɔʔ] | [iɔʔ] | - | - | - | - | [ioʔ] | - | [iɔʔ] | [iɔʔ] | - |  |
-| iek | - | [iɛʔ] | [iɛʔ] | [iəʔ] or [iɛʔ] | [iɛʔ] | - | - | [iɪʔ] or [iɛʔ] | - | [ieʔ] | - | - | [iɛʔ] |  |  |
+| iek | [iɛʔ] | [iɛʔ] | [iɛʔ] | [iəʔ] or [iɛʔ] | [iɛʔ] | - | - | [iɪʔ] or [iɛʔ] | - | [ieʔ] | - | - | [iɛʔ] |  |  |
 | iuk | [iuʔ] | [iuʔ] | [iuʔ] | [iuʔ] | [iuʔ] | - | - | [iuʔ] | - | - | - | [iuʔ] | [iuʔ] | - |  |
 | iuok | - | - | - | [iuɔʔ] | - | - | - | - | - | - | - | - | - | - |  |
 | iuek | - | - | - | [iuəʔ] | - | - | - | - | - | - | - | - | - | - |  |
@@ -519,7 +520,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | yuei | - | - | - | - | - | [ʯei] | - | - | - | - | - | - | - | — |  |
 | yun | [yn] | [yn] | [yn] | - | - | - | [yn] | [yn] | [yn] | - | - | - | - | — |  |
 | yuon | [yon] | [yon] | - | [yɔn] | - | - | [yon] | [yon] | [yon] | - | - | [yɔn] | - | yoin (without an initial), yuen |  |
-| yuen | - | - | - | - | - | [ʯən] or [ʯɛn] | [yɛn] | [yɛn] | - | - | - | - | - | yueng |  |
+| yuen | [yɛn] | - | - | - | - | [ʯən] or [ʯɛn] | [yɛn] | [yɛn] | - | - | - | - | - | yueng |  |
 | yuenn | - | - | - | - | - | - | - | - | - | [yɛ̃] | - | - | - | yuen |  |
 | yuinn | - | - | - | - | - | - | - | - | - | [yĩ] | - | - | - | yuin |  |
 | yung | － | - | - | - | - | - | - | [yŋ] | - | - | - | - | - | yun (Yikyan) |  |
@@ -529,10 +530,10 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | yuet | - | [yet] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | yueot | - | [yɵt] | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | yuep | - | [yep] | - | - | - | - | - | - | - | - | - | - | - | — |  |
-| yuk | - | [yʔ] | [yʔ] | [yʔ] | - | - | - | [yʔ] | - | - | - | - | - | - |  |
+| yuk | [yʔ] | [yʔ] | [yʔ] | [yʔ] | - | - | - | [yʔ] | - | - | - | - | - | - |  |
 | yuak | - | - | - | - | - | - | - | [yaʔ] | - | - | - | - | - | - |  |
 | yuok | - | - | - | [yɔʔ] | - | - | - | [yɔʔ] | - | - | - | - | - | - |  |
-| yuek | - | [yeʔ] | - | [yəʔ] | - | - | - | [yɛʔ] | - | [yeʔ] | - | - | - | — |  |
+| yuek | [yɛʔ] | [yeʔ] | - | [yəʔ] | - | - | - | [yɛʔ] | - | [yeʔ] | - | - | - | — |  |
 | yueok | - | [yɵʔ] | - | - | - | - | - | - | - | - | - | - | - | — |  |
 
 ##### Syllabic laterals and nasals
