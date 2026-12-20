@@ -281,7 +281,7 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | s | [s] | [s] | [s] | [s] | [s] | [s] | [s] | [s] | [s] | [s] | [s] | [s] | [s] |  |  |
 | j | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] | [tɕ] |  |  |
 | q | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | [tɕʰ] | - | [tɕʰ] | [tɕʰ] |  |  |
-| n | [ȵ] | [ȵ] | [n] | [ȵ] | [ȵ] | [n] or [ɳ] or [ȵ] | [ȵ] | [n] or [ȵ] | [ɳ] | [n] or [ȵ] | [n] or [ȵ] | - | [n] or [ȵ] | - |  |
+| n | [ȵ] | [ȵ] | [n] | [n] or [ȵ] | [ȵ] | [n] or [ɳ] or [ȵ] | [ȵ] | [n] or [ȵ] | [ɳ] | [n] or [ȵ] | [n] or [ȵ] | - | [n] or [ȵ] | - |  |
 | x | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] | [ɕ] |  |  |
 | g | [k] | [k] | [k] | [k] | [k] | [k] | [k] | [k] | [k] | [k] | [k] | [k] | [k] |  |  |
 | k | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | - | [kʰ] | [kʰ] |  |  |
@@ -372,7 +372,7 @@ Checked-tone codas follow these spelling and input rules.
 | en | [ɨn] or [ən] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [ɪn] or [ɛn] | [ən] | [ən] | [ən] | [en] or [ən] or [ɛn] | [ɛn] | - | [en] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | ing (Fungcen) |  |
 | eon | - | - | - | - | - | - | - | - | - | - | - | [ɵn] | - |  |  |
 | ann* | - | - | - | - | - | - | - | - | - | [ã] | - | - | - | an |  |
-| ang | [ɑŋ] | [ɑŋ] | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | [aŋ] | — |  |
+| ang | [ɑŋ] | [ɑŋ] | [ɑŋ] | [aŋ] or [ɑŋ] | - | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | [aŋ] | — |  |
 | ong | [ɔŋ] | [oŋ] | [ɔŋ] | [oŋ] | - | [oŋ] | [ɔŋ] | [ɔŋ] | [oŋ] | [ɔŋ] | [ɔŋ] | [ɔŋ] | [ɔŋ] | on (Yikyan) | Yikyan does not distinguish front and back variants of ong. |
 | eng | - | - | [ɛŋ] | - | - | - | [əŋ] | [əŋ] | - | [ɤŋ] | [eŋ] | - | [ɯŋ] or [ɛŋ] | en (Yikyan) | Most speakers no longer distinguish en and eng in Yikyan. |
 | aet | - | [æt] | - | - | [æt] | - | - | - | - | - | - | - | - | — |  |
@@ -431,7 +431,7 @@ With no initial consonant, namely i-initial (excluding ï): prepend y when i is 
 | iann | - | - | - | - | - | - | - | - | - | [iã] | - | - | - | ian |  |
 | ienn | - | - | - | - | - | - | - | - | - | [iɛ̃] | - | - | - | ien |  |
 | ing | - | - | [iŋ] | - | - | - | - | - | - | - | [iŋ] | - | [iŋ] | - |  |
-| iang | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑŋ] | - | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑ̃ŋ] | [iɑŋ] | [iɑŋ] | [iaŋ] | - |  |
+| iang | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iaŋ] or [iɑŋ] | - | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑ̃ŋ] | [iɑŋ] | [iɑŋ] | [iaŋ] | - |  |
 | iong | [iɔŋ] | [ioŋ] | [iɔŋ] | [ioŋ] | - | [ioŋ] | [iɔŋ] | - | [ioŋ] | [iɔŋ] | [iɔŋ] | [iɔŋ] | [iɔŋ] | - |  |
 | ieng | - | - | - | - | - | - | - | - | - | - | - | - | [iɯŋ] |  |  |
 | iung | [iuŋ] | [iuŋ] | [iuŋ] | [iuŋ] | [iuŋ] | - | [iuŋ] | [iuŋ] | [iuŋ] | - | - | [iuŋ] | - | - |  |
