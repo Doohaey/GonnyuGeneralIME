@@ -42,3 +42,9 @@ def test_tutorial_has_two_clickable_scheme_modules() -> None:
     assert "<summary>二式（组合式）</summary>" in html
     assert html.index("<summary>一式（汉拼式）</summary>") < html.index("拼音说明")
     assert html.index("<summary>二式（组合式）</summary>") < html.index("二式韵母由元音表与韵尾直接组合")
+
+
+def test_tutorial_documents_second_scheme_precise_spellings() -> None:
+    html = (ROOT / "resources/tutorial/tutorial.html").read_text(encoding="utf-8")
+    assert "<tr><td>舌面中</td><td>k(kj)[c]</td><td>kh(khj)[cʰ]</td><td>g(gj)[ɟ]</td>" in html
+    assert "<code>kj</code>、<code>khj</code>、<code>gj</code> 仅在精确说明时启用。" in html
