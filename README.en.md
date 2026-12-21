@@ -21,15 +21,17 @@ Currently supports: **Lancong (Nanchang), Fenni (Fenyi), Fungcen (Fengcheng), Di
 
 Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fungcen, Yikyan-Henfeng, Sinyi (Xinyu), and Goungon (Gao'an). Other installation options are available in the [Installation](#installation) section below.
 
-## Release 1.3.11
+## Release 1.3.12
 
+- feat: Add the Protogom reconstructed Gan dictionary.
+- fix: Improve second-scheme spelling and tone support.
+- docs: Add a reference and correct regional documentation and input compatibility.
 - data: Update the Lancong (Nanchang) dictionary.
-- data: Update the Sinyi (Xinyu) dictionary.
 
 ## Contents
 
 - [GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method](#gonnyugeneralime--a-general-gongan-chinese-input-method)
-  - [Release 1.3.11](#release-1311)
+  - [Release 1.3.12](#release-1312)
   - [Contents](#contents)
   - [Overview](#overview)
     - [What it provides](#what-it-provides)
@@ -879,6 +881,7 @@ The project compiles its regional dictionaries from participants’ everyday lan
 18. Gu Guolin. *Kaom (Archaic Phonology Micro Mirror)* [EB/OL]. <http://www.kaom.net/>. Accessed 2026-11-10.
 19. Luo Yifan. *A Study on the Gan Dialect in Jing'an (Zhongyuan), Jiangxi Province* (江西靖安（中源）赣方言研究) [D]. Master's thesis, Jiangxi Science & Technology Normal University, 2026.
 20. daizao. Zhihu profile [EB/OL]. <https://www.zhihu.com/people/cao-peng-75>. Accessed 2026-12-08.
+21. W. South Coblin. *A Study of Comparative Gàn* [M]. Language and Linguistics Monograph Series 58. Taipei: Institute of Linguistics, Academia Sinica, 2015.
 
 ### Reference implementations
 

@@ -21,15 +21,17 @@
 
 上方按钮列出已发布的 Rime 方案仓库。其他安装方案请在下方[安装方法](#安装方法)小节找到对应平台内容下载并且安装。
 
-## 正式版本 1.3.11
+## 正式版本 1.3.12
 
+- feat: 新增构拟赣语共同祖先词典。
+- fix: 完善二式拼写与声调支持。
+- docs: 补充参考文献并修正地区文档与录入兼容。
 - data: 更新南昌词典。
-- data: 更新新余词典。
 
 ## 目录
 
 - [赣语通用输入法 GonnyuGeneralIME](#赣语通用输入法-gonnyugeneralime)
-  - [正式版本 1.3.11](#正式版本-1311)
+  - [正式版本 1.3.12](#正式版本-1312)
   - [目录](#目录)
   - [简介](#简介)
     - [特色](#特色)
@@ -878,6 +880,7 @@ cd GonnyuGeneralIME-fcitx5
 18. 顾国林. **古音小镜·历史语言学** [EB/OL]. <http://www.kaom.net/>. 访问日期 2026-11-10.
 19. 罗一帆. 《江西靖安（中源）赣方言研究》[D]. 江西科技师范大学硕士学位论文，2026.
 20. daizao. 知乎主页 [EB/OL]. <https://www.zhihu.com/people/cao-peng-75>. 访问日期 2026-12-08.
+21. W. South Coblin. **A Study of Comparative Gàn** [M]. Language and Linguistics Monograph Series 58. Taipei: Institute of Linguistics, Academia Sinica, 2015.
 
 ### 参考实现
 
