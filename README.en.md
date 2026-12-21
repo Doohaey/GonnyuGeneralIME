@@ -312,7 +312,7 @@ The tables below list vowel, coda, and syllabic spellings by segment; IPA is sho
 | High | i[i] | yu[y] | e[ɨ] | — | e[ɯ] | u[u] |
 |  | e[ɪ] | — | — | — | — | — |
 | Close-mid | e(ê)[e] | oe[ø] | — | eo[ɵ] | e[ɤ] | o[o] |
-| Mid | — | — | e[ə] | — | — | — |
+| Mid | — | — | e[ə] er[ɚ] | — | — | — |
 | Open-mid | e(ê)[ɛ] | oe[œ] | — | — | — | o(ô)[ɔ] |
 |  | ae[æ] | — | — | — | — | — |
 | Low | a[a] | — | — | — | a[ɑ] | — |
@@ -353,45 +353,36 @@ Checked-tone codas follow these spelling and input rules.
 | a | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | [a] | — |  |
 | o* | [o] | [o] | [ɔ] | [o] | [o] | [o] | [o] | [o] | [o] | [o] or [ɔ] | [o] or [ɔ] | [ɔ] | [o] or [ɔ] | [o] or [ɔ] | oo (→ ô) |  |
 | oe | - | - | - | [ø] | - | - | - | - | - | - | - | - | - | - |  |  |
-| ô | - | - | - | - | - | - | - | - | - | - | - | - | - | [ɔ] |  |  |
 | e* | [e] or [ə] | [ə] or [ɛ] | [ɛ] | [e] or [ɛ] | [ə] | [e] | [ɛ] | [ə] or [ɛ] | [ə] or [ɛ] | [e] or [ɤ] or [ɛ] | [ɛ] | [ə] or [ɛ] | [ɛ] | [ɯ] or [e] | ir (→ e), er (→ e), ee (→ ê), ei (→ ê) |  |
 | eo | [ɵ] | [ɵ] | [ɵ] | [ɵ] | - | - | [ɵ] | - | - | - | - | [ɵ] | [ɵ] | - | o (standalone syllable, one-way), er (standalone syllable, one-way) |  |
 | er | - | - | - | - | - | - | - | - | - | - | - | - | - | [ɚ] |  |  |
-| ê | - | - | - | - | - | - | - | - | - | - | - | - | - | [e] |  |  |
 | ai | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | [ai] | — |  |
 | oi | [oi] | [oi] | [ɔi] | [oi] or [ɔi] | [ɔi] | - | [ɔi] | [oi] | - | - | - | [ɔi] | - | [oi] | — |  |
 | oei | - | - | - | [øi] | - | - | - | - | - | - | - | - | - | - | — |  |
 | ei | [ɨi] or [ei] | [ɛi] | [ɛi] | [əi] | - | [ei] | [ei] | [ei] | - | - | [ei] | [ei] or [əi] or [ɛi] | [ɛi] | [ei] | — | － |
-| êi | - | - | - | - | - | - | - | - | - | - | - | - | - | [ei] |  |  |
 | aeu | - | - | - | - | [æu] | - | - | - | - | - | - | - | - | - |  |  |
 | au | [au] | [ɑu] | [au] | [au] | [au] | [ɑu] | [au] | [au] | [au] | - | [au] | [au] | [au] | [au] | ao |  |
 | ou | - | - | [ɔu] | - | - | - | - | [ɔu] | - | - | - | [ɔu] | [ou] | [ou] | - |  |
 | eu | [ɨu] or [ɛu] | [əu] or [ɛu] | [ɛu] | [ɪu] or [ɛu] | - | [əu] | [ɛu] | [əu] or [ɛu] | [ɛu] | - | [eu] or [ɛu] | [əu] or [ɛu] | [ɛu] | [eu] or [əu] | ou (after some initials), ieu (after h) |  |
-| êu | - | - | - | - | - | - | - | - | - | - | - | - | - | [eu] |  |  |
 | am | - | [am] | [am] | - | - | - | - | - | - | - | - | - | [am] | [am] | — |  |
 | om | - | - | [ɔm] | - | - | - | - | - | - | - | - | - | [ɔm] | [om] | - |  |
 | em | - | - | [ɛm] | - | - | - | - | - | - | - | - | - | [əm] or [ɛm] | [em] | - |  |
-| êm | - | - | - | - | - | - | - | - | - | - | - | - | - | [em] |  |  |
 | aen | - | - | - | - | [æn] | - | - | - | - | - | - | - | - | - |  |  |
 | an | [an] | [an] | [an] | [an] | [an] | [an] | [an] | [an] | [an] | - | [an] | [an] | [an] | [an] | — |  |
 | on | [on] | [on] | [ɔn] | [on] or [ɔn] | [ɔn] | [on] | [on] | [on] | [on] | - | [on] | [ɔn] | [ɔn] | [on] or [ɔn] | — |  |
 | oen | - | - | - | [øn] | - | - | - | - | - | - | - | - | - | - | — |  |
-| ôn | - | - | - | - | - | - | - | - | - | - | - | - | - | [ɔn] |  |  |
 | en | [ɨn] or [ən] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [ɪn] or [ɛn] | [ən] | [ən] | [ən] | [en] or [ən] or [ɛn] | [ɛn] | - | [en] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [en] | ing (Fungcen) |  |
 | eon | - | - | - | - | - | - | - | - | - | - | - | [ɵn] | - | - |  |  |
-| ên | - | - | - | - | - | - | - | - | - | - | - | - | - | [en] |  |  |
 | ann* | - | - | - | - | - | - | - | - | - | [ã] | - | - | - | - | an |  |
 | ang | [ɑŋ] | [ɑŋ] | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | [aŋ] | [aŋ] | — |  |
 | ong | [ɔŋ] | [oŋ] | [ɔŋ] | [oŋ] | - | [oŋ] | [ɔŋ] | [ɔŋ] | [oŋ] | [ɔŋ] | [ɔŋ] | [ɔŋ] | [ɔŋ] | [oŋ] | on (Yikyan) | Yikyan does not distinguish front and back variants of ong. |
 | eng | - | - | [ɛŋ] | - | - | - | [əŋ] | [əŋ] | - | [ɤŋ] | [eŋ] | - | [ɯŋ] or [ɛŋ] | [eŋ] | en (Yikyan) | Most speakers no longer distinguish en and eng in Yikyan. |
-| êng | - | - | - | - | - | - | - | - | - | - | - | - | - | [eŋ] |  |  |
 | aet | - | [æt] | - | - | [æt] | - | - | - | - | - | - | - | - | - | — |  |
 | at | [at] | [at] | - | [at] | [at] | - | - | - | - | - | - | [at] | [at] | [at] | — |  |
 | ot | [ot] | [ot] | - | [ɔt] | [ot] or [ɔt] | - | - | - | - | - | - | [ɔt] | [ot] or [ɔt] | [ot] | — |  |
 | oet | - | - | - | [øt] | - | - | - | - | - | - | - | - | - | - | — |  |
 | et | [ɨt] or [ɛt] | [ɛt] | - | [ɪt] or [ət] or [ɛt] | - | - | - | - | - | - | - | [ət] or [ɛt] | [ət] or [ɛt] | [et] or [ət] | — |  |
 | eot | - | [ɵt] | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
-| êt | - | - | - | - | - | - | - | - | - | - | - | - | - | [et] |  |  |
 | aep | - | [æp] | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | ap | - | [ap] | [ap] | - | - | - | - | - | - | - | - | - | [ap] | [ap] | — |  |
 | op | - | - | [ɔp] | - | - | - | - | - | - | - | - | - | [ɔp] | [op] | — |  |
@@ -405,7 +396,6 @@ Checked-tone codas follow these spelling and input rules.
 | oik | - | - | [ɔiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | ek | [əʔ] or [ɛʔ] | [ɨʔ] or [ɛʔ] | [ɛʔ] | [əʔ] or [ɛʔ] | - | - | - | [ɪʔ] or [ɛʔ] | - | [eʔ] | - | - | [ɛʔ] | [ek] | — |  |
 | eok | - | [ɵʔ] | - | - | - | - | - | - | - | - | - | - | [ɵʔ] | - | — |  |
-| êk | - | - | - | - | - | - | - | - | - | - | - | - | - | [ek] |  |  |
 
 \* Nasalized finals are marked with `nn` at the end; a final single `n` can be typed as a one-way alias for `nn`, e.g. `an`→`ann`. The other nasalized finals in the tables follow the same rule. Omit `nn` when a coda follows.
 
@@ -420,12 +410,10 @@ With no initial consonant, namely i-initial (excluding ï): prepend y when i is 
 | gon-pin | Lancong IPA | Fungcen IPA | Diqien IPA | Sinyi IPA | Songau IPA | Seusong IPA | Jingon IPA | Yikyan-Henfeng IPA | Jisuibaedu IPA | Xyucuênn IPA | Singzï IPA | Goungon IPA | Ciangngondengniên IPA | Protogom IPA | Accepted alternative input | Notes |
 | --- | --- | --- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | --- | --- |
 | i* | [ɿ] or [i] | [i] | [ɿ] or [i] | [ɿ] or [i] | [i] | [ʅ] or [ɿ] or [i] | [ɿ] or [i] | [ɿ] or [i] | [ɿ] or [i] | [ɿ] or [i] | [ʅ] or [ɿ] or [i] | [i] | [i] | [ɿ] or [i] | ii (→ ï) |  |
-| ï | - | - | - | - | - | - | - | - | - | - | - | - | - | [ɿ] |  |  |
 | iae | - | - | - | - | [iæ] | - | - | - | - | [iæ] | - | - | - | - |  |  |
 | ia | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | [ia] | - | [ia] | — |  |
 | io | - | [iɔ] | [iɔ] | [io] | - | [io] | [io] | [io] | [io] | [io] or [iɔ] | [io] or [iɔ] | [iɔ] | - | [io] | - |  |
 | ie | [ie] | [iɛ] | [iɛ] | [ie] or [iɛ] | [iɛ] | [ie] | [iɛ] | [iɛ] | [iɛ] | [ie] | [iɛ] | [iɛ] | [iɛ] | [ie] | — |  |
-| iê | - | - | - | - | - | - | - | - | - | - | - | - | - | [ie] |  |  |
 | iai | - | - | - | [iai] | - | - | - | - | - | - | - | - | - | - | - |  |
 | ioi | - | - | - | [ioi] or [iɔi] | - | - | - | - | - | - | - | - | - | - | - |  |
 | iu* | [iu] | [iu] | [iu] | [iu] | [iu] | - | [iu] | [iu] | [iu] | [iu] | [iu] | [iu] | [iu] | [iu] | you (no initial) |  |
@@ -436,13 +424,11 @@ With no initial consonant, namely i-initial (excluding ï): prepend y when i is 
 | im | - | [im] | [im] | - | - | - | - | - | - | - | - | - | [im] | [im] | - |  |
 | iam | - | - | [iam] | - | - | - | - | - | - | - | - | - | [iam] | [iam] | - |  |
 | iem | - | - | - | - | - | - | - | - | - | - | - | - | - | [iem] |  |  |
-| iêm | - | - | - | - | - | - | - | - | - | - | - | - | - | [iem] |  |  |
 | in | [in] | [in] | [in] | [in] | [in] | [in] | [in] | [in] | [in] | - | [in] | [in] | [in] | [in] | — |  |
 | iaen | - | - | - | - | [iæn] | - | - | - | - | - | - | - | - | - |  |  |
 | ian | - | [ian] | - | [ian] | [ian] | - | - | [ian] | - | - | - | - | - | [ian] | - |  |
 | ion | - | - | - | [ion] or [iɔn] | [iɔn] | - | - | - | - | - | - | [iɔn] | - | - |  |  |
 | ien | [iɛn] | [iɛn] | [iɛn] | [ien] or [iɛn] | [iɛn] | [iɛn] | [iɛn] | [ien] or [iɛn] | [iɛn] | - | [iɛn] | [iɛn] | [iɛn] | [ien] | en (after g, k, ng) |  |
-| iên | - | - | - | - | - | - | - | - | - | - | - | - | - | [ien] |  |  |
 | iun | - | - | - | [iun] | - | - | - | - | - | - | - | - | - | - | - |  |
 | inn | - | - | - | - | - | - | - | - | - | [ĩ] | - | - | - | - | in |  |
 | iann | - | - | - | - | - | - | - | - | - | [iã] | - | - | - | - | ian |  |
@@ -450,26 +436,22 @@ With no initial consonant, namely i-initial (excluding ï): prepend y when i is 
 | ing | - | - | [iŋ] | - | - | - | - | - | - | - | [iŋ] | - | [iŋ] | [iŋ] | - |  |
 | iang | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑŋ] | - | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑŋ] | [iɑ̃ŋ] | [iɑŋ] | [iɑŋ] | [iaŋ] | [iaŋ] | - |  |
 | iong | [iɔŋ] | [ioŋ] | [iɔŋ] | [ioŋ] | - | [ioŋ] | [iɔŋ] | - | [ioŋ] | [iɔŋ] | [iɔŋ] | [iɔŋ] | [iɔŋ] | [ioŋ] or [iɔŋ] | - |  |
-| iông | - | - | - | - | - | - | - | - | - | - | - | - | - | [iɔŋ] |  |  |
 | ieng | - | - | - | - | - | - | - | - | - | - | - | - | [iɯŋ] | - |  |  |
 | iung | [iuŋ] | [iuŋ] | [iuŋ] | [iuŋ] | [iuŋ] | - | [iuŋ] | [iuŋ] | [iuŋ] | - | - | [iuŋ] | - | [iuŋ] | - |  |
 | it | [it] | [it] | - | [it] | [it] | - | - | - | - | - | - | [it] | [it] | [it] | — |  |
 | iat | - | [iat] | - | [iat] | - | - | - | - | - | - | - | - | - | [iat] | - |  |
 | iot | - | - | - | [iɔt] | - | - | - | - | - | - | - | - | - | - | — |  |
 | iet | [iɛt] | [iɛt] | - | [iət] or [iɛt] | [iɛt] | - | - | - | - | - | - | [iɛt] | [iɛt] | [iet] | et (after ng) |  |
-| iêt | - | - | - | - | - | - | - | - | - | - | - | - | - | [iet] |  |  |
 | iut | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | ip | - | [ip] | [ip] | - | - | - | - | - | - | - | - | - | [ip] | [ip] | - |  |
 | iap | - | [iap] | [iap] | - | - | - | - | - | - | - | - | - | [iap] | [iap] | - |  |
 | iep | - | [iɛp] | - | - | - | - | - | - | - | - | - | - | - | [iep] | — |  |
-| iêp | - | - | - | - | - | - | - | - | - | - | - | - | - | [iep] |  |  |
 | ik | [ɿʔ] or [iʔ] | [iʔ] | [iʔ] | [ɿʔ] or [iʔ] | [iʔ] | - | - | [iʔ] | - | - | - | - | [iʔ] | [ik] |  |  |
 | iaek | - | - | - | - | [iæʔ] | - | - | - | - | - | - | - | - | - |  |  |
 | iak | [iaʔ] | [iaʔ] | [iaʔ] | [iaʔ] | [iaʔ] | - | - | [iaʔ] | - | [iaʔ] | - | [iaʔ] | [iaʔ] | [iak] | - |  |
 | iaik | - | - | - | [iaiʔ] | - | - | - | - | - | - | - | - | - | - | - |  |
 | iok | [ioʔ] or [iɔʔ] | [iɔʔ] | [iɔʔ] | [ioʔ] or [iɔʔ] | [iɔʔ] | - | - | - | - | [ioʔ] | - | [iɔʔ] | [iɔʔ] | [iok] | - |  |
 | iek | [iɛʔ] | [iɛʔ] | [iɛʔ] | [iəʔ] or [iɛʔ] | [iɛʔ] | - | - | [iɪʔ] or [iɛʔ] | - | [ieʔ] | - | - | [iɛʔ] | [iek] |  |  |
-| iêk | - | - | - | - | - | - | - | - | - | - | - | - | - | [iek] |  |  |
 | iuk | [iuʔ] | [iuʔ] | [iuʔ] | [iuʔ] | [iuʔ] | - | - | [iuʔ] | - | - | - | [iuʔ] | [iuʔ] | [iuk] | - |  |
 | iuok | - | - | - | [iuɔʔ] | - | - | - | - | - | - | - | - | - | - | - |  |
 | iuek | - | - | - | [iuəʔ] | - | - | - | - | - | - | - | - | - | - | - |  |
@@ -487,7 +469,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | ua | [ua] | [ua] | [ua] | [ua] | - | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | - |  |
 | uo | [uo] | [uo] | [uɔ] | [uo] | - | [uo] | [uo] | [uo] | [uo] | [uo] | [uo] | [uɔ] | [uɔ] | [uo] | - |  |
 | ue | [ue] | - | [uɛ] | [ue] or [uɛ] | - | - | [uɛ] | [uɛ] | [uɛ] | [ue] | [uɛ] | - | [uɛ] | [ue] | wei (no initial) |  |
-| uê | - | - | - | - | - | - | - | - | - | - | - | - | - | [ue] |  |  |
 | uia | - | - | - | - | - | - | - | - | - | - | [uia] | - | - | - |  |  |
 | uie | - | [uiɛ] | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | ui | [ui] | [ui] | [ui] | [ui] | - | - | - | [ui] | [ui] | [ui] | - | [ui] | [ui] | [ui] | — |  |
@@ -509,7 +490,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uang | [uɑŋ] | [uɑŋ] | [uɑŋ] | [uɑŋ] | - | [uɑŋ] | [uɑŋ] | - | [uɑŋ] | [uɑ̃ŋ] | [uɑŋ] | [uɑŋ] | [uaŋ] | [uaŋ] | - |  |
 | uong | [uoŋ] or [uɔŋ] | [uoŋ] | [uɔŋ] | [uoŋ] | - | - | [uɔŋ] | [uɔŋ] | [uoŋ] | [uɔ̃ŋ] | [uɔŋ] | [uɔŋ] | [uɔŋ] | [uoŋ] | uon (Yikyan) |  |
 | ueng | - | - | - | - | - | - | - | [ueŋ] | - | - | [ueŋ] | - | - | [ueŋ] | — |  |
-| uêng | - | - | - | - | - | - | - | - | - | - | - | - | - | [ueŋ] |  |  |
 | ut | [ut] | [ut] | - | [ut] | [ut] | - | - | - | - | - | - | - | - | [ut] | - |  |
 | uaet | - | [uæt] | - | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uat | [uat] | - | - | [uat] | - | - | - | - | - | - | - | [uat] | [uat] | [uat] | - |  |
@@ -524,7 +504,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uok | [uɔʔ] | [uoʔ] or [uɔʔ] | [uɔʔ] | [uoʔ] or [uɔʔ] | - | - | - | [uɔʔ] | - | [uoʔ] | - | - | [uɔʔ] | [uok] | ok (Yikyan) |  |
 | uoik | - | - | [uɔiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uek | — | [uɨʔ] or [uɛʔ] | [uɛʔ] | [uɛʔ] | - | - | - | [uəʔ] or [uɛʔ] | - | [ueʔ] | - | - | [uɛʔ] | [uek] | — |  |
-| uêk | - | - | - | - | - | - | - | - | - | - | - | - | - | [uek] |  |  |
 | ueik | - | [uɛiʔ] | - | - | - | - | - | - | - | - | - | - | - | - | uik (after initial, one-way) |  |
 | uik | - | - | [uiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 
