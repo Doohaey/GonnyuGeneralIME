@@ -72,10 +72,10 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
         - [Xyucuênn (Suichuan)](#xyucuênn-suichuan)
         - [Singzï (Xingzi)](#singzï-xingzi)
         - [Goungon (Goungon)](#goungon-goungon)
+        - [Ciangngondengniên (Jinganzhongyuan)](#ciangngondengniên-jinganzhongyuan)
+        - [Protogom (Protogom)](#protogom-protogom)
     - [Second scheme (Compositional)](#second-scheme-compositional)
     - [Other notes](#other-notes)
-      - [Ciangngondengniên (Jinganzhongyuan)](#ciangngondengniên-jinganzhongyuan)
-      - [Protogom (Protogom)](#protogom-protogom)
   - [References](#references)
     - [Literature](#literature)
     - [Reference implementations](#reference-implementations)
@@ -745,6 +745,21 @@ The Ciangngondengniên (Jinganzhongyuan) dictionary uses the following tone mark
 | 6 | yin checked | 5 |
 | 7 | yang checked | 2 |
 
+#### Protogom (Protogom)
+
+The Protogom (Protogom) dictionary uses the following tone markers:
+
+| Marker | Traditional tone category | Pitch value |
+| --- | --- | --- |
+| 1 | yin level | — |
+| 2 | yang level | — |
+| 3 | yin rising | — |
+| 4 | yang rising | — |
+| 5 | yin departing | — |
+| 6 | yang departing | — |
+| 7 | yin checked | — |
+| 8 | yang checked | — |
+
 ### Second scheme (Compositional)
 
 #### Initials
@@ -837,21 +852,6 @@ The second scheme uses universal tone numbers.
 3. For the Lancong (Nanchang) system, the primary reference is Xiong Zhenghui's *Nanchang Fangyan Cidian*. A small number of entries in that dictionary have old-fashioned accents, somewhat niche accents, or perception issues affected by various factors; these have undergone some phonological processing, and the Lancong phonological framework is not established entirely on that dictionary. For example, the Lancong syllable written `fui` in Gon-pin has the recorded value [ɸui] in the 1935 *Nanchang Yinxi* but is recorded as [fɨi] in Xiong's dictionary. The older pronunciation does not sound close to “fei”; to keep input consistent with actual listening and supported by a source, the 1935 IPA notation is used to avoid special transcription. In addition, new-style finals such as [ɿʔ] are also supplemented.
 4. For the Gao'an (Gou-ngon) system, the *Gao'an Fangyan Cidian* is used as a reference. The [ɵ] vowel inventory is added in particular. In addition, the Gao'an dictionary records the lateral nasal coda as [ŋ̍], but according to investigation it is in practice hard to distinguish from [n̩], so the latter is also added as part of the Gao'an system.
 5. Sinyi (Xinyu City) is a rapidly growing immigrant city with a highly mixed accent; the 1970s–80s generation largely came from rural towns. This input method provides dedicated phonologies for Shui Bei and Shui Xi, the major towns that represent the urban population of Sinyi, and incorporates them into the Sinyi content.
-
-#### Protogom (Protogom)
-
-The Protogom (Protogom) dictionary uses the following tone markers:
-
-| Marker | Traditional tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | — |
-| 2 | yang level | — |
-| 3 | yin rising | — |
-| 4 | yang rising | — |
-| 5 | yin departing | — |
-| 6 | yang departing | — |
-| 7 | yin checked | — |
-| 8 | yang checked | — |
 
 ## References
 
