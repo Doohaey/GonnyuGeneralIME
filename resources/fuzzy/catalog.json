@@ -1491,6 +1491,84 @@
             "kind": "generated",
             "basis": "regional_entering_codas"
           }
+        },
+        {
+          "id": "F328",
+          "match": [
+            "protogom",
+            "",
+            "k"
+          ],
+          "intent": "省略入声 k 尾的输入匹配带尾形式",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F329",
+          "match": [
+            "protogom",
+            "",
+            "p"
+          ],
+          "intent": "省略入声 p 尾的输入匹配带尾形式",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F330",
+          "match": [
+            "protogom",
+            "",
+            "t"
+          ],
+          "intent": "省略入声 t 尾的输入匹配带尾形式",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F331",
+          "match": [
+            "protogom",
+            "k",
+            "p"
+          ],
+          "intent": "入声 k/p 尾互兼容",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F332",
+          "match": [
+            "protogom",
+            "k",
+            "t"
+          ],
+          "intent": "入声 k/t 尾互兼容",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
+        },
+        {
+          "id": "F333",
+          "match": [
+            "protogom",
+            "p",
+            "t"
+          ],
+          "intent": "入声 p/t 尾互兼容",
+          "origin": {
+            "kind": "generated",
+            "basis": "regional_entering_codas"
+          }
         }
       ]
     },

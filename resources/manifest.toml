@@ -83,3 +83,9 @@ id = "ciangngondengnien"
 name_zh = "靖安中源"
 status = "active"
 path = "regions/ciangngondengnien/region.toml"
+
+[[regions]]
+id = "protogom"
+name_zh = "构拟赣语共同祖先"
+status = "active"
+path = "regions/protogom/region.toml"
