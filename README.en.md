@@ -767,7 +767,7 @@ Second-scheme finals are formed by combining the vowel table and codas directly.
 | High | i[i] | y[y] | ir[ɨ] | yr[ʉ] | ur[ɯ] | u[u] |
 |  | ir[ɪ] | y[ʏ] | — | — | u[ʊ] | — |
 | Close-mid | e[e] | oe[ø] | er[ɘ] | eo[ɵ] | er[ɤ] | o[o] |
-| Mid | — | — | er[ə] | — | — | — |
+| Mid | — | — | er[ə][ɚ] | — | — | — |
 | Open-mid | ee[ɛ] | oe[œ] | er[ɜ] | — | ea[ʌ] | oo[ɔ] |
 |  | ae[æ] | — | ar[ɐ] | eo[ɞ] | — | — |
 | Low | a[a] | oe[ɶ] | — | — | a[ɑ] | oa[ɒ] |
