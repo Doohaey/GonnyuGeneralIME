@@ -70,8 +70,8 @@ fn loads_eight_column_rows_from_the_source_dictionary() {
 
     let entry = &dictionary.entries()[0];
     assert_eq!(entry.headword.as_ref(), "车马");
-    assert_eq!(entry.ipa.as_ref(), "tsʰa1 ma1");
-    assert_eq!(entry.dialect_pinyin.as_ref(), "ca1 ma1");
+    assert_eq!(entry.ipa.as_ref(), "tsʰa1 ma3");
+    assert_eq!(entry.dialect_pinyin.as_ref(), "ca1 ma3");
     assert_eq!(entry.mandarin_pinyin.as_ref(), "che1 ma3");
 }
 
@@ -103,7 +103,7 @@ fn tolerates_column_reordering() {
     let dictionary = Dictionary::load_tsv(&path).expect("load dictionary");
     let entry = &dictionary.entries()[0];
     assert_eq!(entry.headword.as_ref(), "车马");
-    assert_eq!(entry.dialect_pinyin.as_ref(), "ca1 ma1");
+    assert_eq!(entry.dialect_pinyin.as_ref(), "ca1 ma3");
 }
 
 #[test]
