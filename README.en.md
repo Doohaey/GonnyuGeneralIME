@@ -909,7 +909,7 @@ Copyright in the project documentation belongs to the rights holder, with all ri
 
 ### Acknowledgements
 
-Special thanks to @豫章鸿也 for extensive advice on the project’s romanisation and character and word choices.
+Special thanks to **@豫章鸿也** for extensive advice on the project’s romanisation and character and word choices.
 
 Thanks also to **岭北南安**, whose work on the geographical distribution of Jiangxi vocabulary provided important inspiration for this input method.
 
