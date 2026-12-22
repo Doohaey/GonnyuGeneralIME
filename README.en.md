@@ -23,8 +23,8 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
 
 ## Release 1.4.1
 
-- fix: Standardize candidate annotation labels.
-- data: Revise Lancong entries and IPA notation.
+- fix: Standardize candidate annotations and palatal nasal notation.
+- data: Revise dictionary entries and IPA notation across regions.
 - docs: Sync the English notes on reconstructed Gan.
 
 ## Contents
