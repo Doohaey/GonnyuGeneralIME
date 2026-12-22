@@ -21,17 +21,16 @@ Currently supports: **Lancong (Nanchang), Fenni (Fenyi), Fungcen (Fengcheng), Di
 
 Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fungcen, Yikyan-Henfeng, Sinyi (Xinyu), and Goungon (Gao'an). Other installation options are available in the [Installation](#installation) section below.
 
-## Release 1.3.12
+## Release 1.4.1
 
-- feat: Add the Protogom reconstructed Gan dictionary.
-- fix: Improve second-scheme spelling and tone support.
-- docs: Add a reference and correct regional documentation and input compatibility.
-- data: Update the Lancong (Nanchang) dictionary.
+- fix: Standardize candidate annotation labels.
+- data: Revise Lancong entries and IPA notation.
+- docs: Sync the English notes on reconstructed Gan.
 
 ## Contents
 
 - [GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method](#gonnyugeneralime--a-general-gongan-chinese-input-method)
-  - [Release 1.3.12](#release-1312)
+  - [Release 1.4.1](#release-141)
   - [Contents](#contents)
   - [Overview](#overview)
     - [What it provides](#what-it-provides)
