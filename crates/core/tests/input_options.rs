@@ -70,7 +70,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
                     .annotation
                     .as_deref()
                     .unwrap_or("")
-                    .contains("[联]多少"),
+                    .contains("[近]多少"),
                 synonyms
             );
             assert_eq!(
@@ -95,7 +95,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
                     .annotation
                     .as_deref()
                     .unwrap_or("")
-                    .contains("[不习用]"),
+                    .contains("[少用]"),
                 relations
             );
         }

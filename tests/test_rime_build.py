@@ -76,10 +76,10 @@ def test_synonyms_are_separate_from_gan_mandarin_relations_and_characters_surviv
         synonyms = build_synonym_relations(entries)
         assert synonyms["几多"] == ["多少"]
         assert synonyms["多少"] == ["几多"]
-        assert "[联]" not in annotations["几多"]
+        assert "[近]" not in annotations["几多"]
         assert "多少" not in after.get("几多", [])
         assert "这" in annotations
-        assert ("[不习用]" in annotations["这"]) == relations
+        assert ("[少用]" in annotations["这"]) == relations
         assert ("放牛" in annotations) == relations
         if relations:
             assert after["䁐牛"] == ["放牛"]
@@ -446,8 +446,8 @@ def test_builds_rime_dictionary_annotations_and_relations(tmp_path: Path) -> Non
     )
     assert '["䁐牛"] = {"放牛"}' in data
     # Associations contain related headwords, not reading spellings.  Keep this
-    # regression check tied to the canonical 南昌 relation in the source data.
-    assert '["我"] = {"咱"}' in data
+    # regression check tied to a canonical 南昌 relation in the source data.
+    assert '["几多"] = {"多少"}' in data
     assert "\t`\t" not in dictionary
     assert " defaults = {" not in data
     assert "gannyu_default_processor" not in schema
@@ -556,7 +556,7 @@ def test_rime_mandarin_only_annotation_includes_dialect_reading() -> None:
         Entry("混混", "", "fen5 fen5", "hun4 hun4", "官", "", 100, "", ""),
     ])
 
-    assert annotations["混混"] == "[不习用] fen5 fen5"
+    assert annotations["混混"] == "[少用] fen5 fen5"
 
 
 def test_rime_heteronym_word_annotation_marks_only_second_reading() -> None:

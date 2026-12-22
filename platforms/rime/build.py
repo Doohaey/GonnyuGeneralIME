@@ -406,7 +406,7 @@ def build_metadata(entries: list[Entry], reading_mode: str = "both", include_syn
             own = aggregate(word, include_mandarin=True)
         parts: list[str] = []
         if is_mandarin:
-            parts.append("[不习用]")
+            parts.append("[少用]")
             if own:
                 parts.append(own)
             reverse = []
@@ -414,7 +414,7 @@ def build_metadata(entries: list[Entry], reading_mode: str = "both", include_syn
                 reading = aggregate(gan)
                 reverse.append(f"{gan}（{reading}）" if reading else gan)
             if reverse:
-                parts.append("[习用]" + "/".join(reverse))
+                parts.append("[惯用]" + "/".join(reverse))
         else:
             if own:
                 parts.append(own)
@@ -423,7 +423,7 @@ def build_metadata(entries: list[Entry], reading_mode: str = "both", include_syn
                 parts.append("[义]" + "/".join(mandarins))
         linked = sorted(associates.get(word, set()))
         if linked:
-            parts.append("[联]" + "/".join(linked))
+            parts.append("[近]" + "/".join(linked))
         if parts:
             annotations[word] = " ".join(parts)
 
