@@ -573,6 +573,8 @@ The Lancong (Nanchang) dictionary uses seven tone markers:
 | 6 | yin checked | 5 |
 | 7 | yang checked | 1 or 2 |
 
+When yin departing syllables are aspirated, their pitch value approaches that of rising.
+
 ##### Fungcen (Fengcheng)
 
 The Fungcen (Fengcheng) dictionary uses six tone markers:
