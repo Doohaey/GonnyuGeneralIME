@@ -31,13 +31,11 @@
 乜烂	mie1 lan6	miê1 lan5	mie1 lan4	赣	烂熟	lan4 shu2	60000		
 唆奅	so1 pʰau1	so1 pau1	suo1 pao4	赣	吹牛	chui1 niu2	200000		
 细伢子	ɕi5 ŋa5 tsɿ3	xi4 nga4 zï3	xi4 ya2 zi5	赣	小孩子	xiao3 hai2 zi5	125000		
-许只	he3 tsat7	hê3 zat6	xu3 zhi3	赣	那个	na4 ge5	325000		
+许只	he3 tsat7	hê3 zat6	xu3 zhi1	赣	那个	na4 ge5	325000		
 许里	he3 li3	hê3 li3	xu3 li3	赣	那里	na4 li3	125000		
 箇里	ko3 li3	go3 li3	ge4 li3	赣	这里	zhe4 li3	175000		
 箇只	ko3 tsat7	go3 zat6	ge4 zhi1	白	这个	zhe4 ge4	350000	这	
 箇个	ko3 ko5	go3 go4	ge4 ge4	赣	这个	zhe4 ge4	350000		
-该个	kai1 ko5	gai1 go4	gai1 ge4	赣	这个	zhe4 ge4	125000		
-该只	kai1 tsat7	gai1 zat6	gai1 zhi1	白	这个	zhe4 ge4	100000		
 该里	kai1 li3	gai1 li3	gai1 li3	赣	这里	zhe4 li3	100000		
 崽哩子	tsai3 li0 tsɿ3	zai3 li0 zï3	zai3 li1 zi5	赣	男孩子	nan2 hai2 zi	105000		
 女崽子	ȵy3 tsai3 tsɿ3	nyu3 zai3 zï3	nv3 zai3 zi5	赣	女孩子	nv3 hai2 zi	150000		
@@ -131,8 +129,8 @@
 跌格子	tiɛt7 kiɛt7 tsɿ3	diêt6 giêt6 zï3	die1 ge2 zi5	赣	摆谱	bai3 pu3	125000	排面/排场	
 摊尸	tʰan1 sɿ1	tan1 sï1	tan1 shi1	赣	躺平	tang3 ping2	150000	躺着	
 跑火	pʰau3 fo3	pau3 fo3	pao3 huo3	赣	走运	zou3 yun4	100000	运气好/好运/幸福	
-被火	pʰi5 fo3	pi4 fo3	bei4 huo3	赣	被子	bei4 zi5	100000	衣被	
-哪只	la3 tsat7	la3 zat6	na3 zhi3	白	哪个	na3 ge5	330000	哪	
+被火	pʰi3 fo3	pi3 fo3	bei4 huo3	赣	被子	bei4 zi5	100000	衣被	
+哪只	la3 tsat7	la3 zat6	na3 zhi1	白	哪个	na3 ge5	330000	哪	
 䁐到	iɑŋ5 tau5	yang4 dau4	ying1 dao4	赣	看住	kan4 zhu4	100000	看守/䁐	
 刑人	ɕin5 ȵin5	xin4 nin4	xing2 ren2	赣	坑人	keng1 ren2	100000	欺负/整人	
 哇呀吔	ua1 ŋa5 ie2	wa1 nga4 yê2	wa5 ya5 ye3	赣	哇塞	wa1 sai1	100000		
@@ -148,7 +146,7 @@
 擉咑姆娘	tsʰɔʔ7 taʔ7 m6 ȵiɔŋ5	cok6 dak6 m5 niong4	chuo4 da1 mu3 niang2	赣	操你妈	cao1 ni3 ma1	130000	我操/卧槽/我去	
 却剥	tɕʰiɔʔ7 pɔʔ7	qiok6 bok6	que4 bo1	赣	卑劣	bei1 lie4	100000	坏/龌龊	
 我擉	ŋo3 tsʰɔʔ7	ngo3 cok6	wo3 chuo4	赣	我操	wo3 cao1	100000	我去	
-嘎死了	ka2 sɿ3 liɛu0	ga2 sï3 liêu0	ga1 si3 le5	赣	完了蛋	wan2 le5 dan4	100000	去了货	
+嘎死了	ka5 sɿ3 liɛu0	ga4 sï3 liêu0	ga1 si3 le5	赣	完了蛋	wan2 le5 dan4	100000	去了货	
 去货	tɕʰie3 ɸo5	qiê3 fo4	qu4 huo4	白	完蛋	wan2 dan4	125000	去了货	
 去了货	tɕʰie3 liɛu0 ɸo5	qiê3 liêu0 fo4	qu4 le5 huo4	白	糟糕	zao1 gao1	125000	去货	
 蛤蟆仁子	ha5 ma0 lɨn5 tsɿ3	ha4 ma0 len4 zï3	ha2 ma5 ren2 zi5	赣	蝌蚪	ke1 dou3	125000		
@@ -544,11 +542,11 @@
 油洌了	iu5 lie6 liɛu0	yiu4 liê5 liêu0	you2 lie4 le5	赣	油腻	you2 ni4	100000		
 净细	tɕʰiɑŋ6 ɕi0	qiang5 xi0	jing4 xi4	白	珍惜/爱惜	zhen1 xi1/ai4 xi1	100000		
 好是	hau3 sɿ6	hau3 sï5	hao3 shi4	赣	不如/还不如	bu4 ru2/hai2 bu4 ru2	100000		
-窜死	tsʰon5 sɿ3	con4 sï3	cuan4 si3	赣	乱跑	luan4 pao3	140000		
-窜死修坟	tsʰon5 sɿ3 ɕiu1 fɨn5	con4 sï3 xiu1 fen4	cuan4 si3 xiu1 fen2	赣	乱跑	luan4 pao3	100000		
+窜死	tsʰon3 sɿ3	con3 sï3	cuan4 si3	赣	乱跑	luan4 pao3	140000		
+窜死修坟	tsʰon3 sɿ3 ɕiu1 fɨn5	con3 sï3 xiu1 fen4	cuan4 si3 xiu1 fen2	赣	乱跑	luan4 pao3	100000		
 劈塞	pʰiaʔ7 sɛt7	piak6 sêt6	pi1 sai1	赣	满满当当	man3 man3 dang1 dang1	100000		
 搦得	laʔ7 tɛt7	lak6 dêt6	nuo4 de2	白	拿给/拿到/给	na2 gei3/na2 dao4/gei3	86865		
-撑清	tsʰɑŋ5 tɕʰin1	cang4 qin1	cheng1 qing1	文	弄懂	nong4 dong3	56489		
+撑清	tsʰɑŋ3 tɕʰin1	cang3 qin1	cheng1 qing1	文	弄懂	nong4 dong3	56489		
 嘢哩嘢屑	ye6 li0 ye6 ɕiɛt7	yuê5 li0 yuê5 xiêt6	ye3 li1 ye3 xie4	赣	邋里邋遢	la1 li3 la1 ta1	100000		
 零碎	liɑŋ5 sui5	liang4 sui4	ling2 sui4	白	零食	ling2 shi2	246845		
 匍到	pʰu2 tau5	pu2 dau4	pu2 dao4	赣	趴着	pa1 zhe5	56972		
@@ -570,7 +568,7 @@
 朝到	tsʰɛu2 tau0	cêu2 dau0	chao2 dao4	赣	朝着	chao2 zhe5	797		
 当到	tɔŋ1 tau0	dong1 dau0	dang1 dao4	赣	当着	dang1 zhe5	665		
 为到	ui6 tau0	wi5 dau0	wei4 dao4	赣	为着	wei4 zhe5	622		
-趁到	tsʰɨn5 tau0	cen4 dau0	chen4 dao4	赣	趁着	chen4 zhe5	531		
+趁到	tsʰɨn3 tau0	cen3 dau0	chen4 dao4	赣	趁着	chen4 zhe5	531		
 冲到	tsʰuŋ1 tau0	cung1 dau0	chong1 dao4	赣	冲着	chong1 zhe5	503		
 借到	tɕia5 tau0	jia4 dau0	jie4 dao4	赣	借着	jie4 zhe5	458		
 赶到	kon3 tau0	gon3 dau0	gan3 dao4	赣	赶着	gan3 zhe5	403		
@@ -630,7 +628,7 @@
 䐁上	tuʔ7 sɔŋ6	duk6 song5	zhuo2 shang4	赣	底部	di3 bu4	100000		
 䐁下	tuʔ7 ha6	duk6 ha5	zhuo2 xia4	赣	底部	di3 bu4	100000		
 到䐁	tau5 tuʔ7	dau4 duk6	dao4 zhuo2	赣	到头	dao4 tou2	100000		
-哪只人	la3 tsat7 ȵin5	la3 zat6 nin4	na3 zhi3 ren2	白	谁		14429		
+哪只人	la3 tsat7 ȵin5	la3 zat6 nin4	na3 zhi1 ren2	白	谁		14429		
 箇是	ko3 sɿ6	go3 sï5	ge4 shi4	赣	这是	zhe4 shi4	10428		
 许就	he3 tɕʰiu6	hê3 qiu5	xu3 jiu4	赣	那就	na4 jiu4	1		
 䁐牛	iɑŋ5 ȵiu5	yang4 niu4	ying1 niu2	赣	放牛	fang4 niu2	156320		
@@ -811,7 +809,7 @@
 一十二三岁	it7 ɕit8 ɵ6 san1 sui5	yit6 xit7 eo5 san1 sui4	yi1 shi2 er4 san1 sui4	白	十二三岁	shi2 er4 san1 sui4	37		
 一十五里	it7 ɕit8 ŋ̍3 li3	yit6 xit7 ng3 li3	yi1 shi2 wu3 li3	白	十五里	shi2 wu3 li3	37		
 第一十二卷	tʰi6 it7 ɕit8 ɵ6 tɕyon3	ti5 yit6 xit7 eo5 jyuon3	di4 yi1 shi2 er4 juan3	白	第十二卷	di4 shi2 er4 juan3	37		
-一十几只	it7 ɕit8 tɕi3 tsɿʔ7	yit6 xit7 ji3 zïk6	yi1 shi2 ji3 zhi1	白	十几只	shi2 ji3 zhi1	36		
+一十几只	it7 ɕit8 tɕi3 tsat7	yit6 xit7 ji3 zat6	yi1 shi2 ji3 zhi1	白	十几只	shi2 ji3 zhi1	36		
 一十几次	it7 ɕit8 tɕi3 tsʰɿ3	yit6 xit7 ji3 cï3	yi1 shi2 ji3 ci4	白	十几次	shi2 ji3 ci4	36		
 第一十三次	tʰi6 it7 ɕit8 san1 tsʰɿ3	ti5 yit6 xit7 san1 cï3	di4 yi1 shi2 san1 ci4	白	第十三次	di4 shi2 san1 ci4	36		
 一十二名	it7 ɕit8 ɵ6 miɑŋ5	yit6 xit7 eo5 miang4	yi1 shi2 er4 ming2	白	十二名	shi2 er4 ming2	35		
@@ -841,7 +839,7 @@
 一十五卷	it7 ɕit8 ŋ̍3 tɕyon3	yit6 xit7 ng3 jyuon3	yi1 shi2 wu3 juan3	白	十五卷	shi2 wu3 juan3	24		
 一十六条	it7 ɕit8 liuʔ7 tʰiɛu2	yit6 xit7 liuk6 tiêu2	yi1 shi2 liu4 tiao2	白	十六条	shi2 liu4 tiao2	24		
 一十几丈	it7 ɕit8 tɕi3 tsʰɔŋ6	yit6 xit7 ji3 cong5	yi1 shi2 ji3 zhang4	白	十几丈	shi2 ji3 zhang4	24		
-一十几倍	it7 ɕit8 tɕi3 pʰi5	yit6 xit7 ji3 pi4	yi1 shi2 ji3 bei4	白	十几倍	shi2 ji3 bei4	24		
+一十几倍	it7 ɕit8 tɕi3 pʰi3	yit6 xit7 ji3 pi3	yi1 shi2 ji3 bei4	白	十几倍	shi2 ji3 bei4	24		
 一十几张	it7 ɕit8 tɕi3 tsɔŋ1	yit6 xit7 ji3 zong1	yi1 shi2 ji3 zhang1	白	十几张	shi2 ji3 zhang1	24		
 一十多岁	it7 ɕit8 to1 sui5	yit6 xit7 do1 sui4	yi1 shi2 duo1 sui4	白	十多岁	shi2 duo1 sui4	24		
 一十三招	it7 ɕit8 san1 tsɛu1	yit6 xit7 san1 zêu1	yi1 shi2 san1 zhao1	白	十三招		23		
@@ -866,7 +864,7 @@
 一十四载	it7 ɕit8 sɿ5 tsai0	yit6 xit7 sï4 zai0	yi1 shi2 si4 zai4	白	十四载	shi2 si4 zai4	19		
 三十一日	san1 ɕit8 it7 ȵit7	san1 xit7 yit6 nit6	san1 shi2 yi1 ri4	白	三十一天		18		
 一十一二岁	it7 ɕit8 it7 ɵ6 sui5	yit6 xit7 yit6 eo5 sui4	yi1 shi2 yi1 er4 sui4	白	十一二岁	shi2 yi1 er4 sui4	18		
-一十五只	it7 ɕit8 ŋ̍3 tsɿʔ7	yit6 xit7 ng3 zïk6	yi1 shi2 wu3 zhi3	白	十五只	shi2 wu3 zhi3	18		
+一十五只	it7 ɕit8 ŋ̍3 tsat7	yit6 xit7 ng3 zat6	yi1 shi2 wu3 zhi1	白	十五只	shi2 wu3 zhi3	18		
 一十余条	it7 ɕit8 y5 tʰiɛu2	yit6 xit7 yu4 tiêu2	yi1 shi2 yu2 tiao2	白	十余条	shi2 yu2 tiao2	18		
 一十余米	it7 ɕit8 y5 mi3	yit6 xit7 yu4 mi3	yi1 shi2 yu2 mi3	白	十余米	shi2 yu2 mi3	18		
 一十几部	it7 ɕit8 tɕi3 pʰu6	yit6 xit7 ji3 pu5	yi1 shi2 ji3 bu4	白	十几部	shi2 ji3 bu4	18		
@@ -881,7 +879,7 @@
 一十几根	it7 ɕit8 tɕi3 kiɛn1	yit6 xit7 ji3 giên1	yi1 shi2 ji3 gen1	白	十几根	shi2 ji3 gen1	17		
 一十几辆	it7 ɕit8 tɕi3 liɔŋ3	yit6 xit7 ji3 liong3	yi1 shi2 ji3 liang4	白	十几辆	shi2 ji3 liang4	17		
 一十几颗	it7 ɕit8 tɕi3 kʰuo1	yit6 xit7 ji3 kuo1	yi1 shi2 ji3 ke1	白	十几颗	shi2 ji3 ke1	17		
-一十余只	it7 ɕit8 y5 tsɿʔ7	yit6 xit7 yu4 zïk6	yi1 shi2 yu2 zhi3	白	十余只	shi2 yu2 zhi3	16		
+一十余只	it7 ɕit8 y5 tsat7	yit6 xit7 yu4 zat6	yi1 shi2 yu2 zhi1	白	十余只	shi2 yu2 zhi3	16		
 一十余枝	it7 ɕit8 y5 tsɿ1	yit6 xit7 yu4 zï1	yi1 shi2 yu2 zhi1	白	十余枝	shi2 yu2 zhi1	16		
 一十几头	it7 ɕit8 tɕi3 tʰɛu2	yit6 xit7 ji3 têu2	yi1 shi2 ji3 tou2	白	十几头	shi2 ji3 tou2	16		
 第一十一轮	tʰi6 it7 ɕit8 it7 lɨn5	ti5 yit6 xit7 yit6 len4	di4 yi1 shi2 yi1 lun2	白	第十一轮	di4 shi2 yi1 lun2	16		
@@ -939,7 +937,7 @@
 三四日	san1 sɿ5 ȵit7	san1 sï4 nit6	san1 si4 ri4	白	三四天		11		
 一十二位	it7 ɕit8 ɵ6 ui6	yit6 xit7 eo5 wi5	yi1 shi2 er4 wei4	白	十二位	shi2 er4 wei4	11		
 一十余位	it7 ɕit8 y5 ui6	yit6 xit7 yu4 wi5	yi1 shi2 yu2 wei4	白	十余位	shi2 yu2 wei4	11		
-一十多处	it7 ɕit8 to1 tsʰu3	yit6 xit7 do1 cu3	yi1 shi2 duo1 chu4	白	十多处	shi2 duo1 chu4	11		
+一十多处	it7 ɕit8 to1 tɕʰy3	yit6 xit7 do1 qyu3	yi1 shi2 duo1 chu3	白	十多处	shi2 duo1 chu4	11		
 百分之一十四	paʔ7 fɨn1 tsɿ1 it7 ɕit8 sɿ5	bak6 fen1 zï1 yit6 xit7 sï4	bai3 fen1 zhi1 yi1 shi2 si4	白	百分之十四	bai3 fen1 zhi1 shi2 si4	11		
 一十一卷	it7 ɕit8 it7 tɕyon5	yit6 xit7 yit6 jyuon4	yi1 shi2 yi1 juan4	白	十一卷	shi2 yi1 juan4	10		
 一十三条	it7 ɕit8 san1 tʰiɛu2	yit6 xit7 san1 tiêu2	yi1 shi2 san1 tiao2	白	十三条	shi2 san1 tiao2	10		
@@ -949,7 +947,7 @@
 一十八位	it7 sɨt8 pat7 ui6	yit6 set7 bat6 wi5	yi1 shi2 ba1 wei4	文	十八位	shi2 ba1 wei4	10		
 一十六卷	it7 ɕit8 liuʔ7 tɕyon3	yit6 xit7 liuk6 jyuon3	yi1 shi2 liu4 juan3	白	十六卷	shi2 liu4 juan3	10		
 一十几匹	it7 ɕit8 tɕi3 pʰi2	yit6 xit7 ji3 pi2	yi1 shi2 ji3 pi3	白	十几匹	shi2 ji3 pi3	10		
-一十几处	it7 ɕit8 tɕi3 tsʰu3	yit6 xit7 ji3 cu3	yi1 shi2 ji3 chu4	白	十几处	shi2 ji3 chu4	10		
+一十几处	it7 ɕit8 tɕi3 tɕʰy3	yit6 xit7 ji3 qyu3	yi1 shi2 ji3 chu3	白	十几处	shi2 ji3 chu4	10		
 一十几户	it7 ɕit8 tɕi3 fu6	yit6 xit7 ji3 fu5	yi1 shi2 ji3 hu4	白	十几户	shi2 ji3 hu4	10		
 一十几架	it7 ɕit8 tɕi3 ka5	yit6 xit7 ji3 ga4	yi1 shi2 ji3 jia4	白	十几架	shi2 ji3 jia4	10		
 一十四五	it7 ɕit8 sɿ5 ŋ̍3	yit6 xit7 sï4 ng3	yi1 shi2 si4 wu3	白	十四五	shi2 si4 wu3	10		
@@ -995,9 +993,9 @@
 一十三载	it7 ɕit8 san1 tsai0	yit6 xit7 san1 zai0	yi1 shi2 san1 zai4	白	十三载	shi2 san1 zai4	8		
 一十三部	it7 ɕit8 san1 pʰu6	yit6 xit7 san1 pu5	yi1 shi2 san1 bu4	白	十三部	shi2 san1 bu4	8		
 一十二万分	it7 ɕit8 ɵ6 uan6 fɨn1	yit6 xit7 eo5 wan5 fen1	yi1 shi2 er4 wan4 fen1	白	十二万分	shi2 er4 wan4 fen1	8		
-一十二处	it7 ɕit8 ɵ6 tsʰu3	yit6 xit7 eo5 cu3	yi1 shi2 er4 chu4	白	十二处	shi2 er4 chu4	8		
+一十二处	it7 ɕit8 ɵ6 tɕʰy3	yit6 xit7 eo5 qyu3	yi1 shi2 er4 chu3	白	十二处	shi2 er4 chu4	8		
 一十余块	it7 ɕit8 y5 kʰuai3	yit6 xit7 yu4 kuai3	yi1 shi2 yu2 kuai4	白	十余块	shi2 yu2 kuai4	8		
-一十余处	it7 ɕit8 y5 tsʰu3	yit6 xit7 yu4 cu3	yi1 shi2 yu2 chu4	白	十余处	shi2 yu2 chu4	8		
+一十余处	it7 ɕit8 y5 tɕʰy3	yit6 xit7 yu4 qyu3	yi1 shi2 yu2 chu3	白	十余处	shi2 yu2 chu4	8		
 一十余张	it7 ɕit8 y5 tsɔŋ1	yit6 xit7 yu4 zong1	yi1 shi2 yu2 zhang1	白	十余张	shi2 yu2 zhang1	8		
 一十八尊	it7 ɕit8 pat7 tsun1	yit6 xit7 bat6 zun1	yi1 shi2 ba1 zun1	白	十八尊	shi2 ba1 zun1	8		
 一十八棵	it7 ɕit8 pat7 kʰuo1	yit6 xit7 bat6 kuo1	yi1 shi2 ba1 ke1	白	十八棵	shi2 ba1 ke1	8		
@@ -1019,13 +1017,13 @@
 一十五名	it7 ɕit8 ŋ̍3 miɑŋ5	yit6 xit7 ng3 miang4	yi1 shi2 wu3 ming2	白	十五名		7		
 一十八位	it7 ɕit8 pat7 ui6	yit6 xit7 bat6 wi5	yi1 shi2 ba1 wei4	白	十八位		7		
 一十一个月	it7 ɕit8 it7 ko5 ȵyot8	yit6 xit7 yit6 go4 nyuot7	yi1 shi2 yi2 ge4 yue4	赣	十一个月	shi2 yi2 ge4 yue4	7		
-一十一处	it7 ɕit8 it7 tsʰu3	yit6 xit7 yit6 cu3	yi1 shi2 yi1 chu4	白	十一处	shi2 yi1 chu4	7		
+一十一处	it7 ɕit8 it7 tɕʰy3	yit6 xit7 yit6 qyu3	yi1 shi2 yi1 chu3	白	十一处	shi2 yi1 chu4	7		
 一十一点半	it7 ɕit8 it7 tiɛn3 pon5	yit6 xit7 yit6 diên3 bon4	yi1 shi2 yi4 dian3 ban4	白	十一点半	shi2 yi4 dian3 ban4	7		
 一十一篇	it7 ɕit8 it7 pʰiɛn1	yit6 xit7 yit6 piên1	yi1 shi2 yi1 pian1	白	十一篇	shi2 yi1 pian1	7		
 一十一部	it7 ɕit8 it7 pʰu6	yit6 xit7 yit6 pu5	yi1 shi2 yi1 bu4	白	十一部	shi2 yi1 bu4	7		
 一十三位	it7 ɕit8 san1 ui6	yit6 xit7 san1 wi5	yi1 shi2 san1 wei4	白	十三位	shi2 san1 wei4	7		
 一十三卷	it7 ɕit8 san1 tɕyon3	yit6 xit7 san1 jyuon3	yi1 shi2 san1 juan3	白	十三卷	shi2 san1 juan3	7		
-一十二只	it7 ɕit8 ɵ6 tsɿʔ7	yit6 xit7 eo5 zïk6	yi1 shi2 er4 zhi3	白	十二只	shi2 er4 zhi3	7		
+一十二只	it7 ɕit8 ɵ6 tsat7	yit6 xit7 eo5 zat6	yi1 shi2 er4 zhi1	白	十二只	shi2 er4 zhi3	7		
 一十二招	it7 ɕit8 ɵ6 tsɛu1	yit6 xit7 eo5 zêu1	yi1 shi2 er4 zhao1	白	十二招	shi2 er4 zhao1	7		
 一十二支	it7 ɕit8 ɵ6 tsɿ1	yit6 xit7 eo5 zï1	yi1 shi2 er4 zhi1	白	十二支	shi2 er4 zhi1	7		
 一十二章	it7 ɕit8 ɵ6 tsɔŋ1	yit6 xit7 eo5 zong1	yi1 shi2 er4 zhang1	白	十二章	shi2 er4 zhang1	7		
@@ -1037,7 +1035,7 @@
 一十八两	it7 ɕit8 pat7 liɔŋ3	yit6 xit7 bat6 liong3	yi1 shi2 ba1 liang3	白	十八两	shi2 ba1 liang3	7		
 一十八卷	it7 ɕit8 pat7 tɕyon3	yit6 xit7 bat6 jyuon3	yi1 shi2 ba1 juan3	白	十八卷	shi2 ba1 juan3	7		
 一十八块	it7 ɕit8 pat7 kʰuai3	yit6 xit7 bat6 kuai3	yi1 shi2 ba1 kuai4	白	十八块	shi2 ba1 kuai4	7		
-一十八处	it7 ɕit8 pat7 tsʰu3	yit6 xit7 bat6 cu3	yi1 shi2 ba1 chu4	白	十八处	shi2 ba1 chu4	7		
+一十八处	it7 ɕit8 pat7 tɕʰy3	yit6 xit7 bat6 qyu3	yi1 shi2 ba1 chu3	白	十八处	shi2 ba1 chu4	7		
 一十八盘	it7 ɕit8 pat7 pʰon2	yit6 xit7 bat6 pon2	yi1 shi2 ba1 pan2	白	十八盘	shi2 ba1 pan2	7		
 一十八部	it7 ɕit8 pat7 pʰu6	yit6 xit7 bat6 pu5	yi1 shi2 ba1 bu4	白	十八部	shi2 ba1 bu4	7		
 一十八颗	it7 ɕit8 pat7 kʰuo1	yit6 xit7 bat6 kuo1	yi1 shi2 ba1 ke1	白	十八颗	shi2 ba1 ke1	7		
@@ -1049,11 +1047,11 @@
 一十几把	it7 ɕit8 tɕi3 pa3	yit6 xit7 ji3 ba3	yi1 shi2 ji3 ba3	白	十几把	shi2 ji3 ba3	7		
 一十几日	it7 ɕit8 tɕi3 ȵit7	yit6 xit7 ji3 nit6	yi1 shi2 ji3 ri4	白	十几天		7		
 一十几杯	it7 ɕit8 tɕi3 pi1	yit6 xit7 ji3 bi1	yi1 shi2 ji3 bei1	白	十几杯	shi2 ji3 bei1	7		
-一十几片	it7 ɕit8 tɕi3 pʰiɛn5	yit6 xit7 ji3 piên4	yi1 shi2 ji3 pian4	白	十几片	shi2 ji3 pian4	7		
+一十几片	it7 ɕit8 tɕi3 pʰiɛn3	yit6 xit7 ji3 piên3	yi1 shi2 ji3 pian4	白	十几片	shi2 ji3 pian4	7		
 一十几路	it7 ɕit8 tɕi3 lu6	yit6 xit7 ji3 lu5	yi1 shi2 ji3 lu4	白	十几路	shi2 ji3 lu4	7		
 一十几遍	it7 ɕit8 tɕi3 piɛn5	yit6 xit7 ji3 biên4	yi1 shi2 ji3 bian4	白	十几遍	shi2 ji3 bian4	7		
 一十几道	it7 ɕit8 tɕi3 tʰau6	yit6 xit7 ji3 tau5	yi1 shi2 ji3 dao4	白	十几道	shi2 ji3 dao4	7		
-一十多只	it7 ɕit8 to1 tsɿʔ7	yit6 xit7 do1 zïk6	yi1 shi2 duo1 zhi3	白	十多只	shi2 duo1 zhi3	7		
+一十多只	it7 ɕit8 to1 tsat7	yit6 xit7 do1 zat6	yi1 shi2 duo1 zhi1	白	十多只	shi2 duo1 zhi3	7		
 一十多辆	it7 ɕit8 to1 liɔŋ3	yit6 xit7 do1 liong3	yi1 shi2 duo1 liang4	白	十多辆	shi2 duo1 liang4	7		
 好几日	hau3 tɕi3 ȵit7	hau3 ji3 nit6	hao3 ji3 ri4	白	好几天		7		
 第一十一层	tʰi6 it7 ɕit8 it7 tsʰɛn2	ti5 yit6 xit7 yit6 cên2	di4 yi1 shi2 yi1 ceng2	白	第十一层	di4 shi2 yi1 ceng2	7		
@@ -1153,7 +1151,7 @@
 喉咙管子	hɛu2 luŋ5 kuon3 tsɿ3	hêu2 lung4 guon3 zï3	hou2 long2 guan3 zi5	赣	喉管	hou2 guan3	135250		
 搂屎揢眼	lɛu3 sɿ3 kʰaʔ7 ŋan3	lêu3 sï3 kak6 ngan3	lou3 shi3 ke2 yan3	白	扣眼屎	kou4 yan3 shi3	100000		
 脱骨	tʰot7 kuʔ7	tot6 guk6	tuo1 gu3	赣	不牢靠/不可信	bu4 lao2 kao4/bu4 ke3 xin4	135206		
-落只	lɔʔ8 tsat7	lok7 zat6	luo4 zhi3	白	停留	ting2 liu2	100000		
+落只	lɔʔ8 tsat7	lok7 zat6	luo4 zhi1	白	停留	ting2 liu2	100000		
 一蹦一蚻	it7 puŋ5 it7 tsʰat8	yit6 bung4 yit6 cat7	yi1 beng4 yi1 zha2	赣	一蹦一跳	yi1 beng4 yi1 tiao4	13530		
 不尴不尬	pɨt7 kan1 pɨt7 kai5	bet6 gan1 bet6 gai4	bu4 gan1 bu4 ga4	赣	有时候/间或	you3 shi2 hou4/jian4 huo4	56520		
 热和	lɛt7 fo5	lêt6 fo4	re4 huo5	赣	暖和	nuan3 huo5	100000		
@@ -1164,7 +1162,7 @@
 私伢子	sɿ1 ŋa0 tsɿ0	sï1 nga0 zï0	si1 ya2 zi5	赣	私生子	si1 sheng1 zi5	100000		
 私伢崽子	sɿ1 ŋa0 tsai3 tsɿ0	sï1 nga0 zai3 zï0	si1 ya2 zai3 zi5	赣	私生子	si1 sheng1 zi5	100000		
 死远些	sɿ3 yon3 ɕiɛt7	sï3 yuon3 xiêt6	si3 yuan3 xie1	赣	滚蛋	gun3 dan4	100000		
-被火筒	pʰi5 fo0 tʰuŋ2	pi4 fo0 tung2	bei4 huo3 tong3	赣	被筒	bei4 tong3	100000		
+被火筒	pʰi3 fo0 tʰuŋ2	pi3 fo0 tung2	bei4 huo3 tong3	赣	被筒	bei4 tong3	100000		
 皮疯屄躁	pʰi2 fuŋ1 piɛt7 tsau5	pi2 fung1 biêt6 zau4	pi2 feng1 bi1 zao4	赣	烦躁	fan2 zao4	100000		
 痞哩痞气	pʰi3 li0 pʰi3 tɕʰi3	pi3 li0 pi3 qi3	pi3 li1 pi3 qi4	赣	流哩流气	liu2 li1 liu2 qi4	100000		
 昧到良心	mi6 tau0 liɔŋ5 ɕin1	mi5 dau0 liong4 xin1	mei4 dao4 liang2 xin1	赣	违背良心	wei2 bei4 liang2 xin1	100000		
@@ -1219,7 +1217,7 @@
 澄清	tɨn5 tɕʰin1	den4 qin1	deng4 qing1	文	清澈	qing1 che4	139942		
 天聋地哑	tʰiɛn1 luŋ1 tʰi6 ŋa3	tiên1 lung1 ti5 nga3	tian1 long2 di4 ya3	赣	不知天高地厚	bu4 zhi1 tian1 gao1 di4 hou4	13250		
 当昼	tɔŋ1 tɕiu5	dong1 jiu4	dang1 zhou4	赣	中午	zhong1 wu3	15023		
-垫被	tʰiɛn6 pʰi5	tiên5 pi4	dian4 bei4	赣	褥子	ru4 zi5	100000		
+垫被	tʰiɛn6 pʰi3	tiên5 pi3	dian4 bei4	赣	褥子	ru4 zi5	100000		
 潲水	sau5 sui3	sau4 sui3	shao4 shui3	赣	泔水	gan1 shui3	100000		
 哒壮	tat7 tsɔŋ5	dat6 zong4	da2 zhuang4	赣	强壮/壮实	qiang2 zhuang4/zhuang4 shi2	139942		
 莽子	mɑŋ3 tsɿ3	mang3 zï3	mang3 zi5	赣	高个	gao1 ge4	100000		
@@ -1228,7 +1226,7 @@
 揩粗	kʰie6 tsʰu1	kiê5 cu1	kai1 cu1	赣	粗糙	cu1 cao1	100000		
 中瞌	tsuŋ1 kʰɔʔ7	zung1 kok6	zhong1 ke1	赣	打瞌睡	da3 ke1 shui4	100000		
 中瞌困	tsuŋ1 kʰɔʔ7 kʰun3	zung1 kok6 kun3	zhong1 ke1 kun4	赣	打瞌睡	da3 ke1 shui4	100000		
-掯得只头	kʰiɛn6 tɛt7 tsɨt7 tʰɛu2	kiên5 dêt6 zet6 têu2	ken4 de2 zhi3 tou2	赣	低下头	di1 xia4 tou5	100000		
+掯得只头	kʰiɛn6 tɛt7 tsat7 tʰɛu2	kiên5 dêt6 zat6 têu2	ken4 de2 zhi1 tou2	赣	低下头	di1 xia4 tou5	100000		
 掯头	kʰiɛn6 tʰɛu2	kiên5 têu2	ken4 tou2	赣	低头	di1 tou2	100000		
 骚得	sau1 tɛt7	sau1 dêt6	sao1 de2	赣	追上	zhui1 shang4	100000		
 天啊天	tʰiɛn1 ŋa1 tʰiɛn1	tiên1 nga1 tiên1	tian1 a5 tian1	赣	天啊	lao3 tian1 ye2	100000		
@@ -1245,7 +1243,7 @@
 打连	ta3 liɛn5	da3 liên4	da3 lian2	赣	小三	xiao3 san1	100000		
 箇一	ko3 it7	go3 yit6	ge4 yi1	赣	这一	zhe4 yi1	100000		
 嵌得里边	kʰɑŋ1 tɛt0 li3 piɛn1	kang1 dêt0 li3 biên1	qian4 de2 li3 bian1	赣	掺合	can4 he2	100000		
-做正	tsu5 tsɑŋ1	zu4 zang1	zuo4 zheng4	赣	做好	zuo4 hao3	100000		
+做正	tsu5 tsɑŋ5	zu4 zang4	zuo4 zheng4	赣	做好	zuo4 hao3	100000		
 和尚炒吥了庙	uo5 sɔŋ6 tsʰau3 pɨt7 liɛu0 miɛu6	wo4 song5 cau3 bet6 liêu0 miêu5	he2 shang4 chao3 bu4 le5 miao4	赣	倒反天罡	dao3 fan3 tian1 gang1	100000		
 大巴蝉	tʰai6 pa1 sɛn5	tai5 ba1 sên4	da4 ba1 chan2	赣	憨包	han1 bao1	100000		
 嗦啦西	so5 la1 ɕi1	so4 la1 xi1	suo5 la5 xi1	赣	差	cha4	100000		
@@ -1348,7 +1346,7 @@
 杀点子	sat7 tiɛn3 tsɿ3	sat6 diên3 zï3	sha1 dian3 zi5	赣	单挑	dan1 tiao3	100000		
 革紧	kiɛt7 tɕin3	giêt6 jin3	ge2 jin3	赣	很紧	hen3 jin3	100000		
 青痛	tɕʰin1 tʰuŋ3	qin1 tung3	qing1 tong4	赣	很痛	hen3 tong4	100000		
-撑不清	tsʰɑŋ5 pɨt7 tɕʰin1	cang4 bet6 qin1	cheng1 bu4 qing1	赣	弄不懂	nong4 bu4 dong3	128452		
+撑不清	tsʰɑŋ3 pɨt7 tɕʰin1	cang3 bet6 qin1	cheng1 bu4 qing1	赣	弄不懂	nong4 bu4 dong3	128452		
 啰嗦	lo1 so0	lo1 so0	luo1 suo5	赣	难办/难以处理	nan2 ban4/nan2 yi3 chu3 li3	100000		
 打㲃	ta3 tɕiu5	da3 jiu4	da3 jiu4	赣	打转	da3 zhuan4	100000		
 打㲃㲃子	ta3 tɕiu5 tɕiu0 tsɿ0	da3 jiu4 jiu0 zï0	da3 jiu4 jiu4 zi5	赣	打转	da3 zhuan4	100000		
