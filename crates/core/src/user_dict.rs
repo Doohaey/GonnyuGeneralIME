@@ -304,7 +304,7 @@ mod tests {
             entries: HashMap::new(),
             path: std::env::temp_dir().join(format!("user_dict_test_{}.tsv", std::process::id())),
         };
-        dict.add("车马", "ca1 ma1", "che1 ma3");
+        dict.add("车马", "ca1 ma3", "che1 ma3");
         dict
     }
 

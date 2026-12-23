@@ -148,7 +148,7 @@ fn associated_word_suffix(dictionary: &Dictionary, headword: &str) -> Option<Str
     if words.is_empty() {
         None
     } else {
-        Some(format!("[联]{}", words.join("/")))
+        Some(format!("[近]{}", words.join("/")))
     }
 }
 
@@ -223,12 +223,12 @@ fn gan_annotation_impl(
     if parts.is_empty() {
         None
     } else {
-        Some(format!("[习用]{}", parts.join("/")))
+        Some(format!("[惯用]{}", parts.join("/")))
     }
 }
 
 /// Choose the usual Gan reading first, then fall back to a Mandarin-only entry's
-/// own dialect reading so every `[不习用]` candidate has a pronunciation.
+/// own dialect reading so every `[少用]` candidate has a pronunciation.
 fn mandarin_candidate_reading(
     entries: &[&DictionaryEntry],
     tone_values: &HashMap<String, u8>,
@@ -246,14 +246,14 @@ fn mandarin_candidate_reading(
     })
 }
 
-/// Build a `[不习用]` annotation: the usage tag followed by the entry's own
+/// Build a `[少用]` annotation: the usage tag followed by the entry's own
 /// reading (if any) and then the native Gan equivalent(s) (if any).
 fn guan_hua_ci_annotation(
     own_reading: Option<String>,
     gan_reverse: Option<String>,
 ) -> Option<String> {
     let parts: Vec<&str> = [
-        Some("[不习用]"),
+        Some("[少用]"),
         own_reading.as_deref(),
         gan_reverse.as_deref(),
     ]
@@ -313,7 +313,7 @@ fn annotation_for_entry(
     append_associated_suffix(dictionary, &entry.headword, annotation)
 }
 
-/// Generate a `[不习用]` candidate for the Mandarin-equivalent of a Gan entry.
+/// Generate a `[少用]` candidate for the Mandarin-equivalent of a Gan entry.
 ///
 /// Returns `None` if the entry has no `mandarin_word` distinct from its own headword.
 fn mandarin_word_candidates_for_gan_entry(

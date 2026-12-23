@@ -6,7 +6,7 @@ common	rime	et	iêt		额	syllable-final	false	true	primary	ng	输入 nget 匹配
 common	rime	yuen	yuon	yon	渲	syllable-final	false	false	primary	yuen,jyuen,nyuen,qyuen,xyuen	覆盖现有全部 yuon 规范音	none
 common	onset	g	gg			syllable-initial	false	true	primary			none
 common	rime	ue	yue	ye	月	anywhere	false	true	primary	jue,lue,nue,que,xue	ue 系专用桥接，须先于通用 u→yu；只接声母	none
-common	rime	yuet	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue	正确 t 尾兼容到 yuot	none
+common	rime	yuet	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue,gyue,shyue,zzyue	正确 t 尾兼容到 yuot	none
 yikyan-henfeng	rime	oi	uoi			syllable-initial	true	true	primary			none
 yikyan-henfeng	rime	uok	ok			syllable-final	true	false	primary		弋阳 uok 与 ok 双向兼容；可接收前序规则输出，但本规则结果不继续扩展	none
 common	rime	e	ek			syllable-final	false	true	fallback	be,bue,ce,cue,de,due,fe,fue,ge,gue,he,hue,jyue,kue,le,lue,me,mue,nyue,pe,pue,qyue,se,sue,te,tue,we,xyue,ye,yue,ze,zue	普通 e／ir／er→e 级联组合兼容	none
@@ -40,17 +40,17 @@ songau	coda		k			syllable-final	false	true	fallback		自动生成：完整音系
 xyucuenn	rime	yuen	yuênn			syllable-final	false	false	primary		鼻化韵普通 e 输入兼容 ê 拼写	none
 common	rime	e	ê	ɛ	额	anywhere	false	true	primary		e 可单向模糊匹配 ê；匹配片段不得含 ir/er→e 生成的 e	not-derived-from-ir
 common	rime	ee	ê	ɛ	额	anywhere	false	true	primary		ee 可单向匹配帽子 e；匹配片段不得含 ir/er→e 生成的 e	not-derived-from-ir
-common	rime	o	ô	ɔ	高	syllable-final	false	true	primary		o 可单向模糊匹配 ô	none
-common	rime	oo	ô	ɔ	高	syllable-final	false	true	primary		oo 精确输入 ô	none
+common	rime	o	ô	ɔ	高	anywhere	false	true	primary		o 可单向模糊匹配 ô	none
+common	rime	oo	ô	ɔ	高	anywhere	false	true	primary		oo 精确输入 ô	none
 common	rime	u	û	ʊ		anywhere	false	false	primary		u 可单向模糊匹配 û	none
 common	rime	uu	û	ʊ		anywhere	false	true	primary		uu 精确输入 û	none
-common	rime	yue	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue	省略入声尾时兼容到 yuot	none
+common	rime	yue	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue,gyue,shyue,zzyue	省略入声尾时兼容到 yuot	none
 common	rime	wu	v			anywhere	false	false	primary	wu	wu 可单向兼容 v	none
 yikyan-henfeng	rime	on	ong			syllable-final	false	true	primary			none
 common	rime	yoin	yuon	yon	袁	syllable-final	false	false	secondary	yoin	零声母旧写向后兼容	none
 common	rime	vek	yuet			syllable-final	false	true	secondary	jvek,qvek	普通 e／ir／er→e 级联组合兼容	none
 common	rime	ve	yue	ye	月	anywhere	false	true	primary	jve,lve,nve,qve,xve	ve 系专用桥接，须先于通用 v→yu；只接声母	none
-common	rime	v	yu	y	与	anywhere	false	false	primary	b,p,m,f,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh,w	仅已有声母后的 v→yu	none
+common	rime	v	yu	y	与	anywhere	false	false	primary	b,p,m,f,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh,w,bb,dd,gg,zz,zzh,jj	仅已有声母后的 v→yu	none
 common	rime	ieu	êu	ɛu	后	syllable-final	false	false	secondary	h	限定 hieu→hêu	none
 common	rime	ieeu	êu	ɛu	后	syllable-final	false	false	secondary	h	限定 hieeu→hêu	none
 common	rime	yao	yêu	iɛu	妖	syllable-final	false	false	primary	yao	普通话 yao 输入匹配 yêu	none
@@ -74,7 +74,7 @@ common	rime	ieu	eu	ɛu	后	syllable-final	false	false	secondary	h	限定 hieu→
 common	rime	zuon	zon			syllable-final	false	false	primary	zuon	整音节 zuon→zon	none
 common	rime	ciu	ceu			syllable-final	false	false	primary	ciu	整音节 ciu→ceu	none
 common	onset	b	bb			syllable-initial	false	true	primary			none
-common	rime	u	yu	y	与	anywhere	false	false	secondary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh	yu 可从声母后的 u 输入，且 u 不接在 y 后	none
+common	rime	u	yu	y	与	anywhere	false	false	secondary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh,bb,dd,gg,zz,zzh,jj	yu 可从声母后的 u 输入，且 u 不接在 y 后	none
 common	rime	yao	yeu	iɛu	妖	syllable-final	false	false	primary	yao	普通话拼音习惯输入	none
 xyucuenn	rime	an	ann			syllable-final	false	false	primary		遂川鼻化韵可由单 n 韵尾输入匹配 nn 规范写法	none
 common	rime	ep	et			syllable-final	false	true	secondary	guep	普通 e／ir／er→e 级联组合兼容	none
@@ -103,7 +103,7 @@ common	rime	ue	yuek			syllable-final	false	true	fallback	jue,nue,que,xue	普通 
 sinyi	coda	k	t			syllable-final	true	true	secondary			none
 common	rime	ao	au	au	抱	syllable-final	false	true	primary		旧 ao 写法兼容	none
 lancong	rime	fi	fui			syllable-final	false	false	primary	fi	南昌整音节 fi→fui，单向兼容	none
-common	rime	yuek	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue	误写 k 尾仍兼容到 yuot	none
+common	rime	yuek	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue,gyue,shyue,zzyue	误写 k 尾仍兼容到 yuot	none
 goungon	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
 goungon	coda		t			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
 goungon	coda	k	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
@@ -133,3 +133,9 @@ ciangngondengnien	coda	k	p			syllable-final	true	true	secondary		自动生成：
 ciangngondengnien	coda	k	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 ciangngondengnien	coda	p	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 common	rime	wei	wê	ue	喂	anywhere	false	false	primary	wei	零声母 wei 输入兼容 wê（喂 的招呼语读音）	none
+protogom	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+protogom	coda		p			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+protogom	coda		t			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
+protogom	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+protogom	coda	k	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+protogom	coda	p	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none

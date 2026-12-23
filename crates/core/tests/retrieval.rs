@@ -36,13 +36,13 @@ fn lancong_fuzzy() -> FuzzyMap {
 fn source_word_is_retrievable_by_its_dictionary_reading() {
     // Source: resources/regions/lancong/dictionaries/words.tsv, 车马.
     let dictionary = lancong_dictionary();
-    let results = retrieve(&dictionary, &lancong_fuzzy(), &HashMap::new(), "ca1ma1");
+    let results = retrieve(&dictionary, &lancong_fuzzy(), &HashMap::new(), "ca1ma3");
     let candidate = results
         .iter()
         .find(|candidate| candidate.text == "车马")
         .expect("source dictionary word should be retrieved");
     assert_eq!(candidate.layer, RetrievalLayer::GannyuExact);
-    assert_eq!(candidate.ipa.as_deref(), Some("tsʰa1 ma1"));
+    assert_eq!(candidate.ipa.as_deref(), Some("tsʰa1 ma3"));
 }
 
 #[test]
@@ -61,7 +61,7 @@ fn manual_segments_accept_the_source_word_syllables() {
         &dictionary,
         &lancong_fuzzy(),
         &HashMap::new(),
-        "ca1 ma1",
+        "ca1 ma3",
         None,
     );
     assert!(results.iter().any(|candidate| candidate.text == "车马"));
@@ -71,7 +71,7 @@ fn manual_segments_accept_the_source_word_syllables() {
 fn sentence_input_segments_a_source_dictionary_word() {
     // Source: resources/regions/lancong/dictionaries/words.tsv, 车马.
     let dictionary = lancong_dictionary();
-    let segments = segment_sentence(&dictionary, &lancong_fuzzy(), &HashMap::new(), "ca1ma1");
+    let segments = segment_sentence(&dictionary, &lancong_fuzzy(), &HashMap::new(), "ca1ma3");
     assert!(segments
         .iter()
         .flatten()
@@ -86,7 +86,7 @@ fn sentence_input_returns_a_source_word_candidate() {
         &dictionary,
         &lancong_fuzzy(),
         &HashMap::new(),
-        "ca1ma1",
+        "ca1ma3",
         None,
     );
     assert!(candidates.iter().any(|candidate| candidate.text == "车马"));

@@ -112,7 +112,7 @@ function M.func(input, env)
     if enabled and data.synonyms and require("gannyu_input_options").enabled(env, "synonyms") then
       local words = data.synonyms[candidate.text]
       if words and #words > 0 then
-        candidate.comment = candidate.comment .. (candidate.comment == "" and "" or " ") .. "[联]" .. table.concat(words, "/")
+        candidate.comment = candidate.comment .. (candidate.comment == "" and "" or " ") .. "[近]" .. table.concat(words, "/")
       end
     end
     yield(candidate)

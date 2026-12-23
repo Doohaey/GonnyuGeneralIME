@@ -1180,13 +1180,13 @@ mod tests {
     #[test]
     fn add_user_word_invalidates_sentence_prefix_cache() {
         let mut pipeline = pipeline_with_temp_user_dict();
-        let input = "ca1ma1";
+        let input = "ca1ma3";
         pipeline
             .sentence_prefix_cache
             .borrow_mut()
             .insert(("stale".to_string(), 1), Vec::new());
 
-        assert!(pipeline.add_user_word("车马", "ca1 ma1", "che1 ma3"));
+        assert!(pipeline.add_user_word("车马", "ca1 ma3", "che1 ma3"));
         assert!(pipeline.sentence_prefix_cache.borrow().is_empty());
         assert!(pipeline
             .retrieve(input)
@@ -1197,8 +1197,8 @@ mod tests {
     #[test]
     fn runtime_user_word_updates_prefix_indexes() {
         let mut pipeline = pipeline_with_temp_user_dict();
-        assert!(pipeline.add_user_word("车马", "ca1 ma1", "che1 ma3"));
-        let ids = pipeline.dictionary.lookup_prefix_ids("ca1ma1");
+        assert!(pipeline.add_user_word("车马", "ca1 ma3", "che1 ma3"));
+        let ids = pipeline.dictionary.lookup_prefix_ids("ca1ma3");
         assert!(ids.into_iter().any(|id| {
             pipeline
                 .dictionary
@@ -1243,9 +1243,9 @@ mod tests {
         pipeline.set_input_options(options);
         assert!(pipeline.source_dictionary.is_some());
 
-        assert!(pipeline.add_user_word("车马", "ca1 ma1", "che1 ma3"));
+        assert!(pipeline.add_user_word("车马", "ca1 ma3", "che1 ma3"));
         assert!(pipeline
-            .retrieve("ca1ma1")
+            .retrieve("ca1ma3")
             .iter()
             .any(|candidate| candidate.text == "车马"));
         assert!(!pipeline
@@ -1259,7 +1259,7 @@ mod tests {
         options.relations = true;
         pipeline.set_input_options(options);
         assert!(pipeline
-            .retrieve("ca1ma1")
+            .retrieve("ca1ma3")
             .iter()
             .any(|candidate| candidate.text == "车马"));
     }
@@ -1274,8 +1274,8 @@ mod tests {
     #[test]
     fn boost_user_word_updates_runtime_dictionary() {
         let mut pipeline = pipeline_with_temp_user_dict();
-        let input = "ca1ma1";
-        assert!(pipeline.add_user_word("车马", "ca1 ma1", "che1 ma3"));
+        let input = "ca1ma3";
+        assert!(pipeline.add_user_word("车马", "ca1 ma3", "che1 ma3"));
         let before = pipeline
             .retrieve(input)
             .into_iter()
@@ -1296,7 +1296,7 @@ mod tests {
     #[test]
     fn clear_user_data_respects_scopes() {
         let mut pipeline = pipeline_with_temp_user_dict();
-        assert!(pipeline.add_user_word("车马", "ca1 ma1", "che1 ma3"));
+        assert!(pipeline.add_user_word("车马", "ca1 ma3", "che1 ma3"));
         pipeline.frequency_boosts.insert("明白".to_string(), 20000);
         assert!(pipeline.clear_user_data(false, true));
         assert!(pipeline.user_dict.contains("车马"));
@@ -1320,7 +1320,7 @@ mod tests {
         let mut pipeline = InputPipeline::empty_with_user_data_dir(Some(&directory));
         pipeline.boosts_path = directory.join("frequency_boosts.jsonl");
         pipeline.boosts_path_scheme2 = directory.join("frequency_boosts_II.jsonl");
-        assert!(pipeline.user_dict.add("车马", "ca1 ma1", "che1 ma3"));
+        assert!(pipeline.user_dict.add("车马", "ca1 ma3", "che1 ma3"));
         assert!(pipeline
             .user_dict_scheme2
             .add("火车", "fo3 ca1", "huo3 che1"));

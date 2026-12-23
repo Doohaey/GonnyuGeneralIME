@@ -42,7 +42,7 @@ fn source_pipeline() -> (tempfile::TempDir, InputPipeline) {
 #[test]
 fn hot_options_filter_before_lookup_and_restore_original_candidates() {
     let (_fixture, mut pipeline) = source_pipeline();
-    let original = pipeline.retrieve("ca1ma1");
+    let original = pipeline.retrieve("ca1ma3");
     assert!(original.iter().any(|candidate| candidate.text == "车马"));
     assert!(pipeline
         .retrieve("che1ma3")
@@ -70,7 +70,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
                     .annotation
                     .as_deref()
                     .unwrap_or("")
-                    .contains("[联]多少"),
+                    .contains("[近]多少"),
                 synonyms
             );
             assert_eq!(
@@ -95,7 +95,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
                     .annotation
                     .as_deref()
                     .unwrap_or("")
-                    .contains("[不习用]"),
+                    .contains("[少用]"),
                 relations
             );
         }
@@ -118,7 +118,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
     };
     pipeline.set_input_options(options);
     assert!(pipeline
-        .retrieve("ca1ma1")
+        .retrieve("ca1ma3")
         .iter()
         .any(|candidate| candidate.text == "车马"));
     assert!(pipeline
@@ -167,7 +167,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
     options.annotations = false;
     pipeline.set_input_options(options);
     assert!(pipeline
-        .retrieve("ca1ma1")
+        .retrieve("ca1ma3")
         .iter()
         .all(|candidate| candidate.annotation.is_none()));
     options.reading_mode = ReadingMode::New;
@@ -196,7 +196,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
         .all(|entry| !entry.new_old.starts_with('新')));
     pipeline.set_input_options(InputOptions::default());
     assert_eq!(
-        serde_json::to_value(pipeline.retrieve("ca1ma1")).unwrap(),
+        serde_json::to_value(pipeline.retrieve("ca1ma3")).unwrap(),
         serde_json::to_value(original).unwrap()
     );
 }

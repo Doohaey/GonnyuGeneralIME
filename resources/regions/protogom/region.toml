@@ -1,0 +1,186 @@
+[region]
+id = "protogom"
+name_zh = "构拟赣语共同祖先"
+status = "active"
+
+[tone_classes]
+1 = { name = "阴平", value = "—" }
+2 = { name = "阳平", value = "—" }
+3 = { name = "阴上", value = "—" }
+4 = { name = "阳上", value = "—" }
+5 = { name = "阴去", value = "—" }
+6 = { name = "阳去", value = "—" }
+7 = { name = "阴入", value = "—" }
+8 = { name = "阳入", value = "—" }
+
+[ipa_tone_map]
+0 = 0
+1 = 1
+2 = 2
+3 = 3
+4 = 4
+5 = 5
+6 = 6
+7 = 7
+8 = 8
+
+[ipa_initial_map]
+"b" = "bb"
+"d" = "dd"
+"dz" = "zz"
+"dʐ" = "zzh"
+"f" = "f"
+"h" = "h"
+"k" = "g"
+"kʰ" = "k"
+"l" = "l"
+"m" = "m"
+"n" = "n"
+"p" = "b"
+"pʰ" = "p"
+"s" = "s"
+"t" = "d"
+"ts" = "z"
+"tsʰ" = "c"
+"tɕ" = "j"
+"tɕʰ" = "q"
+"tʂ" = "zh"
+"tʂʰ" = "ch"
+"tʃ" = "zh"
+"tʃʰ" = "ch"
+"tʰ" = "t"
+"tθ" = "tsl"
+"v" = "v"
+"x" = "h"
+"ŋ" = "ng"
+"ȵ" = "n"
+"ɕ" = "x"
+"ɡ" = "gg"
+"ɳ" = "n"
+"ɸ" = "f"
+"ɻ" = "r"
+"ʂ" = "sh"
+"ʃ" = "sh"
+"ʈʂ" = "zh"
+"ʈʂʰ" = "ch"
+"ʋ" = "v"
+"ʐ" = "r"
+"ʔ" = ""
+"θ" = "s"
+
+[ipa_final_map]
+"a" = "a"
+"ai" = "ai"
+"ak" = "ak"
+"am" = "am"
+"an" = "an"
+"ap" = "ap"
+"at" = "at"
+"au" = "au"
+"aŋ" = "ang"
+"e" = "ê"
+"ei" = "êi"
+"ek" = "êk"
+"em" = "êm"
+"en" = "ên"
+"et" = "êt"
+"eu" = "êu"
+"eŋ" = "êng"
+"i" = "i"
+"ia" = "ia"
+"iak" = "iak"
+"iam" = "iam"
+"ian" = "ian"
+"iap" = "iap"
+"iat" = "iat"
+"iau" = "iau"
+"iaŋ" = "iang"
+"ie" = "iê"
+"iek" = "iêk"
+"iem" = "iêm"
+"ien" = "iên"
+"iep" = "iêp"
+"iet" = "iêt"
+"ik" = "ik"
+"im" = "im"
+"in" = "in"
+"io" = "io"
+"iok" = "iok"
+"ioŋ" = "iong"
+"ip" = "ip"
+"it" = "it"
+"iu" = "iu"
+"iuk" = "iuk"
+"iuŋ" = "iung"
+"iŋ" = "ing"
+"iɔŋ" = "iông"
+"o" = "o"
+"oi" = "oi"
+"ok" = "ok"
+"om" = "om"
+"on" = "on"
+"op" = "op"
+"ot" = "ot"
+"ou" = "ou"
+"oŋ" = "ong"
+"u" = "u"
+"ua" = "ua"
+"uai" = "uai"
+"uam" = "uam"
+"uan" = "uan"
+"uap" = "uap"
+"uat" = "uat"
+"uaŋ" = "uang"
+"ue" = "uê"
+"uek" = "uêk"
+"ueŋ" = "uêng"
+"ui" = "ui"
+"uk" = "uk"
+"un" = "un"
+"uo" = "uo"
+"uoi" = "uoi"
+"uok" = "uok"
+"uon" = "uon"
+"uot" = "uot"
+"uoŋ" = "uong"
+"ut" = "ut"
+"uŋ" = "ung"
+"y" = "yu"
+"ya" = "yua"
+"yaŋ" = "yuang"
+"yi" = "yui"
+"yiŋ" = "yuing"
+"yk" = "yuk"
+"yn" = "yun"
+"yo" = "yuo"
+"yon" = "yuon"
+"yot" = "yuot"
+"yt" = "yut"
+"ŋ̩" = "ng"
+"ɔ" = "ô"
+"ɔn" = "ôn"
+"ət" = "et"
+"əu" = "eu"
+"ɚ" = "er"
+"ɯ" = "e"
+"ɿ" = "ï"
+
+[phonology]
+jqx_u_to_yu = true
+syllables = "phonology/syllables.jsonl"
+fuzzy_map = "../../fuzzy_scheme.tsv"
+entering_codas = ["k", "p", "t"]
+
+[language]
+chars = "dictionaries/chars.tsv"
+words = "dictionaries/words.tsv"
+gan_chars = "dictionaries/gan_chars.tsv"
+gan_words = "dictionaries/gan_words.tsv"
+
+[transcription]
+schemes = ["gon-pin", "ipa"]
+default = "gon-pin"
+
+[transcription.ipa]
+ee_e_opposition = false
+oo_o_opposition = true
