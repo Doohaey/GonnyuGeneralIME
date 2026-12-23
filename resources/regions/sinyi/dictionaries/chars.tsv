@@ -1,4 +1,6 @@
 本词	国际音标	方言拼音	汉语拼音	词汇属性	对应官话词	官话拼音	词频	同义词	新旧标记
+一	iət5	yet5	yi1	赣			467830		
+一	it5	yit5	yi1	赣			467830		本1
 丁	tin1	din1	ding1	文			120000		
 丁	tiɑŋ1	diang1	ding1	赣			120000		本1
 七	tɕʰit5	qit5	qi1	赣			280000		本1
@@ -11,8 +13,12 @@
 下	ha1*	ha1*	xia4	白			100000		
 下	a0	a0	xia4	白			100000		
 下	ha0	ha0	xia4	赣			120000		
+上	soŋ3	song3	shang3	赣			508101		本1
+上	soŋ4	song4	shang4	赣			508101		
+上	soŋ1	song1	shang4	白			508101		
+上	soŋ0	song0	shang4	赣			120000		
 不	put5	but5	bu4	赣			610331		本1
-不	pət5	bet5	bu4	赣			610331		
+不	pət5	bet5	bu4	赣			610331		老
 不	pɔʔ5	bok5	bu4	赣			610331		新
 不	put0	but0	bu4	赣			610331		
 与	i3	yi3	yu3	赣			395033		本1
@@ -25,7 +31,7 @@
 丕	pʰi1	pi1	pi1	赣			120000		
 世	ɕi2	xi2	shi4	赣			120000		
 丘	tɕʰiu1	qiu1	qiu1	赣			145000		
-丙	pin3	bin3	bing3	赣			224999		新
+丙	pin3	bin3	bing3	文			224999		
 丙	piɑŋ3	biang3	bing3	赣			224999		本1
 业	ȵiaiʔ5	niaik5	ye4	赣			120000		老
 业	ȵiɛt5	niêt5	ye4	赣			120000		本1
@@ -33,7 +39,7 @@
 东	tuŋ1	dung1	dong1	赣			260000		
 丝	sɿ1	sï1	si1	赣			120000		
 丞	sɪn2	sen2	cheng2	赣			125000		
-丢	liu1	liu1	diu1	赣			130000	抛/掷	
+丢	tiu1	diu1	diu1	赣			130000	抛/掷	
 两	lioŋ3	liong3	liang3	赣			370000		本1
 两	ioŋ3	yong3	liang3	赣			370000		
 两	lioŋ1	liong1	liang3	赣			370000		
@@ -74,6 +80,8 @@
 九	tɕiu3	jiu3	jiu3	赣			259999		
 乞	tɕʰit5	qit5	qi3	赣			120000		本1
 乞	tɕʰiət5*	qiet5*	qi3	赣			120000		
+么	ma1	ma1	me5	白			120000		
+么	mo1	mo1	me5	赣			120000		本1
 也	ia3	ya3	ye3	文			557851		
 也	ia1	ya1	ye3	白			557851		
 习	sit6	sit6	xi2	赣			170000		本1
@@ -103,11 +111,10 @@
 亏	kʰui1*	kui1*	kui1	赣			120000		
 云	iun2	yun2	yun2	赣			305000		本1
 云	un2	wun2	yun2	赣			305000		又1
-互	fu4	fu4	hu4	赣			125000		新
+互	fu4	fu4	hu4	赣			125000		
 互	u4	wu4	hu4	赣			125000		本1
 五	ŋ̍3	ng3	wu3	赣			370000		
-井	tɕiɑŋ3	jiang3	jing3	赣			120000		本1
-井	tɕin3	jin3	jing3	文			120000		新
+井	tɕiɑŋ3	jiang3	jing3	赣			120000		
 亚	ŋa4*	nga4*	ya4	赣			120000		
 些	sɛ1	sê1	xie1	官			120000		
 亡	uoŋ2	wong2	wang2	赣			109629		
@@ -128,11 +135,13 @@
 亲	tɕʰin1*	qin1*	qin1	赣			120000		
 人	ȵin2	nin2	ren2	赣			120000		本1
 人	lin2	lin2	ren2	赣			120000		
-人	lɪn2	len2	ren2	文			120000		新
+人	lɪn2	len2	ren2	文			120000		
 人	ȵin1	nin1	ren2	白			100000		
 人	ȵin0	nin0	ren2	赣			120000		
+个	ko4	go4	ge4	赣	的	de5	120000		
 亿	it5	yit5	yi4	赣			145000		本1
-亿	i2	yi2	yi4	赣			145000		新
+亿	i2	yi2	yi4	赣			145000		
+仃	tiɑŋ1	diang1	ding1	赣			120000		
 什	sɪt6	set6	shen2	赣			120000		本1
 仁	ȵin2	nin2	ren2	赣			120000		本1
 仁	lɪn2	len2	ren2	文			120000		
@@ -151,6 +160,8 @@
 仑	lun2	lun2	lun2	赣			110671		
 仓	tsʰoŋ1*	cong1*	cang1	赣			155000		本1
 仓	tɕʰioŋ1*	qiong1*	cang1	赣			155000		
+仄	tsɛʔ5	zêk5	ze4	赣			120000		本1
+仄	tɕiɛʔ5	jiêk5	ze4	赣			120000		
 仕	sɿ4	sï4	shi4	赣			120000		
 他	tʰa1	ta1	ta1	赣			551339		
 仗	tʰoŋ4	tong4	zhang4	赣			120000		本1
@@ -166,7 +177,7 @@
 仰	ȵioŋ1*	niong1*	yang3	赣			195000		
 件	tɕʰiɛn4	qiên4	jian4	赣			170000		
 价	ka2	ga2	jia4	赣			145000		
-任	lɪn4	len4	ren4	赣			120000		新
+任	lɪn4	len4	ren4	文			120000		
 任	ȵin4	nin4	ren4	赣			120000		本1
 份	ɸun4	fun4	fen4	赣			195000		
 仿	ɸoŋ3	fong3	fang3	赣			120000		
@@ -180,6 +191,7 @@
 伐	ɸat5	fat5	fa2	赣			120000		
 众	tuŋ2	dung2	zhong4	赣			120000		
 优	iu1	yiu1	you1	赣			120000		
+休	siu1	siu1	xiu1	赣			125000		
 伙	fo3	fo3	huo3	赣			120000		
 伙	uo3	wo3	huo3	赣			120000		本1
 伙	uo0	wo0	huo3	赣			120000		
@@ -204,17 +216,18 @@
 伺	sɿ4	sï4	si4	赣			120000		
 伺	sɿ2	sï2	si4	赣			120000		
 似	sɿ4	sï4	shi4	赣			120000		
+伸	sin1	sin1	shen1	赣			120000		
 佃	tʰiɛn4	tiên4	dian4	赣			101062		
 但	tʰan4	tan4	dan4	赣			235000		
 位	ui4	wi4	wei4	赣			245000		本1
-低	ti1	di1	di1	赣			305000		本1
-低	li1	li1	di1	赣			305000		
+低	ti1	di1	di1	赣			305000		
 住	tɕʰy4	qyu4	zhu4	赣			245000		本1
 住	tʰø4	toe4	zhu4	赣			245000		
 住	tsʰɿ4	cï4	zhu4	赣			245000		
 佐	tso3	zo3	zuo3	赣			120000		本1
 佐	tɕio1	jio1	zuo3	赣			120000		
 佐	tɕio3	jio3	zuo3	赣			120000		
+佑	iu4	yiu4	you4	赣			105446		
 体	tʰi3	ti3	ti3	赣			205000		
 何	ho2	ho2	he2	赣			170000		
 佘	sa1	sa1	she2	赣			120000		
@@ -229,7 +242,9 @@
 你	ȵɿ3	nï3	ni3	赣			120000		
 佢	kɛ1	gê1	qu2	赣			120000	渠	本1
 佢	tɕiɛ1	jiê1	qu2	赣			120000	渠	
+佢	kɛ3	gê3	qu2	白			120000	渠	
 佩	pʰi4	pi4	pei4	赣			120000		
+佮	kɔt5	got5	ge2	赣			120000	合	
 佳	ka1	ga1	jia1	赣			130000		
 使	sɿ3	sï3	shi3	赣			120000		
 侄	tʰəʔ5*	tek5*	zhi2	赣			120000		本1
@@ -237,11 +252,10 @@
 侄	tɕʰiət5*	qiet5*	zhi2	赣			100000		
 侈	i2	yi2	chi3	赣			120000		
 例	li4	li4	li4	赣			150000		本1
-例	tʰi4	ti4	li4	赣			150000		
 侍	ɕi4	xi4	shi4	赣			120000		本1
 侍	sɿ2	sï2	shi4	赣			120000		
-供	tɕiuŋ1	jiung1	gong1	赣			205000		
-供	kuŋ1	gung1	gong1	文			205000		新
+供	tɕiuŋ1	jiung1	gong1	赣			205000		本1
+供	kuŋ1	gung1	gong1	文			205000		
 依	i1	yi1	yi1	赣			145000		
 侥	iɛu1	yêu1	jiao3	赣			120000		
 侦	tɪn1	den1	zhen1	赣			120000		
@@ -255,6 +269,7 @@
 便	pʰiɛn4	piên4	bian4	赣			120000		
 便	pʰiɛn2	piên2	pian2	赣			120000		
 促	tɕʰiuʔ5*	qiuk5*	cu4	赣			120000		
+俚	li2	li2	li2	赣			100000		
 俄	ŋo2	ngo2	e2	赣			120000		
 俊	tɕiun2	jiun2	jun4	赣			120000		
 俏	tɕʰiɛu1*	qiêu1*	qiao4	赣			120000		
@@ -277,6 +292,7 @@
 倒	tau3	dau3	dao3	赣			195000		
 倔	tɕyt5	jyut5	jue2	赣			120000		本1
 倔	tɕyəʔ5	jyuek5	jue2	赣			120000		
+修	siu1	siu1	xiu1	赣			310000		
 倘	tʰoŋ3	tong3	tang3	赣			125000		
 候	hɛu4	hêu4	hou4	赣			170000		
 倚	i3	yi3	yi3	赣			120000		
@@ -293,12 +309,16 @@
 值	tʰit6	tit6	zhi2	赣			370000		
 值	tɕʰiəʔ5*	qiek5*	zhi2	赣			370000		
 倾	tɕʰiun1	qiun1	qing1	赣			120000		
+俵	piɛu2	biêu2	biao4	赣			120000		本1
+俵	piɛu3	biêu3	biao4	赣			120000		
+倌	kuɔn1	guon1	guan1	赣			120000		
 假	ka3	ga3	jia3	赣			120000		
 偋	pɑŋ2	bang2	bing4	赣			120000		
 偏	pʰiɛn1*	piên1*	pian1	赣			120000		
 做	tsɿ2	zï2	zuo4	赣			428314		
 健	tɕʰiɛn4	qiên4	jian4	赣			120000		
 偶	ŋɛu3	ngêu3	ou3	赣			120000		
+停	tʰin2	tin2	ting2	赣			170000		
 偷	tʰɛu1*	têu1*	tou1	赣			120000		
 偷	hɛu1*	hêu1*	tou1	赣			120000		本1
 偿	soŋ3	song3	chang2	赣			136769		
@@ -307,6 +327,7 @@
 傅	fu4	fu4	fu4	赣			120000		本1
 傅	u4	wu4	fu4	赣			120000		
 傍	pʰoŋ2	pong2	bang4	赣			103993		
+傣	tai3	dai3	dai3	赣			120000		
 储	tɕʰy1*	qyu1*	chu3	赣			220000		本1
 储	tʰø1*	toe1*	chu3	赣			220000		
 储	tsʰɿ1*	cï1*	chu3	赣			220000		
@@ -315,6 +336,7 @@
 傻	sa3	sa3	sha3	赣			120000		
 像	sioŋ2	siong2	xiang4	赣			370000		
 僧	sɛn1	sên1	seng1	赣			120000		
+僚	liɛu2	liêu2	liao2	赣			120000		
 僵	tɕioŋ1	jiong1	jiang1	赣			120000		
 僻	pʰiɛʔ5*	piêk5*	pi4	赣			220000		本1
 僻	pʰit5	pit5	pi4	赣			220000		
@@ -323,6 +345,7 @@
 儿	ɵ2	eo2	er2	赣			160000		本1
 儿	ɛ2	ê2	er2	赣			160000		
 儿	ø2	oe2	er2	赣			160000		
+儿	li3	li3	er2	白			100000		
 儿	li0	li0	er2	白			100000		
 允	iun3	yun3	yun3	赣			120000		
 元	ȵyɔn2	nyuon2	yuan2	赣			370000		
@@ -341,6 +364,9 @@
 党	toŋ3	dong3	dang3	赣			120000		
 兜	tɛu1	dêu1	dou1	赣			130000		
 兢	tɕin3	jin3	jing1	赣			120000		
+乒	pʰin1*	pin1*	ping1	赣			120000		
+乓	pʰoŋ1*	pong1*	pang1	赣			120000		
+义	ȵi4	ni4	yi4	赣			195000		
 入	ləʔ5	lek5	ru4	赣			120000		新
 入	lit5	lit5	ru4	文			120000		老
 入	øt5	oet5	ru4	白			120000		老
@@ -353,7 +379,7 @@
 兮	ɕi2	xi2	xi1	赣			120000		
 兰	lan2	lan2	lan2	赣			120001		
 共	tɕʰiuŋ4	qiung4	gong4	赣			120000		老
-共	kʰuŋ4	kung4	gong4	赣			120000		新
+共	kʰuŋ4	kung4	gong4	文			120000		新
 关	kuan1	guan1	guan1	赣			180000		本1
 关	kʰuan1*	kuan1*	guan1	赣			180000		
 兴	sɪn1	sen1	xing1	赣			145000		
@@ -365,10 +391,12 @@
 具	tɕʰi4	qi4	ju4	赣			145000		本1
 具	tsʰɿ4	cï4	ju4	赣			145000		
 具	tsʰɿ3	cï3	ju4	赣			145000		
+典	tiɛn3	diên3	dian3	赣			180000		
 兹	tsɿ1	zï1	zi1	赣			120000		
 养	ioŋ3	yong3	yang3	赣			200000		
 兼	tɕiɛn1	jiên1	jian1	赣			120000		
 兽	sɪu2	seu2	shou4	赣			180000		
+冇	mau4	mau4	mao3	赣	无	wu2	120000		
 内	lui4	lui4	nei4	赣			370000		本1
 内	luoi4	luoi4	nei4	赣			370000		
 冈	koŋ1	gong1	gang1	赣			120000		
@@ -390,11 +418,12 @@
 冯	fuŋ1	fung1	feng2	赣			120000		
 冯	uŋ2	wung2	feng2	赣			120000		本1
 冰	pin1	bin1	bing1	赣			120000		
+决	tɕyɔt5	jyuot5	jue2	赣			170000		
+冶	ia3	ya3	ye3	赣			120000		
 况	kʰuoŋ2	kuong2	kuang4	赣			120000		
 冷	lɑŋ3	lang3	leng3	赣			120000		
 冻	tuŋ2	dung2	dong4	赣			145000		
-净	tɕʰin4	qin4	jing4	文			120000		新
-净	tɕʰiɑŋ4	qiang4	jing4	赣			120000		
+净	tɕʰiɑŋ4	qiang4	jing4	赣			120000		本1
 净	tɕiɑŋ2	jiang2	jing4	赣			120000		
 准	tun3	dun3	zhun3	赣			120000		
 凉	lioŋ2	liong2	liang2	赣			120000		
@@ -404,12 +433,14 @@
 凑	tsʰɛu2	cêu2	cou4	赣			300000		
 凖	tun3	dun3	zhun3	赣			120000		
 凝	ȵin2	nin2	ning2	赣			120000		
-几	tɕi3	ji3	ji3	赣			414956		
-几	tɕi1	ji1	ji1	赣			414956		
+几	tɕi3	ji3	ji3	赣			149560		
+几	tɕi1	ji1	ji1	赣	些	xie1	414956		
 凡	ɸan2	fan2	fan2	赣			120000		本1
 凤	fuŋ4	fung4	feng4	赣			120000		
 凤	uŋ4	wung4	feng4	赣			120000		本1
+凭	pʰin2	pin2	ping2	赣			120000		
 凯	kʰɔi3	koi3	kai3	赣			120000		
+凰	uoŋ2	wong2	huang2	赣			120000		
 凳	tɛn2	dên2	deng4	赣			120000		
 凳	tɛn0	dên0	deng4	赣			120000		
 凶	suŋ1	sung1	xiong1	赣			120000		
@@ -418,11 +449,13 @@
 出	tʰøt5*	toet5*	chu1	赣			120000		本1
 击	tɕiɛʔ5	jiêk5	ji1	赣			220000		本1
 击	tɕit5	jit5	ji1	赣			220000		
+凹	ŋɛu1	ngêu1	ao1	赣			120000		
+凸	tʰuət5	tuet5	tu1	赣			185000		
+凼	hoŋ4	hong4	dang4	赣			120000		
 函	hon2	hon2	han2	赣			120000		
 凿	tsʰoʔ6	cok6	zao2	赣			145000		
 刀	tau1	dau1	dao1	赣			120000		
 刁	tiɛu1	diêu1	diao1	赣			120000		
-刁	liɛu1	liêu1	diao1	赣			120000		本1
 分	fun1	fun1	fen1	赣			430000		
 分	un1	wun1	fen1	赣			430000		
 切	tɕʰiaiʔ5*	qiaik5*	qie4	赣			225000		老
@@ -445,20 +478,23 @@
 删	san1	san1	shan1	赣			205000		本1
 判	pʰuɔn4	puon4	pan4	赣			120000		
 利	li4	li4	li4	赣			120000		
-利	tʰi4	ti4	li4	赣			120000		
 别	pʰiaiʔ5*	piaik5*	bie2	赣			370000		老
 别	pʰiɛt5*	piêt5*	bie2	赣			370000		本1
 别	pʰiɛn1*	piên1*	bie2	白			100000		
+刨	pʰau4	pau4	pao2	赣			108066		
 到	tau4*	dau4*	dao4	赣			455341		
-到	tau0	dau0	dao4	赣			455341		
-刴	to2	do2	duo4	赣			120000		
+到	tau0	dau0	dao4	赣			155341		
+刴	to2	do2	duo4	赣			120000	剁	
+剁	to2	do2	duo4	赣			120000		
 制	ti2	di2	zhi4	赣			145000		本1
 制	tɕi2	ji2	zhi4	赣			145000		
+刮	kuat5	guat5	gua1	赣			120000		
 刷	suɔt5	suot5	shua1	赣			255000		
 刺	tsʰɿ2	cï2	ci4	赣			120000		
 刻	kʰɛʔ5*	kêk5*	ke4	赣			120000		
 刽	kʰuai2	kuai2	gui4	赣			90000		
 剂	tɕi2	ji2	ji4	赣			120000		
+刹	sat5	sat5	sha1	赣			120000		
 剃	tʰi2	ti2	ti4	赣			120000		
 削	soʔ5	sok5	xue1	赣			175000		
 削	sioʔ5	siok5	xue1	赣			175000		本1
@@ -471,10 +507,14 @@
 剖	pʰɛu1*	pêu1*	pou1	文			108773		
 剧	tɕi2	ji2	ju4	赣			145000		本1
 剧	tsɿ2	zï2	ju4	赣			145000		
+剥	poʔ5	bok5	bo1	赣			120000		
 剩	sɪn2	sen2	sheng4	赣			145000		
 剪	tɕiɛn3	jiên3	jian3	赣			120000		
 副	ɸu2	fu2	fu4	赣			220000		
+割	kɔt5	got5	ge1	赣			120000		
 剿	tɕiɛu3	jiêu3	jiao3	赣			120000		
+劄	tsat5	zat5	zha1	赣			120000		本1
+劄	tɕiat5	jiat5	zha1	赣			120000		
 劈	pʰiaʔ5*	piak5*	pi1	赣			120000		
 劈	pʰaʔ5*	pak5*	pi1	赣			120000		
 力	lit5	lit5	li4	赣			125000		
@@ -482,6 +522,8 @@
 劝	tɕʰyɔn4	qyuon4	quan4	赣			145000		
 劝	tɕʰyɔn2	qyuon2	quan4	赣			145000		
 办	pʰan4	pan4	ban4	赣			145000		
+为	ui2	wi2	wei2	赣			145952		
+为	ui4	wi4	wei4	赣			245952		
 功	kuŋ1	gung1	gong1	赣			150000		
 加	ka1	ga1	jia1	赣			370000		
 务	u4	wu4	wu4	赣			145000		
@@ -508,6 +550,7 @@
 勘	kʰɔn1*	kon1*	kan1	赣			106652		
 募	mu4	mu4	mu4	赣			120000		
 勤	tɕʰin2	qin2	qin2	赣			145000		
+𠢠	lɛʔ5	lêk5	le1	赣	刺	ci4	120000		
 勺	soʔ5	sok5	shao2	赣			120000		
 勺	so1	so1	shao2	赣			120000		
 勾	kɛu1	gêu1	gou1	赣			210000		
@@ -515,10 +558,12 @@
 勿	fət5	fet5	wu4	赣			120000		
 匀	iun2	yun2	yun2	赣			120000		
 包	pau1	bau1	bao1	赣			325000		
-化	fa2	fa2	hua4	赣			370000		
+匈	suŋ1	sung1	xiong1	赣			120000		
+匏	pʰu1*	pu1*	pao2	赣			120000		
+化	fa2	fa2	hua4	赣			370000		本1
 化	ua2	wa2	hua4	赣			370000		
 北	pɛʔ5	bêk5	bei3	赣			235000		
-匙	ɕi1	xi1	shi5	赣			120000		
+匙	ɕi1	xi1	shi2	赣			120000		
 匠	tɕʰioŋ4	qiong4	jiang4	赣			120000		
 匠	tɕʰioŋ2	qiong2	jiang4	赣			120000		
 匡	tɕʰioŋ1*	qiong1*	kuang1	赣			90000		
@@ -533,6 +578,7 @@
 医	i1	yi1	yi1	赣			120000		
 匿	ȵiəʔ5	niek5	ni4	赣			120000		本1
 匿	ȵit5	nit5	ni4	赣			120000		
+匾	piɛn3	biên3	bian3	赣			120000		
 十	sɪt6	set6	shi2	赣			120000		本1
 千	tɕʰiɛn1*	qiên1*	qian1	赣			160000		
 升	sɪn1	sen1	sheng1	赣			218907		
@@ -554,13 +600,14 @@
 南	lan2	lan2	nan2	赣			180001		
 博	poʔ5	bok5	bo2	赣			120000		
 卜	puʔ5	buk5	bu3	赣			120000		
-卜	pʰu1*	pu1*	bo5	赣			120000	蔔	
+卜	pʰo0	po0	bo5	赣			120000	蔔	
 占	tɛn1	dên1	zhan4	赣			120000		
 占	tɛn2	dên2	zhan4	赣			120000		本1
 卡	kʰa3	ka3	ka3	赣			370000		
 卢	lu2	lu2	lu2	赣			120000		
+卤	lu3	lu3	lu3	赣			120000		
 卦	kua2	gua2	gua4	赣			120000		
-卧	ŋo4	ngo4	wo4	赣			148010		本1
+卧	ŋo4	ngo4	wo4	赣			148010		老
 卧	uo4	wo4	wo4	赣			148010		新
 卫	uəi4	wui4	wei4	赣			120000		
 卯	mau3	mau3	mao3	赣			120000		
@@ -576,7 +623,7 @@
 卸	sia4	sia4	xie4	赣			104592		
 卿	tɕʰin1*	qin1*	qing1	赣			120000		
 厂	tʰoŋ3	tong3	chang3	赣			184000		
-厅	tʰin1*	tin1*	ting1	文			120000		新
+厅	tʰin1*	tin1*	ting1	文			120000		
 厅	tʰiɑŋ1	tiang1	ting1	赣			120000		本1
 历	lit5	lit5	li4	赣			145000		
 历	liəʔ5	liek5	li4	赣			145000		本1
@@ -585,6 +632,7 @@
 压	ŋat5	ngat5	ya1	赣			180000		本1
 厌	iɛn4	yên4	yan4	赣			120000		
 厚	hɛu4	hêu4	hou4	赣			145000		
+厘	li2	li2	li2	赣			120000		
 原	ȵyɔn2	nyuon2	yuan2	赣			180000		
 厢	sioŋ1	siong1	xiang1	赣			120000		
 厥	tɕʰyɔt5*	qyuot5*	jue2	赣			120000		
@@ -594,7 +642,7 @@
 厨	tʰø2	toe2	chu2	赣			370000		
 厨	tsʰɿ2	cï2	chu2	赣			120000		
 厮	sɿ1	sï1	si1	赣			120000		
-去	tɕʰiɛ2	qiê2	qu4	白			120000		
+去	tɕʰiɛ4*	qiê4*	qu4	白			120000		
 去	tɕʰiɛ0	qiê0	qu4	白			120000		
 县	suɔn4	suon4	xian4	赣			120000		
 县	ɕyɔn4	xyuon4	xian4	赣			120000		本1
@@ -628,12 +676,14 @@
 句	tsɿ2	zï2	ju4	赣			222807		
 叨	tʰau1*	tau1*	dao1	赣			104761		
 叩	kʰɛu2	kêu2	kou4	赣			120000		
-只	taʔ5	dak5	zhi3	赣			386050	隻	
-只	ti3	di3	zhi3	赣			386050	衹	
-只	tɕi3	ji3	zhi3	赣			386050		
+只	taʔ5	dak5	zhi1	赣			386050	隻	
+只	ti3	di3	zhi3	赣			186050	衹	
+只	tɕi3	ji3	zhi3	赣			186050	衹	本1
 叫	tɕiɛu2	jiêu2	jiao4	赣			370000		
 召	tʰɛu4	têu4	zhao4	赣			120000		本1
 召	tɛu1	dêu1	zhao4	赣			120000		
+另	lin4	lin4	ling4	赣			102964		
+叮	tʰiɑŋ1	tiang1	ding1	赣			120000		
 可	kʰo3	ko3	ke3	赣			370000		
 台	tʰɔi2	toi2	tai2	赣			155000		本1
 台	hɔi1*	hoi1*	tai2	赣			155000	檯	
@@ -653,10 +703,10 @@
 各	kʰoʔ5	kok5	ge4	赣			140000		
 吆	iɛu1	yêu1	yao1	赣			120000		
 合	kɔt5	got5	ge3	赣			120000		
-合	hɔt5*	hot5*	he2	赣			120000		
+合	hɔt5*	hot5*	he2	赣			120000		本1
 吉	tɕiət5	jiet5	ji2	赣			175000		
 吉	tɕit5	jit5	ji2	赣			175000		本1
-吊	liɛu2	liêu2	diao4	赣			145000		本1
+吊	tiɛu2	diêu2	diao4	赣			145000		本1
 吊	tʰiɛu2	tiêu2	diao4	赣			145000		
 同	tʰuŋ2	tung2	tong2	赣			370000		
 名	min2	min2	ming2	文			120000		
@@ -700,7 +750,7 @@
 呼	fu1	fu1	hu1	赣			120000		本1
 呼	u1	wu1	hu1	赣			120000		
 呼	ho1*	ho1*	hu1	白			100000		
-命	min4	min4	ming4	文			120000		新
+命	min4	min4	ming4	文			120000		
 命	miɑŋ4	miang4	ming4	赣			120000		本1
 命	miɑŋ1	miang1	ming4	赣			120000		
 咀	tɕi3	ji3	ju3	赣			120000		本1
@@ -751,10 +801,32 @@
 啮	ŋaiʔ5	ngaik5	nie4	赣			120000		老
 啮	ŋat5	ngat5	nie4	赣	咬	yao3	120000		本1
 喵	miɛu1	miêu1	miao1	赣			120000		
+喫	tɕʰiaʔ5*	qiak5*	chi1	赣			120000		
+吨	tun3	dun3	dun1	赣			120000		
+吸	tɕiət5	jiet5	xi1	赣			120000		
+吸	ɕit5	xit5	xi1	赣			120000		本1
+呱	kua2	gua2	gu1	赣			120000		
+咕	ku4	gu4	gu1	赣			120000		
+咚	tuŋ1*	dung1*	dong1	赣			120000		
+咚	tuŋ4	dung4	dong1	赣			120000		本1
+咦	i1*	yi1*	yi2	赣			120000		
+咪	mi1	mi1	mi1	赣			120000		
+哈	hat5*	hat5*	ha1	赣			120000		
+哎	ɔi1	oi1	ai1	赣			120000		
+哑	ŋa3	nga3	ya3	赣			120000		
+哕	ȵyɔt5	nyuot5	hui4	赣			120000		
+唏	ɕi1	xi1	xi1	赣			120000		
+唢	so3	so3	suo3	赣			5678		
+唾	tʰo2	to2	tuo4	赣			120000		
+啄	tɕiaʔ5	jiak5	zhuo2	白			145000		
+啥	sa4	sa4	sha2	赣			120000		
+啧	tɕiɛʔ5	jiêk5	ze2	赣			120000		本1
+啧	tɕioʔ5	jiok5	ze2	赣			120000		老
+啰	lo4	lo4	luo1	赣			370000		
+啰	lo1*	lo1*	luo1	赣			100000		本1
 善	sɛn4	sên4	shan4	赣			120000		
 喉	hɛu2	hêu2	hou2	赣			125000		
 喊	han3	han3	han3	赣			120000		
-喔	uo1	wo1	o1	赣			120000		
 喔	uoʔ5	wok5	o1	赣			120000		
 喘	tʰuɔn3	tuon3	chuan3	赣			145000		
 喜	ɕi3	xi3	xi3	赣			130000		
@@ -765,12 +837,20 @@
 喷	pʰun4	pun4	pen1	赣			170000		
 喻	i4	yi4	yu4	赣			120000		本1
 喻	y4	yu4	yu4	文			120000		
+喇	la3	la3	la3	赣			120000		
+喌	tʰiu1	tiu1	zhou1	赣			120000		
 嗅	siu2	siu2	xiu4	赣			120000		
 嗓	soŋ3	song3	sang3	赣			120000		
 嗜	ɕi4	xi4	shi4	赣			120000		
 嗣	sɿ4	sï4	si4	赣			102743		
 嗤	tʰi1	ti1	chi1	赣			120000		
 嗳	ɔi2	oi2	ai1	赣	哎	ai4	5295	哎	
+嗡	uŋ4	wung4	weng1	赣			120000		本1
+嗡	ŋ̍4	ng4	weng1	白			120000		
+嗦	so1	so1	suo5	赣			120000		
+嗯	ŋ̍1	ng1	ng4	赣			123456		
+嗯	ŋ̍3	ng3	ng4	赣			123456		本1
+嗯	n̩3	n3	ng4	赣			123456		
 嗽	sɛu2	sêu2	sou4	赣			120000		
 嘉	ka1	ga1	jia1	赣			120000		
 嘱	tuʔ5	duk5	zhu3	赣			120000		
@@ -779,11 +859,17 @@
 嘴	tɕiɔi3	jioi3	zui3	赣			120000		
 噍	tɕʰiɛu4	qiêu4	jiao4	赣			120000		
 噎	iɛt5	yêt5	ye1	赣			120000		本1
+嘭	pʰɑŋ2	pang2	peng1	赣			120000		
+嘻	ɕi1	xi1	xi1	赣			120000		
+嘻	he1	hê1	xi1	赣			120000		
+噪	tɕiau2	jiau2	zao4	赣			120000		
+噪	tsau2	zau2		赣			120000		本1
 器	tɕʰi4*	qi4*	qi4	赣			120000		
 嚎	hau2	hau2	hao2	赣			120000		
 嚣	sɛu1	sêu1	xiao1	赣			145000		
 嚼	tɕioʔ5	jiok5	jue2	赣			120000		
 嚼	tɕʰiɛu4	qiêu4	jiao2	赣			120000		
+嚷	loŋ3	long3	rang3	赣			120000		
 囊	loŋ2	long2	nang2	赣			120000		
 囚	siu2	siu2	qiu2	赣			120000		
 四	sɿ4*	sï4*	si4	赣			360000		
@@ -791,14 +877,16 @@
 回	uəi2	wui2	hui2	赣			285000		本1
 因	in1	yin1	yin1	赣			120000		
 团	tʰuɔn2	tuon2	tuan2	赣			120000		
+囟	sin2	sin2	xin4	赣			76873		
 囤	tʰun2	tun2	tun2	赣			120000		
 囤	tʰun4	tun4	dun4	赣			120000		
 困	kʰun4*	kun4*	kun4	赣			120000		
 囱	tʰuŋ1	tung1	cong1	赣			120000		本1
 囱	tʰuŋ2	tung2	cong1	赣			120000		
 围	uəi2	wui2	wei2	赣			120000		
+园	yɔn4	yuon4	yuan2	赣			145000		
 固	ku2	gu2	gu4	赣			120000		
-国	kuɛʔ5	guêk5	guo2	赣			329470		本1
+国	kuɛʔ5	guêk5	guo2	赣			329470		老
 国	kuɔʔ5	guok5	guo2	赣			329470		新
 图	tʰu2	tu2	tu2	赣			165000		
 圆	yɔn2	yuon2	yuan2	赣			170000		
@@ -809,12 +897,14 @@
 在	tɕʰiai4	qiai4	zai4	赣			431978		
 在	tɕʰiɔi4	qioi4	zai4	赣			431978		又1
 圭	kui1	gui1	gui1	赣			120000		
+圩	ɕi1	xi1	xu1	赣			100000	墟	
 地	tʰi4	ti4	di4	赣			370541		本1
 地	tʰi1*	ti1*	di4	赣			100000		
 场	tʰoŋ3	tong3	chang3	赣			145000		本1
 场	tʰoŋ1*	tong1*	chang3	赣			145000		
 场	tʰoŋ0	tong0	chang3	赣			145000		
-址	ti3	di3	zhi3	赣			120000		
+圳	tun4*	dun4*	zhen4	赣			120000		
+址	ti3	di3	zhi3	赣			120000		本1
 址	tɕi3	ji3	zhi3	赣			120000		
 均	tɕiun1	jiun1	jun1	赣			155000		
 坎	kʰon3	kon3	kan3	赣			120000		
@@ -823,8 +913,11 @@
 坐	tsʰo4	co4	zuo4	赣			175000		本1
 坐	tɕʰio2	qio2	zuo4	赣			175000		
 坑	kʰɑŋ1*	kang1*	keng1	赣			120000		
+坊	ɸoŋ3	fong3	fang1	赣			100000		
+坟	pʰun2	pun2	fen2	赣			120000	墳	
 块	kʰuai3	kuai3	kuai4	赣			170000		本1
 块	kʰuai1*	kuai1*	kuai4	赣			170000		
+块	kʰuai0	kuai0	kuai4	赣			170000		
 坚	tɕiɛn1	jiên1	jian1	赣			120000		
 坛	tʰan2	tan2	tan2	赣			120000		
 坝	pa2	ba2	ba4	赣			104794		
@@ -841,6 +934,8 @@
 坼	tɕʰiaʔ5*	qiak5*	che4	赣			120000		
 垂	suəi2	sui2	chui2	赣			120000		
 垅	luŋ4	lung4	long3	赣			120000		
+坦	tʰan3	tan3	tan3	赣			120000		
+坨	tʰo2	to2	tuo2	赣			120000		
 型	sɪn2	sen2	xing2	赣			106597		
 型	ɕin2	xin2	xing2	赣			106597		本1
 垒	lui3	lui3	lei3	赣			102790		
@@ -851,9 +946,12 @@
 垮	kʰua1*	kua1*	kua3	赣			145000		
 垮	kʰua3	kua3	kua3	赣			145000		本1
 埃	ŋai1	ngai1	ai1	赣			120000		
-埋	mai2	mai2	mai2	赣			120000		
-城	sɑŋ2	sang2	cheng2	赣			120000		本1
+垘	pʰɛʔ5*	pêk5*	fu2	赣			100000		
+垱	toŋ2	dong2	dang4	赣	地儿	di4 er5	120000		
+埋	mai2	mai2	mai2	赣			140000		
+城	sɑŋ2	sang2	cheng2	赣			120000		老
 城	tɕʰin2	qin2	cheng2	文			120000		新
+埘	tsɿ2	zï2	shi2	赣			120000		
 域	iuʔ5	yiuk5	yu4	赣			195000		本1
 域	ioʔ5	yok5	yu4	赣			195000		
 埠	pʰu4	pu4	bu4	赣			145000		
@@ -878,9 +976,9 @@
 塑	soʔ5	sok5	su4	赣			120000		
 塔	tʰaiʔ5*	taik5*	ta3	赣			120000		老
 塔	tʰat5*	tat5*	ta3	赣			120000		本1
-塘	tʰoŋ2	tong2	tang2	赣			120000		新
-塘	hoŋ1*	hong1*	tang2	赣			120000		
-塘	hoŋ2	hong2	tang2	赣			120000		本1
+塘	tʰoŋ2	tong2	tang2	文			120000		
+塘	hoŋ1*	hong1*	tang2	赣			120000		本1
+塘	hoŋ2	hong2	tang2	文			120000		
 塞	sɛʔ5	sêk5	sai1	赣			230000		
 填	tʰiɛn2	tiên2	tian2	赣			180000		本1
 填	tʰɛn1*	tên1*	tian2	赣			180000		
@@ -894,9 +992,12 @@
 墟	ɕi1	xi1	xu1	赣			109731		本1
 墨	mɛʔ5	mêk5	mo4	赣			120000		
 墩	tun1	dun1	dun1	赣			120000		
+墈	kʰɔn2	kon2	kan4	赣			120000		
+墒	soŋ1	song1	shang1	赣			120000		
 壁	piaʔ5	biak5	bi4	赣			120000		本1
 壁	pʰiɛʔ5	piêk5	bi4	赣			120000		又1
 壕	hau2	hau2	hao2	赣			120000		
+壅	iuŋ1	yung1	yong1	赣			90000		
 壤	loŋ3	long3	rang3	赣			120000		
 士	sɿ4	sï4	shi4	赣			145000		
 壬	lɪn2	len2	ren2	文			120000		
@@ -916,7 +1017,7 @@
 夕	səʔ5	sek5	xi1	赣			120000		本1
 夕	sit6	sit6	xi1	赣			120000		
 外	uai4	wai4	wai4	文			260000		本1
-外	ŋɔi2	ngoi2	wai4	赣			260000		
+外	ŋɔi4	ngoi4	wai4	赣			260000		
 外	ɔi0	oi0	wai4	白			100000		
 多	to1	do1	duo1	赣			390000		
 夜	ia4	ya4	ye4	赣			225000		本1
@@ -924,7 +1025,7 @@
 够	kɛu2	gêu2	gou4	赣			205000		
 大	hai1*	hai1*	da4	白			394099		
 大	hai4	hai4	da4	赣			394099		本1
-大	tʰai4	tai4	da4	文			394099		本1
+大	tʰai4	tai4	da4	文			394099		
 天	tʰiɛn1*	tiên1*	tian1	赣			250000		
 太	hai2	hai2	tai4	白			370000		
 太	tʰai4	tai4	tai4	赣			370000		本1
@@ -942,7 +1043,8 @@
 夷	i2	yi2	yi2	赣			120000		
 夹	kaiʔ5	gaik5	jia1	赣			255000		老
 夹	kat5	gat5	jia1	赣			255000		本1
-夺	tʰuɔt5*	tuot5*	duo2	赣			195000		
+夺	tʰuɔt6	tuot6	duo2	赣			195000		
+夸	kʰua1*	kua1*	kua1	赣			120000		
 奇	tɕʰi2	qi2	qi2	赣			145000		
 奈	lai4	lai4	nai4	赣			120000		
 奉	fuŋ4	fung4	feng4	赣			120000		
@@ -963,6 +1065,7 @@
 奴	lu2	lu2	nu2	赣			120000		
 奶	lai3	lai3	nai3	赣			120000		本1
 奶	lai1*	lai1*	nai3	赣			120000		
+妆	tɕioŋ1	jiong1	zhuang1	赣			120000		
 奸	kan1	gan1	jian1	赣			120000		
 好	hau3	hau3	hao3	赣			370000		本1
 好	hau4	hau4	hao4	赣			370000		本1
@@ -993,6 +1096,11 @@
 姪	tʰəʔ5*	tek5*	zhi2	赣			120000	侄	本1
 姓	siɑŋ2	siang2	xing4	赣			120000		本1
 委	ui3	wi3	wei3	赣			140000		
+妮	ȵi2	ni2	ni1	赣			120000		
+姆	mu3	mu3	mu3	文			145000		
+姆	m̩1	m1	mu3	赣			100000		本1
+姆	m̩2	m2	mu3	赣			145000		
+姆	m̩0	m0	mu3	赣			145000		
 姚	iɛu2	yêu2	yao2	赣			120000		
 姜	tɕioŋ1	jiong1	jiang1	赣			145000		
 姨	i2	yi2	yi2	赣			120000		
@@ -1009,6 +1117,7 @@
 娩	miɛn3	miên3	mian3	赣			120000		
 娱	ȵɿ2	nï2	yu2	赣			101372		本1
 娱	ȵɿ4	nï4	yu2	赣			101372		
+娟	tɕyɔn1	jyuon1	juan1	赣			120000		
 娶	tɕʰi3	qi3	qu3	赣			120000		
 婆	pʰo1*	po1*	po2	赣			100000		
 婆	pʰo2	po2	po2	赣			140000		本1
@@ -1021,19 +1130,26 @@
 婢	pʰi4	pi4	bi4	赣			120000		本1
 婴	in1	yin1	ying1	赣			120000		
 婶	sɪn3	sen3	shen3	赣			145000		
+娼	tʰoŋ4	tong4	chang1	赣			120000		
+婊	piɛu3	biêu3	biao3	赣			120000		
 婿	si1	si1	xu4	赣			120000		
 媒	mui1	mui1	mei2	赣			145000		
 媒	muɔi2	muoi2	mei2	赣			145000		本1
 媚	mi1	mi1	mei4	赣			108107		
+婸	tʰɑŋ3	tang3	dang4	赣			120000		
+嫂	sau3	sau3	sao3	赣			120000		
 媳	səʔ5	sek5	xi2	赣			120000		本1
 媳	sit5	sit5	xi2	赣			120000		
 嫁	ka2	ga2	jia4	赣			145000		
 嫒	ŋɔi2	ngoi2	ai4	赣			120000		
+嫌	sɛn2	sên2	xian2	赣			145000		
+嫌	ɕiɛn2	xiên2	xian2	赣			145000		本1
 嫖	pʰiɛu2	piêu2	piao2	赣			90000		
 嫡	tiɛʔ5	diêk5	di2	赣			90000		本1
 嫡	tit5	dit5	di2	赣			90000		
 嫩	lun4	lun4	nen4	赣			260000		
 嬉	he1	hê1	xi1	赣	玩	wan2	140000		
+嬷	mo2	mo2	ma1	赣			120000		
 孀	soŋ1	song1	shuang1	赣			120000		
 子	tsɿ3	zï3	zi5	赣			450000		本1
 子	tsɿ1	zï1	zi5	赣			450000		
@@ -1063,6 +1179,9 @@
 孽	ȵiɛt5	niêt5	nie4	赣			120000		本1
 宁	ȵin4	nin4	ning2	赣			120000		本1
 宁	lin2	lin2	ning2	赣			120000		
+它	tʰa1	ta1	ta1	官			120000		
+它	tʰo2	to2	tuo2	赣			50000		
+宇	y3	yu3	yu3	赣			120000		
 宅	tsʰaʔ5*	cak5*	zhai2	赣			145000		老
 宅	tsʰɛʔ5*	cêk5*	zhai2	文			145000		新
 守	sɪu3	seu3	shou3	赣			120000		
@@ -1075,7 +1194,7 @@
 宗	tɕiuŋ1	jiung1	zong1	赣			170000		
 官	kuɔn1	guon1	guan1	赣			120000		
 宙	tʰɪu4	teu4	zhou4	赣			104086		本1
-宙	tɕiu2	jiu2	zhou4	赣			104086		
+宙	tɕiu4	jiu4	zhou4	赣			104086		
 定	tʰin4	tin4	ding4	文			120000		
 定	tʰiɑŋ4	tiang4	ding4	赣			120000		本1
 宛	uɔn3	won3	wan3	赣			120000		
@@ -1088,7 +1207,7 @@
 客	kʰaʔ5*	kak5*	ke4	赣			120000		本1
 宣	suɔn1	suon1	xuan1	赣			145000		
 室	sɪt5	set5	shi4	赣			120000		本1
-宦	fan4	fan4	huan4	赣			100325		新
+宦	fan4	fan4	huan4	赣			100325		
 宦	uan4	wan4	huan4	赣			100325		本1
 宪	ɕiɛn4	xiên4	xian4	赣			170000		本1
 宪	hiɔn4	hion4	xian4	文			170000		老
@@ -1188,12 +1307,17 @@
 屋	uɔʔ5	wok5	wu1	赣			120000		
 屎	ɕi3	xi3	shi3	赣			155000		
 屏	pʰin2	pin2	ping2	赣			150000		
+孱	sɛn2	sên2	can4	赣			120000		
 屐	tɕʰia2	qia2	ji1	赣			115000		
 屑	sɛʔ5	sêk5	xie4	赣			145000		
 屑	suɔt5	suot5	xie4	赣			145000		本1
 展	tɛn3	dên3	zhan3	赣			261054		
 屠	tʰu2	tu2	tu2	赣			120000		
+尉	uəi2	wui2	wei4	赣			103062		
+屙	uo1	wo1	e1	赣			120000		
 屡	li3	li3	lv3	赣			120000		
+属	sɿʔ5	sïk5	shu3	赣			120000		
+履	li3	li3	lv3	赣			120000		
 屯	tʰun2	tun2	tun2	赣			120000		
 屯	tʰun4	tun4	tun2	赣			120000		
 山	san1	san1	shan1	赣			245000		
@@ -1205,24 +1329,28 @@
 岔	tsʰa1*	ca1*	cha4	赣			120000		
 岗	koŋ1	gong1	gang1	赣			120000		本1
 岗	koŋ3	gong3	gang3	赣			120000		
+岛	tau3	dau3	dao3	赣			120000		
 岩	ŋan2	ngan2	yan2	赣			100329		
-岭	lin3	lin3	ling3	文			120000		新
+岭	lin3	lin3	ling3	文			120000		
 岭	liɑŋ3	liang3	ling3	赣			120000		本1
 岳	ŋoʔ5	ngok5	yue4	赣			120000		
 岸	ŋɔn4	ngon4	an4	赣			120000		
 峡	haiʔ5*	haik5*	xia2	赣			170000		老
 峡	hat5*	hat5*	xia2	赣			170000		本1
 峰	ɸuŋ1	fung1	feng1	赣			120000		
+峨	ŋo2	ngo2	e2	赣			120000		
 崇	tsʰuŋ2	cung2	chong2	赣			120000		
 崔	tsʰui1*	cui1*	cui1	赣			120000		本1
 崔	tɕʰiɔi1*	qioi1*	cui1	赣			120000		
 崖	ŋai2	ngai2	ya2	赣			103709		
 崖	ŋan2	ngan2	ya2	赣			103709		
 崩	pɛn1	bên1	beng1	赣			220000		
+崚	lɛn1	lên1	leng2	赣			120000		
 崽	tsɔi3	zoi3	zai3	赣			145000		本1
 崽	tsai3	zai3	zai3	赣			145000		又1
 崽	tɕiai3	jiai3	zai3	赣			145000		
 嵌	kʰan2	kan2	qian4	赣			120000		
+嵋	mi2	mi2	mei2	赣			120000		
 嵩	suŋ1	sung1	song1	赣			90000		
 川	tʰuɔn1*	tuon1*	chuan1	赣			120000		
 州	tɪu1	deu1	zhou1	赣			245000		
@@ -1246,19 +1374,24 @@
 差	tsʰɿ1	cï1	ci1	赣			120000		本1
 差	tɕʰia1*	qia1*	cha4	赣			120000		
 差	tɕʰiai1*	qiai1*	chai1	赣			120000		
+己	tɕi3	ji3	ji3	赣			120000		
+己	tɕi1	ji1	ji3	白			120000		
 已	i3	yi3	yi3	赣			210000		
 巳	tsʰɿ4	cï4	si4	赣			145000		
 巴	pa1	ba1	ba1	赣			120000		
 巴	pa0	ba0	ba1	赣			120000		
 巷	hoŋ4	hong4	xiang4	赣			120000		本1
 巷	hoŋ1	hong1	xiang4	赣			100000		
+巾	tɕin1	jin1	jin1	赣			120000		
 币	pʰi4	pi4	bi4	赣			265000		
 市	ɕi4	xi4	shi4	赣			160000		
 布	pu4*	bu4*	bu4	赣			130000		
 帆	fan2	fan2	fan1	赣			120000		
 帆	ɸan1	fan1	fan1	赣			120000		本1
+帅	sɔi4	soi4	shuai4	赣			120000		
 师	sɿ1	sï1	shi1	赣			120000		
 帐	toŋ2	dong2	zhang4	赣			120000		
+希	ɕi1	xi1	xi1	赣			120000		
 帕	pʰaʔ5*	pak5*	pa4	赣			120000		本1
 帕	pʰɛt5*	pêt5*	pa4	文			120000		
 帖	tʰiaiʔ5*	tiaik5*	tie1	赣			160000		老
@@ -1270,7 +1403,7 @@
 帝	tʰi2	ti2	di4	赣			145000		本1
 带	tai2	dai2	dai4	赣			370000		
 席	səʔ5	sek5	xi2	文			120000		
-席	saʔ5	sak5	xi2	赣			120000		本1
+席	tsʰaʔ5*	cak5*	xi2	赣			120000		本1
 席	tɕʰiaʔ5*	qiak5*	xi2	赣			120000		老
 帮	poŋ1	bong1	bang1	赣			170000		
 常	soŋ2	song2	chang2	赣			120000		
@@ -1281,7 +1414,8 @@
 幕	mo1	mo1	mu4	赣			121000		
 干	kɔn1	gon1	gan1	赣			125000		
 干	kɔn4*	gon4*	gan4	赣			125000		
-乾	tɕʰiɛn2	qiên2	gan4	赣			125000		
+乾	kɔn1	gon1	gan1	赣			125000		
+乾	tɕʰiɛn2	qiên2	qian2	赣			125000		
 平	pʰin2	pin2	ping2	赣			120000		
 平	pʰiɑŋ2	piang2	ping2	赣			120000		
 年	ȵiɛn2	niên2	nian2	赣			498559		本1
@@ -1291,7 +1425,7 @@
 幸	sɪn4	sen4	xing4	赣			120000		
 幸	ɕin4	xin4	xing4	赣			120000		本1
 幺	iɛu1	yêu1	yao1	赣			76187		
-幻	fan4	fan4	huan4	赣			120000		新
+幻	fan4	fan4	huan4	赣			120000		
 幻	uan4	wan4	huan4	赣			120000		本1
 幼	iu4	yiu4	you4	赣			120000		
 幽	iu1	yiu1	you1	赣			145000		
@@ -1306,16 +1440,16 @@
 庐	lu2	lu2	lu2	赣			120000		
 库	kʰu2	ku2	ku4	赣			310000		
 应	in2	yin2	ying1	赣			120000		
-底	li3	li3	di3	赣			245000		本1
-底	ti3	di3	di3	赣			245000		
+底	ti3	di3	di3	赣			245000		本1
 底	te1*	dê1*	di3	白			245000		
-店	liɛn4	liên4	dian4	赣			195000		本1
+店	tiɛn4	diên4	dian4	赣			195000		本1
 店	tʰiɛn4	tiên4	dian4	赣			195000		
 庙	miɛu4	miêu4	miao4	赣			120000		
 庚	kɛn1	gên1	geng1	赣			120000		
 府	ɸu3	fu3	fu3	赣			120000		
 庞	pʰoŋ2	pong2	pang2	赣			109027		
 废	ɸui2	fui2	fei4	赣			120000		
+度	tʰu4	tu4	du4	赣			386023		
 座	tsʰo4	co4	zuo4	赣			120000		
 座	tɕʰio2	qio2	zuo4	赣			120000		
 庭	tʰin2	tin2	ting2	赣			120000		
@@ -1323,6 +1457,8 @@
 庵	ŋan1	ngan1	an1	赣			120000		
 庶	sɿ2	sï2	shu4	赣			120000		
 康	kʰoŋ1*	kong1*	kang1	赣			120000		
+庸	iuŋ1	yung1	yong1	赣			120000		
+庹	ho1*	ho1*	tuo3	赣			120000		
 廉	liɛn2	liên2	lian2	赣			120000		
 廊	loŋ2	long2	lang2	赣			120000		本1
 廊	tʰoŋ1*	tong1*	lang2	赣			120000		
@@ -1330,10 +1466,12 @@
 廖	liɛu4	liêu4	liao4	赣			90000		
 延	iɛn2	yên2	yan2	赣			125000		
 廷	tʰin2	tin2	ting2	赣			120000		
+建	tɕiɛn2	jiên2	jian4	赣			120000		
 异	i4	yi4	yi4	赣			150000		
 弃	tɕʰi4	qi4	qi4	赣			101620		
 弄	luŋ4	lung4	nong4	赣			170000		本1
 弄	luŋ1	lung1	nong4	白			100000		
+弆	kɛ3	gê3	ju3	赣	藏	cang2	120000	囥	
 弊	pʰi4	pi4	bi4	赣			120000		
 式	səʔ5	sek5	shi4	赣			120000		本1
 式	sɪt5	set5	shi4	赣			120000		
@@ -1345,9 +1483,11 @@
 张	toŋ1	dong1	zhang1	赣			170000		
 弦	suɔn2	suon2	xian2	赣			120000		
 弦	ɕyɔn2	xyuon2	xian2	赣			120000		本1
+弧	u2	wu2	hu2	赣			120000		
 弯	uan1	wan1	wan1	赣			120000		
 弱	ȵioʔ5	niok5	ruo4	赣			120000		
 弹	tʰan2	tan2	tan2	赣			135000		
+弹	tʰan4	tan4	dan4	赣			135000		
 强	tɕʰioŋ2	qiong2	qiang2	赣			120000	彊	
 强	tɕioŋ3	jiong3	qiang3	赣			120000	勥	
 弼	pʰiət5*	piet5*	bi4	赣			90000		
@@ -1357,6 +1497,7 @@
 当	toŋ2	dong2	dang4	赣			370000		
 录	liuʔ5	liuk5	lu4	赣			120000		本1
 录	luʔ5	luk5	lu4	赣			120000		
+彗	uəi4	wui4	hui4	赣			120000		
 形	sɪn2	sen2	xing2	赣			145000		
 形	ɕin2	xin2	xing2	赣			145000		本1
 彩	tsʰɔi3	coi3	cai3	赣			120000		本1
@@ -1385,6 +1526,8 @@
 徒	tʰu2	tu2	tu2	赣			120000		
 徒	tʰu1*	tu1*	tu2	赣			120000		
 徙	ɕi3	xi3	xi3	赣			120000		
+得	tɛʔ5	dêk5	de2	赣			384479		
+得	tɛʔ0	dêk0	de2	赣			114479		
 御	ȵɿ4	nï4	yu4	赣			102098		
 循	sun2	sun2	xun2	赣			120000		
 微	me1	mê1	wei1	白			120000	忽/毛	
@@ -1394,6 +1537,7 @@
 徽	fəi1	fei1	hui1	赣			120000		本1
 徽	uəi1	wui1	hui1	赣			120000		
 心	sin1	sin1	xin1	赣			195000		
+必	pit5	bit5	bi4	赣			145000		本1
 忆	i2	yi2	yi4	赣			120000		
 忌	tɕʰi4	qi4	ji4	赣			125000		
 忍	ȵin3	nin3	ren3	赣			120000		本1
@@ -1432,6 +1576,7 @@
 怯	tɕʰiɛt5*	qiêt5*	qie4	赣			120000		本1
 总	tsuŋ3	zung3	zong3	赣			370000		
 总	tɕiuŋ3	jiung3	zong3	赣			370000		
+怒	lu4	lu4	nu4	赣			120000		
 恃	ɕi4	xi4	shi4	赣			120000		
 恋	liɛn4	liên4	lian4	赣			120000		
 恐	kʰuŋ3	kung3	kong3	赣			120000		
@@ -1441,7 +1586,7 @@
 恕	sɿ2	sï2	shu4	赣			104005		
 恢	fɔi1	foi1	hui1	赣			120000		
 恤	suət5	suet5	xu4	赣			120000		本1
-恤	suɔʔ5	suok5	xu4	赣			120000		新
+恤	suɔʔ5	suok5	xu4	赣			120000		
 恨	hɛn4	hên4	hen4	赣			170000		
 恩	ŋɛn1	ngên1	en1	赣			195000		
 恭	tɕiuŋ1	jiung1	gong1	赣			120000		
@@ -1454,15 +1599,20 @@
 恶	ŋoʔ5	ngok5	e4	赣			195000		
 恶	ŋo3	ngo3	e4	文			195000		
 恼	lau3	lau3	nao3	赣			120000		
+恺	kʰɔi3	koi3	kai3	赣			78140		
 悄	tɕʰiɛu3	qiêu3	qiao1	赣			120000		
 悄	tɕʰiɛu1*	qiêu1*	qiao1	赣			120000		
 悟	ŋ̍4	ng4	wu4	赣			120000		
 悠	iu1	yiu1	you1	赣			120000		
-患	fan4	fan4	huan4	赣			120000		新
+患	fan4	fan4	huan4	赣			120000		
 患	uan4	wan4	huan4	赣			120000		本1
 悬	suɔn2	suon2	xuan2	赣			120000		
 悬	ɕyɔn2	xyuon2	xuan2	赣			120000		本1
 悯	min3	min3	min3	赣			120000		
+悉	səʔ5	sek5	xi1	赣			108873		
+悉	sit5	sit5	xi1	赣			108873		本1
+悔	fəi3	fei3	hui3	赣			145000		
+悦	yɔt5	yuot5	yue4	赣			120000		
 悲	pi1	bi1	bei1	赣			120000		
 情	tɕʰin2	qin2	qing2	赣			120000		
 惊	tɕin1	jin1	jing1	赣			120000		
@@ -1503,11 +1653,12 @@
 慕	mu4	mu4	mu4	赣			120000		
 慢	man4	man4	man4	赣			220000		本1
 慢	muɔn4	muon4	man4	赣			220000		
+慰	uəi4	wui4	wei4	赣			120000		
 慧	fəi4	fei4	hui4	赣			145000		
 慧	uəi4	wui4	hui4	赣			145000		本1
 慨	kʰɔi3	koi3	kai3	赣			120000		
 慷	kʰoŋ3	kong3	kang1	赣			100431		
-憋	pʰiɛt6	piêt6	bie1	赣			120000		又1
+憋	pʰiɛt5*	piêt5*	bie1	赣			120000		又1
 憋	piɛt5	biêt5	bie1	赣			120000		本1
 憎	tsɛn1	zên1	zeng1	赣			120000		
 憨	hon1*	hon1*	han1	赣			120000		
@@ -1520,15 +1671,15 @@
 懵	mɑŋ1	mang1	meng3	白			100000		
 戊	mɛu4	mêu4	wu4	赣			145000		
 戌	suət5	suet5	xu1	赣			145000		本1
-戌	suɔʔ5	suok5	xu1	赣			145000		新
+戌	suɔʔ5	suok5	xu1	赣			145000		
 戎	iuŋ2	yung2	rong2	赣			120000		
 戏	ɕi2	xi2	xi4	赣			120000		
 成	sɑŋ2	sang2	cheng2	赣			416686		本1
 成	tsʰɑŋ2	cang2	cheng2	赣			416686		
-成	tɕʰin2	qin2	cheng2	文			416686		新
-我	ŋo3	ngo3	wo3	赣			578841		
+成	tɕʰin2	qin2	cheng2	文			416686		
+我	ŋo3	ngo3	wo3	赣			578841		本1
 我	ŋa1*	nga1*	wo3	白			128841	吾	
-我	ŋo1	ngo1	wo3	赣			578841		本1
+我	ŋo1	ngo1	wo3	赣			578841		
 我	ŋo2	ngo2	wo3	白			578841		
 戒	kai2	gai2	jie4	赣			120000		
 或	uɛʔ5	wêk5	huo4	赣			135000		本1
@@ -1539,14 +1690,16 @@
 戚	tɕʰit5	qit5	qi1	赣			120000		
 戟	tɕiɛʔ5	jiêk5	ji3	赣			90000		老
 戟	tɕit5	jit5	ji3	赣			90000		本1
+戥	tɛn3	dên3	deng3	赣			120000		
+戬	tɕiɛn3	jiên3	jian3	赣			120000		
 截	tɕʰiaiʔ5*	qiaik5*	jie2	赣			145000		老
 截	tɕʰiɛt6	qiêt6	jie2	赣			145000		本1
 戳	tsʰoʔ5*	cok5*	chuo1	赣			370000		本1
 戳	tɕʰioʔ5*	qiok5*	chuo1	赣			370000		
 戴	tɔi2	doi2	dai4	赣			120000		
-户	fu4	fu4	hu4	赣			170000		新
+户	fu4	fu4	hu4	赣			170000		
 户	u4	wu4	hu4	赣			170000		本1
-戽	fu2	fu2	hu4	赣			120000		新
+戽	fu2	fu2	hu4	赣			120000		
 戽	u2	wu2	hu4	赣			120000		本1
 房	ɸoŋ2	fong2	fang2	赣			120000		
 所	sɿ3	sï3	suo3	赣			370000		
@@ -1583,14 +1736,14 @@
 扽	tun1	dun1	den4	赣			120000		
 找	tsau3	zau3	zhao3	赣			370000		
 找	tɕiau3	jiau3	zhao3	赣			370000		
-承	sɪn2	sen2	cheng2	赣			120000		
-承	tɕʰin2	qin2	cheng2	文			120000		新
+承	sɪn2	sen2	cheng2	赣			120000		本1
+承	tɕʰin2	qin2	cheng2	文			120000		
 技	tɕʰi1*	qi1*	ji4	赣			120000		
 技	tɕʰi3	qi3	ji4	白			120000		
 抄	tsʰau1*	cau1*	chao1	赣			145000		
 抄	tɕʰiau1*	qiau1*	chao1	赣			145000		
-把	pa2	ba2	ba3	赣			120000		
-把	pa3	ba3	ba3	赣			120000		
+把	pa2	ba2	ba4	赣			100000		
+把	pa3	ba3	ba3	赣			140000		
 抑	iɛʔ5	yêk5	yi4	赣			120000		老
 抑	it5	yit5	yi4	赣			120000		本1
 抓	tsa1	za1	zhua1	白			120000		
@@ -1607,13 +1760,13 @@
 抛	pʰau1*	pau1*	pao1	赣			120000		
 抠	kʰɛu1*	kêu1*	kou1	赣			120000		
 抢	tɕʰioŋ3	qiong3	qiang3	赣			120000		
-护	fu4	fu4	hu4	赣			120000		新
+护	fu4	fu4	hu4	赣			120000		
 护	u2	wu2	hu4	赣			120000		本1
 报	pau2	bau2	bao4	赣			180000		
 披	pʰi1*	pi1*	pi1	赣			120000		
 抬	tʰɔi2	toi2	tai2	赣			120000		
 抱	pʰau2	pau2	bao4	赣			145000		
-抵	li3	li3	di3	赣			120000		
+抵	ti3	di3	di3	赣			120000		本1
 抵	tʰi3	ti3	di3	赣			120000		
 抵	te3	dê3	di3	白	挡	dang3	120000		
 抹	muɔt5	muot5	mo3	赣			146366		
@@ -1623,17 +1776,17 @@
 抽	tʰɪu1*	teu1*	chou1	赣			170000		
 抽	tɕʰiu1*	qiu1*	chou1	赣			170000		
 担	tan1	dan1	dan1	赣			120000		
-担	tan2	dan2	dan1	赣			120000		
-拆	tsʰaʔ5*	cak5*	chai1	赣			145000		
+担	tan2	dan2	dan4	赣			120000		
+拆	tsʰaʔ5*	cak5*	chai1	赣			145000		本1
 拆	tɕʰiaʔ5*	qiak5*	chai1	赣			145000		
 拇	mu3	mu3	mu3	赣			170000		
 拈	ȵiɛn2	niên2	nian1	赣			133000		
-拈	ȵiɛn1	niên1	nian1	赣			133000		
+拈	ȵiɛn1	niên1	nian1	赣			133000		本1
 拉	la1	la1	la1	赣			370000		
 拌	pʰiɛn3	piên3	ban4	赣			120000		
-拌	pʰuɔn3	puon3	ban4	赣			120000		
+拌	pʰuɔn3	puon3	ban4	赣			120000		本1
 拍	pʰaʔ5*	pak5*	pai1	赣			120000		本1
-拍	pʰɛt5*	pêt5*	pai1	文			120000		
+拍	pʰɛʔ5*	pêk5*	pai1	文			120000		
 拎	lɛn1	lên1	lin1	赣			120000		
 拎	lin1	lin1	lin1	赣			120000		
 拐	kuai3	guai3	guai3	赣			120000		
@@ -1671,7 +1824,7 @@
 拾	sɪt6	set6	shi2	赣			120000		本1
 拾	sɪt5	set5	shi2	赣			120000		
 拿	la1	la1	na2	赣			370000		
-拿	laʔ5	lak5	na2	白			370000		
+拿	laʔ5	lak5	na2	白			370000	搦	
 持	tʰi2	ti2	chi2	赣			120000		本1
 持	tɕʰi2	qi2	chi2	赣			120000		
 挂	kua2	gua2	gua4	赣			130000		
@@ -1714,6 +1867,7 @@
 捞	lau1	lau1	lao1	赣			145000		
 损	sun3	sun3	sun3	赣			120000		
 换	uɔn4	won4	huan4	赣			350000		本1
+捣	tau3	dau3	dao3	赣			120000		
 捧	puŋ3	bung3	peng3	赣			120000		
 捧	pun1	bun1	peng3	赣			120000		
 据	tɕi2	ji2	ju4	赣			120000		本1
@@ -1727,7 +1881,7 @@
 掀	ɕyɔn1	xyuon1	xian1	赣			120000		本1
 掇	tuɔt5	duot5	duo1	赣			132650		
 授	sɪu4	seu4	shou4	赣			145000		
-掉	liɛu4	liêu4	diao4	赣			120000		本1
+掉	tiɛu4	diêu4	diao4	赣			120000		本1
 掉	tʰiɛu4	tiêu4	diao4	赣			120000		
 掌	toŋ3	dong3	zhang3	赣			145000		
 掏	tʰau2	tau2	tao1	赣			120000		
@@ -1757,12 +1911,12 @@
 插	tsʰaiʔ5*	caik5*	cha1	赣			120000		老
 插	tsʰat5*	cat5*	cha1	赣			120000		本1
 插	tɕʰiat5*	qiat5*	cha1	赣			120000		
-揖	iəʔ5	yek5	yi1	赣			90000		老
-揖	it5	yit5	yi1	赣			120000		新
+揖	iət5	yet5	yi1	赣			90000		本1
+揖	it5	yit5	yi1	赣			120000		
 揞	ŋan3	ngan3	an3	赣			120000		
 揞	ŋɔn3	ngon3	an3	赣	按压	an4 ya1	120000		
 握	uoʔ5	wok5	wo4	赣			195000		新
-握	ŋoʔ5	ngok5	wo4	赣			100000		本1
+握	ŋoʔ5	ngok5	wo4	赣			100000		老
 揢	kʰaʔ5*	kak5*	ke2	赣			120000		
 揣	tsʰuəi3	cui3	chuai3	赣			120000		
 揣	tsʰuɔt5*	cuot5*	chuai1	赣			120000		老
@@ -1805,18 +1959,17 @@
 摘	tsaʔ5	zak5	zhai1	赣			148904		
 摘	tɕiaʔ5	jiak5	zhai1	白			148904		
 摞	lo4	lo4	luo4	赣			120000		
-摩	mo2	mo2	mo2	赣			120000		
+摩	mo2	mo2	mo2	文			120000		
 摩	ma1	ma1	mo2	赣			120000		
 摸	mo1	mo1	mo1	赣			120000		新
 摸	ma1	ma1	mo1	赣			120000		老
 摹	mu2	mu2	mo2	赣			120000		
 撇	pʰiaiʔ5*	piaik5*	pie1	赣			220000		老
-撇	pʰiɛt5*	piêt5*	pie3	赣			120000		
-撇	pʰiɛt5	piêt5	pie3	赣			120000		
+撇	pʰiɛt5*	piêt5*	pie3	赣			120000		本1
 撑	tsʰɑŋ1	cang1	cheng1	赣			195000		本1
-撑	tsʰɑŋ2	cang2	cheng1	赣	顶嘴	ding3 zui3	195000		
+撑	tsʰɑŋ2	cang2	cheng1	白	顶嘴	ding3 zui3	195000		本2
 撑	tɕʰiɑŋ1	qiang1	cheng1	赣			195000		
-撑	tɕʰiɑŋ2	qiang2	cheng1	赣			195000		
+撑	tɕʰiɑŋ2	qiang2	cheng1	白			195000		
 撕	sɛ1	sê1	si1	赣			120000		
 撚	lɛn3	lên3	nian3	赣			120000		
 撞	tsʰoŋ4	cong4	zhuang4	赣			120000		本1
@@ -1840,6 +1993,34 @@
 攀	fan2	fan2	pan1	赣			120000		
 攀	pʰan1*	pan1*	pan1	赣			120000		本1
 攘	loŋ3	long3	rang3	赣			70380		
+扎	tɕiaʔ5	jiak5	zha1	赣			120000		
+扒	pa1	ba1	ba1	赣			120000		
+扳	pan1	ban1	ban1	赣			120000		
+拄	tsʰɿ3	cï3	zhu3	赣			120000		
+拄	tɕʰy3	qyu3	zhu3	赣			120000		本1
+拄	tʰø3	toe3	zhu3	赣			120000		
+拗	ŋau3	ngau3	ao3	赣			130000		
+拦	lan2	lan2	lan2	赣			120000		
+挣	tɕiɑŋ2	jiang2	zheng1	赣			120000		
+挦	tɕʰiɛn2	qiên2	xian2	赣			90000		
+挲	sa1	sa1	sa1	赣			120000		
+挼	lo2	lo2	rua2	赣			120000		
+捡	tɕiɛn3	jiên3	jian3	赣			120000		
+捶	tsuɔi3	zuoi3	chui2	白	殴打	ou1 da3	120000		本1
+捶	tɕiɔi3	jioi3	chui2	白			120000		
+捽	tɕyɔt5	jyuot5	zuo2	赣			120000		
+捽	tɕyt5	jyut5	zu2	赣			120000		本1
+掺	tɕʰian1*	qian1*	can4	赣			120000		
+掺	tsʰan1*	can1*		赣			120000		本1
+揿	tɕʰiun3	qiun3	qin4	赣			120000		
+搞	kau3	gau3	gao3	赣			239085		
+搣	miɛt5	miêt5	mie4	赣			120000		
+摁	ŋɛn1	ngên1	en4	赣			120000		
+摔	sɔi1	soi1	shuai1	赣			120000		
+撂	liɛu4	liêu4	liao4	赣			120000		
+撒	sat5	sat5	sa1	赣			125000		
+撬	tɕʰiɛu3	qiêu3	qiao4	赣			120000		
+播	poʔ5	bok5	bo1	赣			175000		
 支	ti1	di1	zhi1	赣			120000		
 支	tɕi1	ji1	zhi1	赣			120000		
 收	sɛu1*	sêu1*	shou1	赣			145000		
@@ -1852,6 +2033,7 @@
 效	hau4	hau4	xiao4	赣			133508		
 敌	tʰiəʔ5*	tiek5*	di2	赣			120000		本1
 敌	tʰit6	tit6	di2	赣			120000		
+敖	ŋau2	ngau2	ao2	赣			120000		
 敍	ɕi4	xi4	xu4	赣			120000		
 敏	min3	min3	min3	赣			145000		
 救	tɕiu2	jiu2	jiu4	赣			145000		
@@ -1864,8 +2046,10 @@
 敥	iɛn4	yên4	yan4	赣			120000		
 敦	tun1	dun1	dun1	赣			120000		
 敬	tɕin2	jin2	jing4	赣			120000		
+敞	tʰoŋ3	tong3	chang3	赣			120000		
 数	sɿ2	sï2	shu4	赣			310000		本1
 数	sɿ3	sï3	shu3	赣			310000		
+斌	pin1	bin1	bin1	赣			120000		
 敲	kʰau1*	kau1*	qiao1	赣			120000		
 敲	kʰoʔ5*	kok5*	qiao1	赣			120000	搉	
 整	tɑŋ3	dang3	zheng3	白			120000		
@@ -1888,9 +2072,11 @@
 斧	uo3	wo3	fu3	赣			120000		老
 斩	tsan3	zan3	zhan3	赣			125000		
 斩	tɕian3	jian3	zhan3	赣			125000		
-斫	toʔ5	dok5	zhuo2	赣			73168		
+斫	toʔ5	dok5	zhuo2	赣			125000		
 斯	sɿ1	sï1	si1	赣			145000		
 新	sin1	sin1	xin1	赣			370000		
+断	hɔn3	hon3	duan4	赣			120000		本1
+断	tʰuɔn4	tuon4	duan4	文			120000		
 方	ɸoŋ1	fong1	fang1	赣			245000		
 施	ɕi1	xi1	shi1	赣			145000		
 旁	pʰoŋ2	pong2	pang2	赣			120000		
@@ -1958,6 +2144,9 @@
 晏	ŋan0	ngan0	yan4	赣			100000		
 晒	sai4*	sai4*	shai4	赣			120000		
 晕	iun1	yun1	yun1	赣			120000		
+晓	sɛu3	sêu3	xiao3	赣			145000		
+晓	sɛu1*	sêu1*	xiao3	白			145000		
+晖	uəi1	wui1	hui1	赣			120000		
 晚	uan3	wan3	wan3	赣			190000		
 晦	fəi4	fei4	hui4	赣			120000		
 晨	sɪn2	sen2	chen2	赣			125000		
@@ -1983,6 +2172,7 @@
 暴	pʰau4	pau4	bao4	赣			120000		
 曝	pʰuʔ5*	puk5*	pu4	赣			120000		
 曩	loŋ3	long3	nang3	赣			120000		
+曰	yɔt5	yuot5	yue1	赣			160000		
 曲	tɕʰiuʔ5*	qiuk5*	qu1	赣			145000		
 更	kɛn2	gên2	geng4	赣			120000		
 更	kɑŋ1	gang1	geng1	赣			120000		
@@ -1995,6 +2185,7 @@
 替	tʰi2	ti2	ti4	赣			120000		
 最	tsui2	zui2	zui4	赣			370000		本1
 最	tɕiɔi2	jioi2	zui4	赣			370000		
+月	ȵyɔt5	nyuot5	yue4	赣			120000		本1
 有	iu3	yiu3	you3	赣			673765		
 朋	pʰuŋ2	pung2	peng2	赣			120000		
 服	ɸuʔ5	fuk5	fu2	赣			140000		
@@ -2024,7 +2215,6 @@
 机	tɕi1	ji1	ji1	赣			145000		
 朽	siu3	siu3	xiu3	赣			145000		
 杀	saiʔ5	saik5	sha1	赣			195000		老
-杀	saʔ5	sak5	sha1	赣			195000		新
 杀	sat5	sat5	sha1	赣			195000		本1
 杂	tsʰaiʔ5*	caik5*	za2	赣			120000		老
 杂	tsʰat6	cat6	za2	赣			120000		本1
@@ -2038,9 +2228,7 @@
 杌	ut5	wut5	wu4	赣			100000		本1
 杌	uaʔ5	wak5	wu4	赣			90000		老
 杌	uɔʔ5	wok5	wu4	赣			90000		
-李	li3	li3	li3	赣			120000		本1
-李	tʰi3	ti3	li3	赣			120000		
-李	tʰi1*	ti1*	li3	赣			120000		
+李	li3	li3	li3	赣			120000		
 杏	sɪn4	sen4	xing4	文			120000		
 杏	hɛn4	hên4	xing4	白			100000		
 材	tsʰɔi2	coi2	cai2	赣			120000		本1
@@ -2057,9 +2245,9 @@
 杠	koŋ2	gong2	gang1	赣			125000		
 条	tʰiɛu2	tiêu2	tiao2	赣			290000		
 条	tʰiɛu1*	tiêu1*	tiao2	赣			290000		
-来	lai2	lai2	lai2	赣			411501		本1
+来	lai2	lai2	lai2	赣			411501		又1
 来	lai1	lai1	lai2	白			100000		
-来	lɔi2	loi2	lai2	赣			411501		又1
+来	lɔi2	loi2	lai2	赣			411501		本1
 来	lɔi3	loi3	lai2	白			411501		
 杭	hoŋ2	hong2	hang2	赣			120000		
 杯	pi1	bi1	bei1	赣			120000		
@@ -2107,7 +2295,7 @@
 柑	kon1	gon1	gan1	赣			120000		
 染	lɛn3	lên3	ran3	赣			120000		
 柔	liu2	liu2	rou2	赣			120000		
-柔	lɛu2	lêu2	rou2	赣			120000		
+柔	lɛu2	lêu2	rou2	赣			120000		本1
 柚	iu2	yiu2	you4	赣			120000		
 柜	kʰui4	kui4	gui4	赣			120000		
 柜	kʰui1*	kui1*	gui4	赣			120000		
@@ -2124,7 +2312,7 @@
 柴	tsʰai2	cai2	chai2	赣			120000		本1
 柴	tɕʰiai2	qiai2	chai2	赣			120000		
 柿	tsʰɿ4	cï4	shi4	赣			120000		本1
-柿	ɕi4	xi4	shi4	赣			120000		新
+柿	ɕi4	xi4	shi4	文			120000		
 栀	ti1	di1	zhi1	赣			120000		本1
 栀	tɕi1	ji1	zhi1	赣			120000		
 标	piɛu1	biêu1	biao1	赣			370000		
@@ -2166,6 +2354,7 @@
 桦	fa2	fa2	hua4	赣			120000		
 桧	kʰuai2	kuai2	gui4	赣			120000		
 桨	tɕioŋ3	jiong3	jiang3	赣			120000		
+桀	tɕʰiɛt6	qiêt6	jie2	赣			120000		
 桩	tsoŋ1	zong1	zhuang1	赣			120000		本1
 桩	tɕioŋ1	jiong1	zhuang1	赣			120000		
 桶	tʰuŋ3	tung3	tong3	赣			145000		
@@ -2191,7 +2380,7 @@
 棕	tsuŋ1	zung1	zong1	赣			120000		本1
 棕	tɕiuŋ1	jiung1	zong1	赣			120000		
 棚	pʰuŋ2	pung2	peng2	赣			120000		新
-棚	pʰɑŋ2	pang2	peng2	赣			120000		本1
+棚	pʰɑŋ2	pang2	peng2	赣			120000		老
 棠	tʰoŋ2	tong2	tang2	赣			120000		本1
 棠	tʰoŋ1*	tong1*	tang2	赣			120000		
 森	sɛn1	sên1	sen1	赣			120000		
@@ -2207,11 +2396,14 @@
 椒	tɕiɛu1	jiêu1	jiao1	赣			120000		
 椭	tʰo4	to4	tuo3	赣			120000		
 椭	tʰo3	to3	tuo3	文			120000		
+棘	tɕiɛʔ5	jiêk5	ji2	赣			120000		本1
+棘	tɕit5	jit5	ji2	赣			120000		
+棘	lɛʔ5	lêk5	ji2	白	刺	ci4	120000	𠢠	
 椽	tʰuɔn1*	tuon1*	chuan2	赣			120000		
 楚	tsʰɿ3	cï3	chu3	赣			125000		
 楝	liɛn4	liên4	lian4	赣			90000		本1
 楝	liɛn1	liên1	lian4	赣			90000		
-楣	mi1	mi1	mei2	赣			120000		
+楣	mi2	mi2	mei2	赣			120000		
 楦	tɕʰyɔn4	qyuon4	xuan4	赣			90000		
 楫	tɕiɛt5	jiêt5	ji2	赣			120000		
 楷	kai1	gai1	jie1	赣			120000		
@@ -2252,6 +2444,32 @@
 檀	tʰan2	tan2	tan2	赣			120000		
 檐	iɛn2	yên2	yan2	赣			120000		
 檗	pʰiɛʔ5*	piêk5*	bo4	赣			120000		
+杉	sa1	sa1	shan1	赣			120000		
+杨	ioŋ2	yong2	yang2	赣			120000		
+枸	kɛu3	gêu3	gou3	赣			90000		
+栏	lan2	lan2	lan2	赣			120000		
+栓	suɔn1	suon1	shuan1	赣			120000		
+栽	tsɔi1	zoi1	zai1	赣			120000		本1
+栽	tɕiɔi1	jioi1	zai1	赣			120000		
+桊	tɕyɔn2	jyuon2	juan4	赣			13200		
+桑	soŋ1	song1	sang1	赣			120000		
+桔	tɕyt5	jyut5	ju2	赣			120000	橘	本1
+桔	tɕyɔʔ5	jyuok5	ju2	赣			120000		
+橘	tɕyt5	jyut5	ju2	赣			120000		
+档	toŋ2	dong2	dang4	赣			120000		
+梨	li1*	li1*	li2	赣			120000		
+梱	kʰun3	kun3	kun3	赣			120000		
+检	tɕiɛn3	jiên3	jian3	赣			170000		
+椿	tʰun1*	tun1*	chun1	赣			120000		
+榔	loŋ2	long2	lang2	赣			120000		
+榨	tɕia2	jia2	zha4	赣			120000		
+槛	kan2	gan2	kan3	赣			120000		
+槠	tɕy1	jyu1	zhu1	赣			120000		本1
+橛	tɕyɔt5	jyuot5	jue2	赣			120000		
+橱	tɕʰy1*	qyu1*	chu2	赣			145000		本1
+橱	tʰø1*	toe1*	zhu2	赣			370000		
+橱	tsʰɿ1*	cï1*	chu2	赣			145000		
+橹	lu3	lu3	lu3	赣			90000		
 欠	tɕʰiɛn2	qiên2	qian4	赣			120000		
 次	tsʰɿ4	cï4	ci4	赣			120000		本1
 次	tsʰɿ3	cï3	ci4	赣			120000		
@@ -2267,6 +2485,7 @@
 歉	tɕʰiɛn3	qiên3	qian4	赣			120000		
 歉	tɕʰiɛn2	qiên2	qian4	赣			120000		
 歌	ko1	go1	ge1	赣			145000		
+止	tɕi3	ji3	zhi3	赣			145000		
 正	tɑŋ4*	dang4*	zheng4	白			120000		
 正	tɪn4*	den4*	zheng4	文			120000		本1
 正	tɑŋ1*	dang1*	zheng1	赣			120000		
@@ -2276,6 +2495,7 @@
 步	pʰu4	pu4	bu4	赣			150000		
 武	u3	wu3	wu3	赣			120000		
 歪	uai1	wai1	wai1	赣			120000		
+歹	tai3	dai3	dai3	赣			120000		
 死	sɿ3	sï3	si3	赣			370000		
 歼	tɕʰiɛn1*	qiên1*	jian1	赣			105537		
 殃	ioŋ1	yong1	yang1	赣			120000		
@@ -2297,13 +2517,14 @@
 殿	tʰiɛn4	tiên4	dian4	赣			120000		
 毁	ɸui3	fui3	hui3	赣			120000		
 毅	ȵi4	ni4	yi4	赣			105838		
-母	mu3	mu3	mu3	文			275000		
-母	mu1	mu1	mu3	赣			275000		本1
+母	mu3	mu3	mu3	赣			275000		本1
+母	mu1	mu1	mu3	赣			275000		
 母	mo2	mo2	mu3	白			100000		
 母	mɛ1	mê1	ma1	白			145000		
 每	mi3	mi3	mei3	赣			370000		
 毒	tʰuʔ6	tuk6	du2	赣			145000		
 比	pi3	bi3	bi3	赣			370000		
+毕	pit5	bit5	bi4	赣			120000		
 毙	pʰi4	pi4	bi4	赣			120000		
 毛	mau2	mau2	mao2	赣			120000		
 毛	mau1	mau1	mao2	白	少/小	shao3/xiao3	120000		
@@ -2313,9 +2534,12 @@
 毯	tʰan3	tan3	tan3	赣			120000		
 氏	ɕi4	xi4	shi4	赣			145000		
 民	min2	min2	min2	赣			125000		
+氓	moŋ2	mong2	mang2	赣			120000		
 气	tɕʰi4*	qi4*	qi4	赣			180000		
+氢	tɕʰin1*	qin1*	qing1	赣			120000		
+氢	tɕʰiaŋ1*	qiang1*	qing1	赣			120000		本1
+氧	ioŋ3	yong3	yang3	赣			120000		
 水	sui3	sui3	shui3	赣			220000		本1
-水	sɔi3	soi3	shui3	赣			220000		
 水	høi3	hoei3	shui3	赣			220000		
 永	iun3	yun3	yong3	赣			120000		
 汁	təʔ5	dek5	zhi1	赣			120000		本1
@@ -2351,7 +2575,7 @@
 沛	pʰi4	pi4	pei4	赣			108478		
 沟	kɛu1	gêu1	gou1	赣			120000		
 没	mət5	met5	mo2	赣			120000		本1
-没	muɔt5	muot5	mo2	赣			120000		新
+没	muɔt5	muot5	mo2	赣			120000		
 沤	ŋɛu2	ngêu2	ou4	赣			120000		
 沦	lun2	lun2	lun2	赣			120000		
 沪	fu2	fu2	hu4	赣			145000		
@@ -2365,11 +2589,12 @@
 沼	tɛu1	dêu1	zhao3	赣			109461		
 沾	tɛn1	dên1	zhan1	赣			120000		
 沿	yɔn2	yuon2	yan2	赣			120000		
+沽	ku1	gu1	gu1	白			100000		
 泄	siɛt5	siêt5	xie4	赣			120000		
 泅	siu2	siu2	qiu2	赣			120000		
+泗	sɿ4	sï4	si4	赣			100000		
 泉	tɕʰyɔn2	qyuon2	quan2	赣			120000		
 泊	pʰoʔ5*	pok5*	po1	赣			132463		
-泌	piət5	biet5	mi4	赣			120000		
 泌	pit5	bit5	mi4	赣			120000		本1
 泔	kon1	gon1	gan1	赣			71615		
 法	faiʔ5	faik5	fa3	赣			120000		老
@@ -2393,12 +2618,13 @@
 泳	iun3	yun3	yong3	赣			125000		
 泻	sa4	sa4	xie4	赣			120000		
 泼	pʰuɔt5*	puot5*	po1	赣			120000		
-泽	tsʰəʔ6	cek6	ze2	赣			170000		本1
+泽	tsʰəʔ6	cek6	ze2	赣			170000		老
 泽	tsɛʔ5	zêk5	ze2	赣			170000		新
 洁	tɕiaiʔ5	jiaik5	jie2	赣			120000		老
 洁	tɕiɛt5	jiêt5	jie2	赣			120000		本1
 洋	ioŋ2	yong2	yang2	赣			155000		
 洒	sai3	sai3	sa3	赣			120000		
+洒	sa3	sa3	sa3	赣			120000		本1
 洗	si3	si3	xi3	赣			170000		
 洙	tɕy1	jyu1	zhu1	赣			120000		本1
 洙	tø1	doe1	zhu1	赣			120000		
@@ -2414,9 +2640,9 @@
 活	fɔt5	fot5	huo2	赣			220000		
 活	uɔt5	wot5	huo2	赣			220000		本1
 洼	ua1	wa1	wa1	赣			120000		
-浃	kʰat5*	kat5*	jia1	赣			107170	洽	
+浃	kʰat6	kat6	jia1	赣			107170	洽	
 洽	haiʔ5*	haik5*	qia4	赣			107170		老
-洽	hat5*	hat5*	qia4	赣			107170		本1
+洽	hat6	hat6	qia4	赣			107170		本1
 派	pʰai2	pai2	pai4	赣			195000		
 流	liu2	liu2	liu2	赣			300000		
 浅	tɕʰiɛn3	qiên3	qian3	赣			120000		
@@ -2555,6 +2781,28 @@
 濬	sun2	sun2	jun4	赣			120000		
 瀑	pʰuʔ5*	puk5*	pu4	赣			120000		
 灌	kuɔn2	guon2	guan4	赣			120000		
+汕	sɛn2	sên2	shan4	赣			120000		
+沕	mi1	mi1	mi4	赣			120000		
+沥	liəʔ5	liek5	li4	赣			120000		本1
+沥	lit5	lit5	li4	赣			120000		
+泵	pʰoŋ4	pong4	beng4	赣			120000		
+洇	in2	yin2	yin1	赣			90000		
+涅	ȵiɛt5	niêt5	nie4	赣			120000		
+淀	tʰiɛn4	tiên4	dian4	赣			120000		
+淬	tɕʰi4	qi4	cui4	赣			120000		本1
+淬	tɕʰiɛ4	qiê4	cui4	赣			120000		
+渝	i4	yi4	yu2	赣			120000		本1
+渝	y4	yu4	yu2	赣			120000		
+渡	tʰu4	tu4	du4	赣			120000		
+溅	tɕʰian4	qian4	jian4	赣			132706		
+溅	tsʰan4	can4		赣			132706		本1
+溶	iuŋ2	yung2	rong2	赣			120000		
+漠	moʔ5	mok5	mo4	赣			120000		
+漩	tɕʰiɛn4	qiên4	xuan2	赣			120000		
+潇	sɛu1	sêu1	xiao1	赣			120000		
+潦	liɛu2	liêu2	lao3	赣			120000		
+澳	ŋau4	ngau4	ao4	赣			120000		
+濂	liɛn2	liên2	lian2	赣			120000		
 火	fo3	fo3	huo3	赣			120000		
 火	uo3	wo3	huo3	赣			120000		
 灭	miaiʔ5	miaik5	mie4	赣			120000		老
@@ -2581,7 +2829,7 @@
 炮	pʰau4	pau4	pao4	赣			145000		
 炸	tsa2	za2	zha4	赣			170000		本1
 炸	tɕia2	jia2	zha4	赣			170000		
-点	liɛn3	liên3	dian3	赣			370000		本1
+点	tiɛn3	diên3	dian3	赣			370000		本1
 点	tʰiɛn3	tiên3	dian3	赣			370000		
 炼	liɛn4	liên4	lian4	赣			120000		
 烂	lan4	lan4	lan4	赣			170000		
@@ -2634,10 +2882,34 @@
 爆	pau2	bau2	bao4	赣			170000		
 爆	pʰau4	pau4	bao4	赣			170000		
 爨	tsʰuon4	cuon4	cuan4	赣			120000		
+炆	un2	wun2	wen2	赣			120000		
+炖	tun1	dun1	dun4	赣			90000		
+炙	taʔ5	dak5	zhi4	赣			120000		
+炳	piaŋ3	biang3	bing3	赣			120000		
+烽	ɸuŋ1	fung1	feng1	赣			120000		
+焊	hɔn4	hon4	han4	赣			120000		
+焖	mun4	mun4	men4	赣			120000		
+焘	tʰau2	tau2	dao4	赣			120000		
+焯	tʰoʔ5*	tok5*	chao1	赣			73647		
+煅	tuɔn2	duon2	duan4	赣			120000		
+煌	uoŋ2	wong2	huang2	赣			120000		
+煞	sat5	sat5	sha1	赣			120000		本1
+煞	sat0	sat0	sha1	赣			120000		
+煠	sat5	sat5	zha2	赣			120000		
+煺	tʰuoi2	tuoi2	tui4	赣			120000		
+煽	sɛn1	sên1	shan1	赣			120000		
+熨	it5	yit5	yun4	赣			100000		本1
+熨	yɔʔ5	yuok5	yun4	赣			120000		
+熨	øt5	oet5	yun4	赣			120000		
+燃	lɛn2	lên2	ran2	赣			120000		
+燥	tsau1	zau1	zao4	赣			120000		本1
+燥	tɕiau1	jiau1	zao4	赣			120000		
+爁	lan3	lan3	lan4	赣			120000		
 爪	tsau3	zau3	zhao3	赣			120000		本1
 爪	tɕiau3	jiau3	zhao3	赣			120000		
 爬	pʰa2	pa2	pa2	赣			130000		
 爰	ŋɔi2	ngoi2	yuan2	赣			120000		
+爱	ŋɔi2	ngoi2	ai4	赣			145000		
 爵	tɕioʔ5	jiok5	jue2	赣			120000		
 父	fu4	fu4	fu4	文			120000	爸	
 爷	ia2	ya2	ye2	赣			155000		本1
@@ -2666,11 +2938,12 @@
 牯	ku3	gu3	gu3	赣			90000		
 牯	ku1	gu1	gu3	赣			90000		
 牲	sɑŋ1	sang1	sheng1	赣			120000		本1
-牲	sɛn1	sên1	sheng1	文			120000		新
+牲	sɛn1	sên1	sheng1	文			120000		
 牵	tɕʰiɛn1*	qiên1*	qian1	赣			130000		
 牸	tsʰɿ2	cï2	zi4	赣			120000		
 特	tʰɛʔ5*	têk5*	te4	赣			120000		
 牺	si1	si1	xi1	赣			120000		
+犁	li2	li2	li2	赣			106597		
 犀	si1	si1	xi1	赣			120000		
 犊	tʰuʔ5*	tuk5*	du2	赣			120000		
 犍	tɕiɛn2	jiên2	jian1	赣			120000		
@@ -2709,6 +2982,12 @@
 猾	uat5	wat5	hua2	赣			120000		本1
 獭	tʰaiʔ5*	taik5*	ta3	赣			90000		老
 獭	tʰat5*	tat5*	ta3	赣			90000		本1
+狗	kɛu3	gêu3	gou3	赣			125000		
+狠	hɛn3	hên3	hen3	赣			120000		
+狲	sun1	sun1	sun1	赣			72018		
+猖	tʰoŋ1	tong1	chang1	赣			120000		
+猛	mɑŋ3	mang3	meng3	赣			120000		本1
+猛	muŋ3	mung3	meng3	赣			120000		
 玄	suɔn2	suon2	xuan2	赣			120000		
 玄	ɕyɔn2	xyuon2	xuan2	赣			120000		本1
 率	lit5	lit5	lv4	赣			280000		
@@ -2731,7 +3010,6 @@
 班	pan1	ban1	ban1	赣			120000		
 球	tɕʰiu2	qiu2	qiu2	赣			130000		
 理	li3	li3	li3	赣			150000		
-理	tʰi3	ti3	li3	赣			150000		
 琉	liu2	liu2	liu2	赣			102629		
 琐	so3	so3	suo3	赣			120000		
 琢	tsoʔ5	zok5	zuo2	赣			105424		
@@ -2743,7 +3021,12 @@
 瑞	sui4	sui4	rui4	赣			154739		
 瑟	sɛʔ5	sêk5	se4	赣			120000		
 璃	li2	li2	li2	赣			120000		
-璃	tʰi2	ti2	li2	赣			120000		
+玲	lin2	lin2	ling2	赣			120000		
+珠	tsɿ1	zï1	zhu1	赣			145000		
+珠	tɕy1	jyu1	zhu1	赣			145000		本1
+珠	tø1	doe1	zhu1	赣			120000		
+璨	tɕʰian4	qian4	can4	赣			120000		
+璨	tsʰan4	can4		赣			120000		本1
 瓜	kua1	gua1	gua1	赣			120000		
 瓜	kuai1	guai1	gua1	白			100000		
 瓠	fu2	fu2	hu4	赣			90000		
@@ -2758,6 +3041,8 @@
 瓶	pʰin2	pin2	ping2	赣			120000		
 瓷	tsʰɿ2	cï2	ci2	赣			120000		
 甏	pʰɑŋ4	pang4	beng4	赣			120000		
+甑	tɕiɛn2	jiên2	zeng4	赣			120000		
+甑	tsɛn2	zên2	zeng4	赣			120000		本1
 甘	kon1	gon1	gan1	赣			120000		
 甚	sɪn4	sen4	shen4	赣			120000		
 甜	tʰiɛn2	tiên2	tian2	赣			120000		
@@ -2775,6 +3060,7 @@
 甲	kat5	gat5	jia3	赣			130000		本1
 申	sɪn1	sen1	shen1	赣			145000		
 电	tʰiɛn4	tiên4	dian4	赣			200000		
+甩	sai3	sai3	shuai3	赣			145000		
 男	lan2	lan2	nan2	赣			195000		
 画	fa4	fa4	hua4	赣			145000		
 画	ua4	wa4	hua4	赣			145000		本1
@@ -2789,10 +3075,10 @@
 略	lioʔ5	liok5	lve4	赣			135000		
 番	fan1	fan1	fan1	赣			145000		本1
 番	uan1	wan1	fan1	赣			145000		
+畴	tɕʰiu1*	qiu1*	chou2	赣			120000		
 疆	tɕioŋ1	jiong1	jiang1	赣			120000		
 疑	ȵi2	ni2	yi2	赣			155000		
-疔	lin1	lin1	ding1	文			120000		
-疔	liɑŋ1	liang1	ding1	赣			120000		
+疔	tin1	din1	ding1	文			120000		
 疔	tiɑŋ1	diang1	ding1	赣			120000		本1
 疗	liɛu2	liêu2	liao2	赣			100732		
 疝	san2	san2	shan4	赣			70712		
@@ -2814,7 +3100,6 @@
 疾	tɕʰiət5*	qiet5*	ji2	赣			120000		
 疾	tɕʰit6	qit6	ji2	赣			120000		本1
 痂	ka1	ga1	jia1	赣			120000		
-病	pʰin4	pin4	bing4	赣			120000		
 病	pʰiɑŋ4	piang4	bing4	赣			120000		
 症	tɪn4*	den4*	zheng4	赣			120000		本1
 症	tɕin2	jin2	zheng4	赣			120000		
@@ -2842,6 +3127,14 @@
 癞	lat5	lat5	lai4	赣			90000		本1
 癣	suɔn2	suon2	xuan3	赣			120000		本1
 癣	sɛn3	sên3	xuan3	赣			120000		
+疖	tɕiɛt5	jiêt5	jie1	赣			120000		
+痧	sa1	sa1	sha1	赣			120000		
+痨	lau2	lau2	lao2	赣			90000		
+痹	pi2	bi2	bi4	赣			120000		
+瘫	tʰan1*	tan1*	tan1	赣			120000		
+瘾	in3	yin3	yin3	赣			120000		
+癌	ŋai2	ngai2	ai2	赣			120000		
+癫	tiɛn1	diên1	dian1	赣			90000		
 癸	kʰui2	kui2	gui3	赣			120000		
 登	tɛn1	dên1	deng1	赣			145000		
 白	pʰaʔ5*	pak5*	bai2	赣			120000		本1
@@ -2918,7 +3211,7 @@
 着	tʰo2	to2	zhuo2	赣			120000		
 睁	tsɛn1	zên1	zheng1	文			120000		
 睁	tɕiɑŋ1	jiang1	zheng1	白			120000		
-睇	tʰi1	ti1	di4	赣			120000		
+瞝	tʰi1	ti1	di4	赣			120000		
 睛	tɕin1	jin1	jing1	文			120000		
 睛	tɕiɑŋ1	jiang1	jing1	白			120000		
 睡	suəi2	sui2	shui4	赣			120000		本1
@@ -2940,6 +3233,14 @@
 瞻	tʰɛn1	tên1	zhan1	赣			120000		
 瞿	tsʰɿ1*	cï1*	qu2	赣			140000		
 瞿	tɕʰiu1*	qiu1*	qu2	赣			140000		本1
+盯	tiɑŋ1	diang1	ding1	赣			120000		
+眯	mi1	mi1	mi1	赣			120000		
+眼	ŋan1*	ngan1*	yan3	赣			370000		
+眼	ŋan3	ngan3	yan3	赣			370000		本1
+睬	tɕʰiɔi3	qioi3	cai3	赣			120000		
+睬	tsʰɔi3	coi3	cai3	赣			120000		本1
+瞬	sun2	sun2	shun4	赣			104126		本1
+瞬	høn2	hoen2	shun4	赣			104126		
 矛	mau2	mau2	mao2	赣			120000		
 矢	ɕi3	xi3	shi3	赣			120000		
 矣	i3	yi3	yi3	赣			120000		
@@ -2953,7 +3254,7 @@
 短	tuɔn3	duon3	duan3	赣			120000		
 矮	ŋai3	ngai3	ai3	赣			120000		
 石	saʔ5	sak5	shi2	赣			120000		本1
-石	səʔ5	sek5	shi2	文			120000		新
+石	səʔ5	sek5	shi2	文			120000		
 矿	kʰuoŋ2	kuong2	kuang4	赣			120000		
 码	ma3	ma3	ma3	赣			170000		
 砌	tɕʰi2	qi2	qi4	赣			120000		
@@ -2988,6 +3289,23 @@
 磨	mo4	mo4	mo2	赣			120000		
 磬	tɕʰiɑŋ4	qiang4	qing4	赣			120000		
 礓	tɕioŋ1	jiong1	jiang1	赣			120000		
+矺	tɕiaʔ5	jiak5	zhe2	赣			120000		
+矾	ɸan2	fan2	fan2	赣			120000		
+砂	sa1	sa1	sha1	赣			107184		
+砣	tʰo2	to2	tuo2	赣			120000		
+砧	tɕiɛn1	jiên1	zhen1	赣			90000		
+砧	tsɛn1	zên1	zhen1	赣			90000		本1
+砻	luŋ4	lung4	long2	赣			120000		
+硅	kui1	gui1	gui1	赣			120000		
+硙	kʰai4	kai4	wei2	赣			120000		
+硝	sɛu1	sêu1	xiao1	赣			170000		
+硭	moŋ2	mong2	mang2	赣			120000		
+碉	tiɛu1	diêu1	diao1	赣			120000		
+碘	tiɛn3	diên3	dian3	赣			120000		
+磅	pʰoŋ4	pong4	bang4	赣			120000		
+磊	luoi3	luoi3	lei3	赣			120000		
+磺	uoŋ2	wong2	huang2	赣			120000		
+礁	tɕiɛu1	jiêu1	jiao1	赣			120000		
 示	ɕi4*	xi4*	shi4	赣			230250		
 礼	li3	li3	li3	赣			145000		
 社	sa4	sa4	she4	赣			120000		
@@ -3023,8 +3341,8 @@
 种	tuŋ3	dung3	zhong3	赣			310000		
 科	kʰo1*	ko1*	ke1	赣			150000		
 秒	miɛu3	miêu3	miao3	赣			165000		
-秘	pi1	bi1	mi4	赣			145000		本1
-秘	miəʔ5	miek5	mi4	赣			145000		又1
+秘	pi4	bi4	mi4	赣			145000		老
+秘	mi4	mi4	mi4	赣			145000		新
 租	tsɿ1	zï1	zu1	赣			145000		
 秦	tɕʰin2	qin2	qin2	赣			120000		
 秧	ioŋ1	yong1	yang1	赣			120000		
@@ -3038,6 +3356,8 @@
 称	tʰɛn1*	tên1*	cheng1	赣			130000		本1
 称	tɕʰin1*	qin1*	cheng1	赣			130000		
 称	tɕʰin4*	qin4*	cheng4	赣			130000		
+秤	tɕʰin2	qin2	cheng4	赣			130000		
+秤	tʰɪn2	ten2	cheng4	赣			130000		本1
 移	i2	yi2	yi2	赣			145000		
 秽	fəi2	fei2	hui4	赣			120000		
 秽	uɔi2	woi2	hui4	赣			120000		
@@ -3097,6 +3417,7 @@
 站	tsan2	zan2	zhan4	赣			125000		本1
 站	tɕian2	jian2	zhan4	赣			125000		
 竞	tɕin3	jin3	jing4	赣			157694		
+竟	tɕin2	jin2	jing4	赣			106930		
 章	toŋ1	dong1	zhang1	赣			150000		
 童	tʰuŋ2	tung2	tong2	赣			170000		
 端	tuɔn1	duon1	duan1	赣			120000		
@@ -3159,7 +3480,7 @@
 篾	miaiʔ5	miaik5	mie4	赣			73133		老
 篾	miɛt5	miêt5	mie4	赣			73133		
 簇	tsʰɿʔ5*	cïk5*	cu4	赣			120000		
-簟	tʰiɛn4	tiên4	dian4	赣			90000		
+簟	tʰiɛn4	tiên4	dian4	赣			120000		
 簧	uoŋ2	wong2	huang2	赣			120000		本1
 簪	tsan1	zan1	zan1	赣			90000		
 簰	pʰai2	pai2	pai2	赣			120000		
@@ -3167,8 +3488,18 @@
 簿	pʰu4	pu4	bu4	赣			120000		
 籍	tɕʰiɛʔ5*	qiêk5*	ji2	赣			120000		本1
 籍	tɕʰit6	qit6	ji2	赣			120000		
+笔	pit5	bit5	bi3	赣			125000		本1
+笛	tʰiəʔ5*	tiek5*	di2	赣			120000		本1
+笛	tʰit6	tit6	di2	赣			120000		
+筅	sɛn3	sên3	xian3	赣			120000		
+筲	sau1	sau1	shao1	赣			90000		
+箕	tɕi1	ji1	ji1	赣			120000		
+箝	tɕʰiɛn2	qiên2	qian2	赣			120000		
+箫	sɛu1	sêu1	xiao1	赣			145000		
+籰	ioʔ5	yok5	yue4	赣			5388		
 米	mi3	mi3	mi3	赣			145000		
 籴	tʰiaʔ5*	tiak5*	di2	赣			77211		
+籽	tsɿ3	zï3	zi3	赣			103974		
 类	li4	li4	lei4	赣			310000		本1
 类	luoi4	luoi4	lei4	赣			310000		
 粉	fun3	fun3	fen3	赣			120000		
@@ -3179,6 +3510,7 @@
 粘	tɛn1	dên1	zhan1	赣			120000		
 粘	ȵiɛn2	niên2	zhan1	赣			120000		
 粜	tʰiɛu2	tiêu2	tiao4	赣			78080		
+粤	yɔt5	yuot5	yue4	赣			145000		
 粟	siuʔ5	siuk5	su4	赣			145000		
 粥	tuʔ5	duk5	zhou1	赣			120000		
 粪	fun2	fun2	fen4	赣			120000		
@@ -3222,7 +3554,6 @@
 红	fuŋ1	fung1	hong2	赣			140000		
 红	uŋ2	wung2	hong2	赣			140000		
 约	ioʔ5	yok5	yue1	赣			125000		
-级	tɕiɛʔ5	jiêk5	ji2	赣			170000		老
 级	tɕit5	jit5	ji2	赣			170000		本1
 级	tɕiət5	jiet5	ji2	赣			170000		
 纪	tɕi3	ji3	ji4	赣			120000		
@@ -3309,6 +3640,14 @@
 缰	tɕioŋ1	jiong1	jiang1	赣			120000		
 缲	tɕʰiɛu1*	qiêu1*	qiao1	赣			90000		
 缴	tɕiɛu3	jiêu3	jiao3	赣			120000		
+紽	tʰo2	to2	tuo2	赣			120000		
+繑	tɕʰiɛu1*	qiêu1*	qiao1	赣			120000		
+纶	lun2	lun2	lun2	赣			120000		
+绊	pan2	ban2	ban4	赣			101835		
+绝	tɕʰyɔt6	qyuot6	jue2	赣			120000		本1
+绝	tɕʰiɛt6	qiêt6	jue2	赣			120000		
+绺	tʰiu4	tiu4	liu3	赣			72503		
+绾	uan3	wan3	wan3	赣			120000		
 缸	koŋ1	gong1	gang1	赣			120000		
 缺	tɕʰyɔt5*	qyuot5*	que1	赣			200000		
 罐	kuɔn2	guon2	guan4	赣			120000		
@@ -3329,6 +3668,7 @@
 署	sɿ4	sï4	shu3	赣			120000		
 署	ɕy4	xyu4	shu3	赣			120000		本1
 署	hø4	hoe4	shu3	赣			120000		
+罽	kɛ2	gê2	ji4	赣			120000		
 羊	ioŋ2	yong2	yang2	赣			120000		
 羌	tɕioŋ2	jiong2	qiang1	赣			75659		
 美	mi3	mi3	mei3	赣			155000		
@@ -3345,6 +3685,8 @@
 翅	tɕʰi4	qi4	chi4	赣			120000		
 翎	lin4	lin4	ling2	赣			120000		
 翔	sioŋ2	siong2	xiang2	赣			120000		
+翘	tɕʰiɛu1*	qiêu1*	qiao4	赣			145000		本1
+翘	tɕʰiɛu2	qiêu2	qiao4	赣			145000		
 翠	tɕʰi4	qi4	cui4	赣			120000		本1
 翠	tɕʰiɔi2	qioi2	cui4	赣			120000		
 翡	fi1	fi1	fei3	赣			120000		
@@ -3353,6 +3695,7 @@
 翼	iɛʔ5	yêk5	yi4	赣			120000	叶	
 耀	iɛu4	yêu4	yao4	赣			120000		
 考	kʰau3	kau3	kao3	赣			245000		
+老	lau3	lau3	lao3	赣			370000		
 者	ta3	da3	zhe3	赣			370000		
 而	ɵ2	eo2	er2	赣			393233		本1
 而	ø2	oe2	er2	赣			393233		
@@ -3364,6 +3707,9 @@
 耕	kɛn1	gên1	geng1	文			120000		新
 耙	pʰa4	pa4	ba4	赣			120000		
 耙	pʰa2	pa2	ba4	赣			120000		
+耖	tɕʰiau1*	qiau1*	chao4	赣			120000		
+耖	tsʰau1*	cau1*		赣			120000		本1
+耗	hau2	hau2	hao4	赣			120000		
 耳	ɵ3	eo3	er3	赣			120000		本1
 耳	ø3	oe3	er3	赣			120000		老
 耳	ɛ3	ê3	er3	赣			120000		
@@ -3390,6 +3736,8 @@
 肃	siuʔ5	siuk5	su4	赣			125000		老
 肄	i2	yi2	yi4	赣			78406		
 肆	sɿ2	sï2	si4	赣			120000		
+肇	tɕiau2	jiau2	zhao4	赣			5319		
+肇	tsau2	zau2		赣			5319		本1
 肉	ȵiuʔ5	niuk5	rou4	赣			170000		
 肋	lɛʔ5	lêk5	le1	赣			120000		
 肌	tɕi1	ji1	ji1	赣			120000		
@@ -3462,7 +3810,6 @@
 脸	liɛn3	liên3	lian3	赣			145000	面	
 脾	pʰi1*	pi1*	pi2	赣			120000		
 脾	pʰi2	pi2	pi2	赣			120000		
-腆	liɛn3	liên3	tian3	赣			120000		
 腆	tʰiɛn3	tiên3	tian3	赣			120000		本1
 腈	tɕiɑŋ1	jiang1	jing1	赣			125964		本1
 腈	tɕʰin2	qin2	jing1	文			5964		
@@ -3501,6 +3848,20 @@
 臂	pi2	bi2	bi4	赣			120000		
 臊	sau1	sau1	sao1	赣			120000		
 臕	piɛu1	biêu1	biao1	赣			5992		
+肖	sɛu1	sêu1	xiao1	赣			120000	萧	
+肖	sɛu2	sêu2	xiao4	赣			120000		
+胁	sɛʔ5	sêk5	xie2	赣			120000		
+胁	ɕiɛt5	xiêt5	xie2	赣			120000		本1
+胗	tɕʰin1*	qin1*	zhen1	赣			120000		
+脉	maʔ5	mak5	mai4	赣			120000		本1
+脉	mɛʔ5	mêk5	mai4	赣			120000		
+腻	ȵi2	ni2	ni4	赣			120000		
+腻	ȵia2	nia2	ni4	赣			120000		
+膀	pʰoŋ3	pong3	bang3	赣			120000		本1
+膀	pɑŋ1	bang1	bang3	白			100000		
+膘	piɛu1	biêu1	biao1	赣			90000		
+膛	tʰoŋ2	tong2	tang2	赣			120000		
+臌	ku3	gu3	gu3	赣			120000		
 臣	tʰɪn2	ten2	chen2	赣			120000		本1
 自	tsʰɿ4	cï4	zi4	赣			205000		本1
 自	tsʰɿ3	cï3	zi4	赣			205000		
@@ -3529,9 +3890,12 @@
 舞	u3	wu3	wu3	赣			295000		
 舟	tɪu1	deu1	zhou1	赣			120000		
 舟	tɕiu1	jiu1	zhou1	赣			120000		
+舱	tsʰoŋ1*	cong1*	cang1	赣			120000		本1
+舱	tɕʰioŋ1*	qiong1*	cang1	赣			120000		
 航	hoŋ2	hong2	hang2	赣			120000		
 般	puɔn1	buon1	ban1	赣			190000		
 舰	kan2	gan2	jian4	赣			120000		
+舷	ɕiɛn2	xiên2	xian2	赣			170000		
 舵	tʰo4	to4	duo4	赣			120000		
 舵	tʰo2	to2	duo4	赣			120000		
 舶	pʰoʔ5*	pok5*	bo2	赣			120000		
@@ -3600,7 +3964,6 @@
 荒	foŋ1	fong1	huang1	赣			120000		本1
 荒	uoŋ1	wong1	huang1	赣			120000		
 荔	li4	li4	li4	赣			145000		
-荔	tʰi4	ti4	li4	赣			145000		
 荞	tɕʰiɛu1*	qiêu1*	qiao2	赣			90000		
 荞	tɕʰiɛu2	qiêu2	qiao2	赣			90000		
 荠	tɕʰi3	qi3	ji4	赣			120000		
@@ -3711,11 +4074,37 @@
 藿	foʔ5	fok5	huo4	赣			90000		
 蘸	tsan2	zan2	zhan4	赣			90000		
 蘸	tɕian2	jian2	zhan4	赣			90000		
+苞	pau1	bau1	bao1	赣			120000		
+苹	pʰin2	pin2	ping2	赣			160000		
+茅	mau2	mau2	mao2	赣			120000		
+荚	kat5	gat5	jia2	赣			120000		
+荨	tɕʰiɛn2	qiên2	qian2	赣			120000		
+荸	pʰɛt5*	pêt5*	bi2	赣			120000		
+莎	sa1	sa1	sha1	赣			120000		
+莓	mui2	mui2	mei2	赣			120000		
+莝	tsʰo2	co2	cuo4	赣			120000		本1
+莝	tɕʰio2	qio2	cuo4	赣			120000		
+菇	ku1	gu1	gu1	赣			120000		
+萁	tɕi1	ji1	qi2	赣			120000		
+萝	lo2	lo2	luo2	赣			120000		
+蔔	pɛʔ5	bêk5	bo5	赣			100000		
+营	iun2	yun2	ying2	赣			120000		
+萧	sɛu1	sêu1	xiao1	赣			120000		
+葡	pʰu2	pu2	pu2	赣			120000		
+葫	u2	wu2	hu2	赣			120000		
+蒂	tʰi2	ti2	di4	赣			120000		
+蔑	miɛt5	miêt5	mie4	赣			120000		
+蔸	tɛu1	dêu1	dou1	赣	株	zhu1	120000		
+蕃	uan1	wan1	fan1	赣			120000		
+蕻	uŋ2	wung2	hong2	赣			74826		
+薇	ui1	wi1	wei1	赣			120000		
+薮	sɛu3	sêu3	sou3	赣			120000		
+薸	pʰiɛu2	piêu2	piao2	赣			5491		
+蓆	saʔ5	sak5	xi2	赣			120000	席	
 虎	fu3	fu3	hu3	赣			120000		
 虎	u3	wu3	hu3	赣			120000		本1
 虐	ȵioʔ5	niok5	nve4	赣			120000		
 虑	li4	li4	lv4	赣			126565		
-虑	tʰi4	ti4	lv4	赣			126565		
 虔	tɕʰiɛn2	qiên2	qian2	赣			90000		
 虚	sɿ1	sï1	xu1	赣			120000		
 虚	ɕi1	xi1	xu1	赣			120000		本1
@@ -3728,7 +4117,8 @@
 虻	moŋ2	mong2	meng2	赣			120000		
 虽	si1	si1	sui1	赣			120000		本1
 虽	suoi1	suoi1	sui1	文			120000		
-虾	ha2	ha2	xia1	赣			170000		
+虾	ha1*	ha1*	xia1	赣			170000	蝦	
+虾	ha2	ha2	ha2	赣			170000	蝦	
 蚀	səʔ5	sek5	shi2	赣			120000		本1
 蚀	sɪt5	set5	shi2	赣			120000		
 蚁	ȵi4	ni4	yi3	赣			120000		
@@ -3756,7 +4146,6 @@
 蜕	tʰuoi2	tuoi2	tui4	文			120000		
 蜗	uo1	wo1	wo1	赣			109665		
 蜘	ti1	di1	zhi1	赣			101174		
-蜜	miət5	miet5	mi4	赣			120000		
 蜜	mit5	mit5	mi4	赣			120000		本1
 蜡	laiʔ5	laik5	la4	赣			120000		老
 蜡	lat5	lat5	la4	赣			120000		本1
@@ -3767,17 +4156,36 @@
 蝙	piɛn1	biên1	bian1	赣			120000		
 蝠	fuʔ5	fuk5	fu2	赣			120000		
 蝶	tʰiaiʔ5*	tiaik5*	die2	赣			120000		老
-蝶	tʰiɛt5*	tiêt5*	die2	赣			120000		本1
+蝶	tʰiɛt6	tiêt6	die2	赣			120000		本1
 螃	pʰaŋ2	pang2	pang2	赣			120000		
 融	iuŋ2	yung2	rong2	赣			120000		
 螳	tʰoŋ2	tong2	tang2	赣			90000		
 螺	lo2	lo2	luo2	赣			145000		
 蟆	ma2	ma2	ma2	赣			120000		
+蟆	ma0	ma0	ma2	赣			120000		
 蟒	moŋ3	mong3	mang3	赣			90000		
 蟹	hai3	hai3	xie4	赣			120000		本1
 蟹	kʰuai2	kuai2	xie4	赣			120000		
 蟹	ka4	ga4	xie4	白			120000		
 蠢	tʰun3	tun3	chun3	赣			120000		
+蚂	ma3	ma3	ma3	赣			120000		
+蚊	mɛn1	mên1	wen2	赣			120000		本1
+蚊	mɛn2	mên2	wen2	赣			120000		本1
+蚊	mun1	mun1	wen2	赣			120000		
+蚊	mun2	mun2	wen2	赣			120000		
+蚓	in3	yin3	yin3	赣			120000		
+蚜	ŋa2	nga2	ya2	赣			120000		
+蚤	tɕiau3	jiau3	zao3	赣			120000		
+蚤	tsau3	zau3		赣			120000		本1
+蚯	tɕʰiu1*	qiu1*	qiu1	赣			120000		
+蚱	tɕiɛ1	jiê1	zha4	赣			120000		
+蛉	lin2	lin2	ling2	赣			120000		
+蛔	ɔi2	oi2	hui2	赣			90000		
+蛤	kɔt5	got5	ha2	赣			120000		
+蛾	ŋa1	nga1	e2	白			120000		
+蝴	u2	wu2	hu2	赣			120000		
+螕	pʰi2	pi2	bi1	赣			120000		
+螟	min3	min3	ming2	赣			120000		
 血	suɔt5	suot5	xue4	赣			170000		
 血	ɕyɔt5	xyuot5	xue4	赣			170000		本1
 衅	sɪn4	sen4	xin4	赣			108091		
@@ -3845,6 +4253,11 @@
 襄	sioŋ1	siong1	xiang1	赣			90000		
 襟	tɕin2	jin2	jin1	赣			120000		
 襻	pʰan1*	pan1*	pan4	赣			90000		
+裆	toŋ1	dong1	dang1	赣			90000		
+裌	kat5	gat5	jia2	赣			4925	袷	
+袷	kat5	gat5	jia2	赣			4925		
+裟	sa1	sa1	sha1	赣			120000		
+褂	kua2	gua2	gua4	赣			120000		
 西	si1	si1	xi1	赣			120000		本1
 西	ɕi1	xi1	xi1	白			120000		
 要	iɛu1	yêu1	yao1	赣			406581		
@@ -3861,6 +4274,7 @@
 览	lan3	lan3	lan3	赣			120000		本1
 觉	kau2	gau2	jiao4	赣			180000		
 觉	koʔ5	gok5	jue2	赣			180000		
+觑	tɕʰi1*	qi1*	qu4	赣			120000		
 角	koʔ5	gok5	jiao3	赣			145000		
 解	kai3	gai3	jie3	赣			170000		
 解	hai3	hai3	xie4	赣			170000		
@@ -3896,8 +4310,9 @@
 讼	suŋ4	sung4	song4	赣			131654		
 讽	fuŋ1	fung1	feng3	赣			105298		
 讽	ɸuŋ3	fung3	feng3	赣			105298		本1
-设	sɛt5	sêt5	she4	赣			120000		本1
+设	sɛt5	sêt5	she4	赣			120000		
 访	ɸoŋ3	fong3	fang3	赣			120000		
+讳	uəi4	wui4	hui4	赣			102358		
 证	tɪn4*	den4*	zheng4	赣			170000		本1
 证	tɕin2	jin2	zheng4	赣			170000		
 评	pʰin2	pin2	ping2	赣			150000		
@@ -3913,7 +4328,7 @@
 试	ɕi4	xi4	shi4	赣			220000		
 诗	ɕi1	xi1	shi1	赣			120000		
 诚	sɪn2	sen2	cheng2	赣			120000		本1
-诚	tɕʰin2	qin2	cheng2	赣			120000		新
+诚	tɕʰin2	qin2	cheng2	赣			120000		
 诛	tsɿ1	zï1	zhu1	赣			115000		
 诛	tɕy1	jyu1	zhu1	赣			115000		本1
 诛	tø1	doe1	zhu1	赣			120000		
@@ -3932,7 +4347,7 @@
 诱	iu2	yiu2	you4	赣			100343		
 说	suɔt5	suot5	shuo1	赣			469817		
 诵	suŋ4	sung4	song4	赣			120000		
-请	tɕʰin3	qin3	qing3	文			120000		新
+请	tɕʰin3	qin3	qing3	文			120000		
 请	tɕʰiɑŋ3	qiang3	qing3	赣			120000		本1
 诸	tsɿ1	zï1	zhu1	赣			145000		
 诸	tɕy1	jyu1	zhu1	赣			145000		本1
@@ -3940,8 +4355,8 @@
 读	tʰuʔ5*	tuk5*	du2	赣			370000		
 课	kʰo4	ko4	ke4	赣			120000		
 课	kʰo3	ko3	ke4	赣			120000		
-调	tʰiɛu2	tiêu2	diao2	赣			370000		
-调	tʰiɛu3	tiêu3	diao4	赣			370000		
+调	tʰiɛu2	tiêu2	tiao2	赣			370000		
+调	tʰiɛu3	tiêu3	tiao2	赣			370000		本1
 调	tʰiɛu4	tiêu4	diao4	赣			370000		
 谅	lioŋ4	liong4	liang4	赣			120000		
 谈	tʰan4	tan4	tan2	赣			255000		
@@ -3957,8 +4372,7 @@
 谕	i4	yi4	yu4	赣			120000		
 谗	tsʰan2	can2	chan2	赣			120000		
 谚	ȵiɛn4	niên4	yan4	赣			101345		
-谜	mi1	mi1	mi2	赣			145000		
-谜	miəʔ5	miek5	mi2	赣			145000		又1
+谜	mi2	mi2	mi2	赣			145000		
 谢	sa4	sa4	xie4	赣			120000		
 谢	sia4	sia4	xie4	赣			120000		
 谣	iɛu2	yêu2	yao2	赣			120000		
@@ -3970,6 +4384,12 @@
 谭	tʰan2	tan2	tan2	赣			120000		
 谭	tʰan3	tan3	tan2	赣			120000		
 谱	pʰu3	pu3	pu3	赣			120000		
+认	lin4	lin4	ren4	赣			120000		
+认	ȵin4	nin4	ren4	赣			120000		本1
+诀	tɕyɔt5	jyuot5	jue2	赣			125000		
+谁	ɕi1	xi1	shui2	白			120000		
+谁	suoi2	suoi2	shui2	官			120000		
+谁	suəi2	sui2	shui2	官			129163		本1
 谷	kuʔ5	guk5	gu3	赣			170000		
 谷	iuʔ5	yiuk5	yu4	文			100000		
 豁	fɔt5	fot5	huo4	赣			120000		本1
@@ -4019,10 +4439,9 @@
 贱	tɕʰiɛn4	qiên4	jian4	赣			120000		
 贴	tʰiaiʔ5*	tiaik5*	tie1	赣			120000		老
 贴	tʰiɛt5*	tiêt5*	tie1	赣			120000		本1
-贴	tʰiɛʔ5*	tiêk5*	tie1	赣			120000		
 贵	kui2	gui2	gui4	赣			125000		
 贷	tʰɔi4	toi4	dai4	赣			120000		
-贸	mɛu4	mêu4	mao4	赣			120000		本1
+贸	mɛu4	mêu4	mao4	赣			120000		老
 贸	mau4	mau4	mao4	赣			120000		新
 费	ɸi2	fi2	fei4	赣			170000		
 贺	ho4	ho4	he4	赣			120000		
@@ -4052,6 +4471,11 @@
 赠	tsʰɛn4	cên4	zeng4	赣			120000		
 赢	in2	yin2	ying2	赣			120000		
 赢	iɑŋ2	yang2	ying2	赣			120000		
+货	uo2	wo2	huo4	赣			120000		
+贬	piɛn3	biên3	bian3	赣			120000		
+赏	soŋ3	song3	shang3	赣			120000		
+赡	sɛn4	sên4	shan4	赣			108256		
+赣	kɔn2	gon2	gan4	赣			410000		
 赤	tʰaʔ5*	tak5*	chi4	赣			120000		
 赤	tɕʰiaʔ5*	qiak5*	chi4	赣			120000		
 赦	sa4	sa4	she4	赣			120000		
@@ -4060,9 +4484,12 @@
 走	tɕiɛu3	jiêu3	zou3	赣			330000		
 赴	pʰu2	pu2	fu4	赣			120000		
 赵	tʰɛu4	têu4	zhao4	赣			145000		
+赶	kɔn3	gon3	gan3	赣			120000		
 起	tɕʰi3	qi3	qi3	赣			170000		
+趄	tɕʰyɔt5*	qyuot5*	ju1	赣			120000		
 超	tʰɛu1*	têu1*	chao1	赣			120000		
 趋	tɕʰi1*	qi1*	qu1	赣			106253		
+越	yɔt5	yuot5	yue4	赣			230000		
 趟	tʰoŋ4	tong4	tang4	赣			120000		
 趟	tʰoŋ2	tong2	tang4	赣			120000		
 趣	tɕʰi4	qi4	qu4	赣			120000		
@@ -4099,6 +4526,19 @@
 蹲	tun1	dun1	dun1	赣			145000		
 躁	tsau2	zau2	zao4	赣			120000		
 躁	tɕiau2	jiau2	zao4	赣			120000		
+趵	pau2	bau2	bao4	赣			120000		
+趿	tʰat5*	tat5*	ta1	赣			120000		
+跍	ku1	gu1	ku1	赣			120000		
+跛	pɛ3	bê3	bo3	赣			120000		
+跤	kau1	gau1	jiao1	赣			120000		
+跥	to2	do2	duo4	赣			120000		
+跶	tʰat5*	tat5*	da2	赣			120000		
+跷	kʰau1*	kau1*	qiao1	赣			120000		
+跷	tɕʰiɛu1*	qiêu1*	qiao1	赣			120000		
+跻	tɕiɛ1	jiê1	ji1	赣			120000		
+踩	tɕʰiai3	qiai3	cai3	赣			120000		
+踩	tsʰai3	cai3	cai3	赣			120000		本1
+蹩	piɛt5	biêt5	bie2	赣			120000		
 身	sɪn1	sen1	shen1	赣			120000		
 躬	tɕiuŋ1	jiung1	gong1	赣			145000		
 躬	kuŋ1	gung1	gong1	赣			145000		
@@ -4127,12 +4567,14 @@
 轿	tɕʰiɛu4	qiêu4	jiao4	赣			120000		
 较	kau2	gau2	jiao4	赣			205000		
 辅	pʰu3	pu3	fu3	赣			108378		
+辆	tʰioŋ3	tiong3	liang4	赣			104506		
 辇	liɛn2	liên2	nian3	赣			120000		
 辈	pi2	bi2	bei4	赣			145000		
 辉	fəi1	fei1	hui1	赣			145000		本1
 辉	uəi1	wui1	hui1	赣			145000		
 辋	moŋ3	mong3	wang3	赣			120000		
 辎	tsɿ1	zï1	zi1	赣			79103		
+辗	tɛn3	dên3	nian3	赣			120000		
 辑	tɕʰiət5*	qiet5*	ji2	赣			200000		
 辑	tɕʰit6	qit6	ji2	赣			200000		本1
 输	ɕy1	xyu1	shu1	赣			200000		本1
@@ -4167,9 +4609,9 @@
 迎	ȵiɑŋ2	niang2	ying2	赣			120000		本1
 运	iun4	yun4	yun4	赣			135000		
 近	tɕʰin4	qin4	jin4	赣			145000		
-还	fan2	fan2	huan2	赣			120000		新
+还	fan2	fan2	huan2	赣			120000		
 还	uan2	wan2	huan2	赣			120000		本1
-还	hai2	hai2	hai2	赣			120000		
+还	hai2	hai2	hai2	白			120000		
 进	tɕin2	jin2	jin4	赣			150000		
 远	yɔn3	yuon3	yuan3	赣			370000		
 违	uəi2	wui2	wei2	赣			120000		
@@ -4228,14 +4670,22 @@
 遭	tsau1	zau1	zao1	赣			120000		
 遭	tɕiau1	jiau1	zao1	赣			120000		
 遮	ta1	da1	zhe1	赣			120000		
-遮	tɛ3	dê3	zhe1	赣			120000		
 遵	tsun1	zun1	zun1	赣			120000		
 遵	tɕiun1	jiun1	zun1	赣			120000		
 避	pʰi4	pi4	bi4	赣			120000		
 邀	iɛu1	yêu1	yao1	赣			120000		
 邋	laʔ5	lak5	la1	赣			90000		
+辽	liɛu2	liêu2	liao2	赣			145000		
+返	ɸan3	fan3	fan3	赣			120000		
+迢	tʰiɛu2	tiêu2	tiao2	赣			120000		
+逻	lo2	lo2	luo2	赣			120000		
+逼	piəʔ5	biek5	bi1	赣			145000		本1
+逼	pit5	bit5	bi1	赣			145000		
+遢	tat5	dat5	ta4	赣			90000		
+遥	iɛu2	yêu2	yao2	赣			120000		
 邓	tʰɛn4	tên4	deng4	赣			120000		新
 邓	hɛn4	hên4	deng4	赣			120000		老
+邦	poŋ1	bong1	bang1	赣			145000		
 那	la3	la3	na4	官			120000		
 邪	sa2	sa2	xie2	赣			155000		
 邮	iu2	yiu2	you2	赣			120000		
@@ -4243,6 +4693,7 @@
 邹	tsɛu1	zêu1	zou1	赣			90000		
 邹	tɕiɛu1	jiêu1	zou1	赣			90000		
 邻	lin2	lin2	lin2	赣			120000		
+邱	tɕʰiu1*	qiu1*	qiu1	赣			120000		
 郁	iuʔ5	yiuk5	yu4	赣			120000		
 郊	kau3	gau3	jiao1	赣			120000		
 郊	kau1	gau1	jiao1	赣			120000		
@@ -4250,6 +4701,8 @@
 郑	tʰɑŋ4	tang4	zheng4	赣			120000		老
 郑	tʰɛn4	tên4	zheng4	赣			120000		新
 郡	tɕʰiun4	qiun4	jun4	赣			90000		
+郝	hau3	hau3	hao3	赣			120000		
+郝	hoʔ5	hok5	hao3	赣			120000		本1
 部	pʰu4	pu4	bu4	赣			145000		
 郭	kuoʔ5	guok5	guo1	赣			120000		
 都	tu1	du1	dou1	赣			452780		
@@ -4280,26 +4733,24 @@
 采	tɕʰiɔi3	qioi3	cai3	赣			120000		
 釉	iu4	yiu4	you4	赣			120000		
 释	səʔ5	sek5	shi4	赣			120000		本1
-里	li3	li3	li3	赣			205000		
-里	tʰi3	ti3	li3	赣			205000		
-里	li1	li1	li3	赣			100000		
+里	li3	li3	li3	赣			205000		本1
+里	li1	li1	li3	白			100000		
 重	tʰuŋ2	tung2	zhong4	赣			370000		
 重	tʰuŋ4	tung4	zhong4	赣			370000		
 野	ia3	ya3	ye3	赣			370000		
 量	lioŋ2	liong2	liang2	赣			120000		
 量	lioŋ4	liong4	liang4	赣			120000		
 金	tɕin1	jin1	jin1	赣			175000		
+鉴	kan2	gan2	jian4	赣			120000	鑑	
 釜	fu3	fu3	fu3	赣			120000		
 銲	hɔn3	hon3	han4	赣			120000		
 錾	tsʰan4	can4	zan4	赣			120000		
 錾	tɕʰian4	qian4	zan4	赣			120000		
 针	tɪn1	den1	zhen1	赣			120000		本1
 针	tɕin1	jin1	zhen1	赣			120000		
-钉	liɑŋ1	liang1	ding1	赣			120000		
-钉	liɑŋ2	liang2	ding4	赣			120000		
-钉	tiɑŋ1	diang1	ding1	赣			120000		本1
-钉	tiɑŋ2	diang2	ding4	赣			120000		本1
-钓	liɛu2	liêu2	diao4	赣			120000		本1
+钉	tiɑŋ1	diang1	ding1	赣			120000		
+钉	tiɑŋ2	diang2	ding4	赣			120000		
+钓	tiɛu2	diêu2	diao4	赣			120000		本1
 钓	tʰiɛu2	tiêu2	diao4	赣			120000		
 钗	tsʰai1*	cai1*	chai1	赣			90000		
 钗	tɕʰia1*	qia1*	chai1	赣			90000		
@@ -4309,7 +4760,7 @@
 钟	tuŋ1	dung1	zhong1	赣			120000		
 钢	koŋ1	gong1	gang1	赣			120000		
 钢	koŋ2	gong2	gang1	赣			120000		
-钥	ioʔ5	yok5	yao4	赣			120000		
+钥	ioʔ5	yok5	yao4	赣			120000	鑰	
 钦	tɕʰin1*	qin1*	qin1	赣			120000		
 钧	tɕiun1	jiun1	jun1	赣			120000		
 钩	kɛu1	gêu1	gou1	赣			120000		
@@ -4383,6 +4834,19 @@
 镰	liɛn2	liên2	lian2	赣			120000		本1
 镰	liɛn1	liên1	lian2	赣			120000		
 镶	sioŋ1	siong1	xiang1	赣			120000		
+钙	kɔi2	goi2	gai4	赣			120000		
+钾	kat5	gat5	jia3	赣			120000		
+铅	yɔn2	yuon2	yan2	赣			125000		
+铅	tɕʰiɛn1*	qiên1*	qian1	赣			125000		
+铆	mau3	mau3	mao3	赣			120000		
+铐	kʰau2	kau2	kao4	赣			120000		
+铝	li3	li3	lv3	赣			120000		
+锚	mau2	mau2	mao2	赣			120000		
+锯	kɛ2	gê2	ju4	赣			145000		
+镀	tʰu4	tu4	du4	赣			120000		
+镑	pʰoŋ4	pong4	bang4	赣			120000		
+镖	piɛu1	biêu1	biao1	赣			120000		
+镙	lo2	lo2	luo2	赣			120000		
 长	toŋ3	dong3	zhang3	赣			120000		
 长	tʰoŋ2	tong2	chang2	赣			120000		
 閧	fuŋ4	fung4	hong4	赣			120000		
@@ -4407,6 +4871,8 @@
 闽	min3	min3	min3	赣			120000		
 阁	kaʔ5	gak5	ge2	白			120000		
 阁	koʔ5	gok5	ge2	赣			120000		本1
+阀	ɸat5	fat5	fa2	赣			120000		
+阅	yɔt5	yuot5	yue4	赣			130000		
 阄	kɛu1	gêu1	jiu1	赣			90000		
 阉	iɛn1	yên1	yan1	赣			154153		本1
 阉	ȵiɛn1	niên1	yan1	赣			154153		
@@ -4434,9 +4900,11 @@
 陇	luŋ4	lung4	long3	赣			77224		
 陈	tʰɪn2	ten2	chen2	赣			131300		本1
 陈	tɕʰin2	qin2	chen2	赣			131300		
+陂	pi1	bi1	bei1	赣			120000		
+陂	pʰi2	pi2	bei1	赣			120000		本1
 陋	lɛu4	lêu4	lou4	赣			120000		
 陌	maʔ5	mak5	mo4	赣			120000		本1
-陌	mɛʔ5	mêk5	mo4	赣			120000		新
+陌	mɛʔ5	mêk5	mo4	赣			120000		
 降	koŋ2	gong2	jiang4	赣			170000		
 限	han4	han4	xian4	赣			125000		
 陕	sɛn3	sên3	shan3	赣			120000		
@@ -4456,13 +4924,13 @@
 隆	luŋ2	lung2	long2	赣			120000		
 隆	luŋ1	lung1	long2	白			100000		
 隋	ɕi2	xi2	sui2	赣			120000		
+随	ɕi2	xi2	sui2	赣			120000		
 隐	in3	yin3	yin3	赣			120000		
 隔	kaʔ5	gak5	ge2	赣			120000		
 隘	ŋai4	ngai4	ai4	赣			108531		
 障	toŋ2	dong2	zhang4	赣			120000		
 隧	ɕy2	xyu2	sui4	赣			103913		
 隶	tʰi4	ti4	li4	赣			145000		
-隶	tʰi2	ti2	li4	赣			145000		
 难	lan2	lan2	nan2	赣			180000		
 难	lan4	lan4	nan2	赣			180000		
 雀	tɕʰioʔ5*	qiok5*	que4	赣			140000		
@@ -4484,11 +4952,12 @@
 雨	y3	yu3	yu3	文			170000		
 雪	suɔt5	suot5	xue3	赣			120000		本1
 雪	siɛt5	siêt5	xue3	赣			120000		
-零	lin2	lin2	ling2	文			120000		新
+零	lin2	lin2	ling2	文			120000		
 零	liɑŋ2	liang2	ling2	赣			120000		本1
 雷	lui2	lui2	lei2	赣			120000		本1
 雷	luoi2	luoi2	lei2	赣			120000		老
 雾	u4	wu4	wu4	赣			120000		
+雹	pʰoʔ5*	pok5*	bao2	赣			120000		
 需	si1	si1	xu1	赣			120000		
 霄	sɛu1	sêu1	xiao1	赣			109732		
 震	tɪn3	den3	zhen4	赣			120000		本1
@@ -4497,16 +4966,18 @@
 霉	muɔi2	muoi2	mei2	赣			120000		本1
 霍	foʔ5	fok5	huo4	赣			120000		
 霍	uoʔ5	wok5	huo4	赣			120000		
+霓	ȵi2	ni2	ni2	赣			120000		
 霜	soŋ1	song1	shuang1	赣			120000		
 霞	ha2	ha2	xia2	赣			170000		
+霸	pa2	ba2	ba4	赣			120000		
 露	lu3	lu3	lu4	赣			130000		
 露	lu2	lu2	lu4	赣			130000		本1
 露	lu1	lu1	lu4	白			100000		
-青	tɕʰin1*	qin1*	qing1	文			120000		新
+青	tɕʰin1*	qin1*	qing1	文			120000		
 青	tɕʰiɑŋ1*	qiang1*	qing1	赣			120000		本1
-靖	tɕʰin4	qin4	jing4	文			120000		新
-靖	tɕʰiɑŋ4	qiang4	jing4	赣			120000		老
-静	tɕʰin4	qin4	jing4	文			120000		新
+靖	tɕʰin4	qin4	jing4	文			120000		
+靖	tɕʰiɑŋ4	qiang4	jing4	赣			120000		本1
+静	tɕʰin4	qin4	jing4	文			120000		
 静	tɕʰiɑŋ4	qiang4	jing4	赣			120000		本1
 非	ɸi1	fi1	fei1	赣			120000		
 靠	kʰau2	kau2	kao4	赣			310000		
@@ -4515,21 +4986,25 @@
 面	miɛn4	miên4	mian4	赣			386025		
 革	kɛʔ5	gêk5	ge2	赣			145000		
 革	kɛ1	gê1	ge2	赣			145000		
-靪	lin1	lin1	ding1	文			120000		
-靪	liɑŋ1	liang1	ding1	赣			120000		
+靪	tin1	din1	ding1	文			120000		
 靪	tiɑŋ1	diang1	ding1	赣			120000		本1
+靶	pa3	ba3	ba3	赣			120000		
+靶	pa1	ba1	ba3	赣			120000		
 靴	ɕio1	xio1	xue1	赣			120000		
 鞍	ŋɔn1	ngon1	an1	赣			145000		
+鞋	hai1*	hai1*	xie2	赣			120000		
 鞘	sɛu1	sêu1	qiao4	赣			120000		
 鞠	tɕiuʔ5	jiuk5	ju1	赣			120000		本1
 鞠	tɕʰiuʔ6	qiuk6	ju1	白	养	yang3	120000	供	
 鞭	piɛn1	biên1	bian1	赣			120000		
+韧	ȵin4	nin4	ren4	赣			120000		
 韩	hon2	hon2	han2	赣			120000		
 韩	hɔn4	hon4	han2	赣			120000		
 韭	tɕiu3	jiu3	jiu3	赣			120000		
 音	in1	yin1	yin1	赣			370000		
 韵	iun4	yun4	yun4	赣			310000		
 韶	sɛu4	sêu4	shao2	赣			70809		
+顶	tin3	din3	ding3	赣			120000		
 项	hoŋ4	hong4	xiang4	赣			170000		
 顺	sun4	sun4	shun4	赣			170000		本1
 顺	høn4	hoen4	shun4	赣			170000		
@@ -4545,8 +5020,7 @@
 预	y4	yu4	yu4	文			120000		
 领	lin3	lin3	ling3	文			120000		
 领	liɑŋ3	liang3	ling3	赣			120000		本1
-颈	tɕin3	jin3	jing3	文			120000		新
-颈	tɕiɑŋ3	jiang3	jing3	赣			120000		本1
+颈	tɕiɑŋ3	jiang3	jing3	赣			120000		
 颈	tɕiɑŋ0	jiang0	jing3	赣			120000		
 频	pʰin2	pin2	pin2	赣			286707		
 颖	in3	yin3	ying3	赣			107726		
@@ -4557,7 +5031,6 @@
 额	ȵiaʔ5	niak5	e2	赣			120000		又1
 额	ŋaʔ5	ngak5	e2	赣			120000		
 额	ŋɛʔ5	ngêk5	e2	文			120000		本1
-颠	liɛn1	liên1	dian1	赣			120000		本1
 颠	tiɛn1	diên1	dian1	赣			120000		
 颤	tɛn1	dên1	chan4	赣			120000		
 颤	sɛn3	sên3	chan4	赣			120000		本1
@@ -4580,8 +5053,10 @@
 饯	tɕiɛn2	jiên2	jian4	赣			120000		
 饱	pau3	bau3	bao3	赣			145000		
 饲	sɿ4	sï4	si4	赣			109731		
+饰	səʔ5	sek5	shi4	赣			145000		
 饵	ɛ3	ê3	er3	赣			120000		
 饵	ɵ3	eo3	er3	赣			120000		本1
+饺	kiɛu3	giêu3	jiao3	赣			120000		
 饶	lɛu2	lêu2	rao2	赣			205000		
 饼	piɑŋ3	biang3	bing3	赣			120000		
 饼	piɑŋ1*	biang1*	bing3	赣			120000		
@@ -4591,6 +5066,7 @@
 馆	kuɔn3	guon3	guan3	赣			145000		
 馈	kʰui4	kui4	kui4	赣			120000		
 馋	tsʰan2	can2	chan2	赣			120000		
+馊	sɛu1	sêu1	sou1	赣			120000		
 馍	mo1	mo1	mo2	赣			120000		
 馍	mo2	mo2	mo2	赣			120000		
 馏	liu2	liu2	liu2	赣			120000		
@@ -4606,7 +5082,7 @@
 驱	tsʰɿ1*	cï1*	qu1	赣			120000		
 驱	tɕʰiu1*	qiu1*	qu1	赣			120000		本1
 驴	li2	li2	lv2	赣			145000		
-驴	tʰi2	ti2	lv2	赣			145000		
+驳	poʔ5	bok5	bo2	赣			120000		
 驶	sɿ3	sï3	shi3	赣			120000		
 驹	tɕi1	ji1	ju1	赣			120000		本1
 驹	tsɿ1	zï1	ju1	赣			120000		
@@ -4622,6 +5098,8 @@
 骗	pʰiɛn2	piên2	pian4	赣			185000		
 骗	piɛn2	biên2	pian4	赣			185000		
 骚	sau1	sau1	sao1	赣			132505		
+骜	ŋau2	ngau2	ao2	赣			112000		
+骟	sɛn2	sên2	shan4	赣			120000		
 骡	lo2	lo2	luo2	赣			120000		
 骤	tsʰɛu4	cêu4	zhou4	赣			120000		
 骤	tɕʰiɛu4	qiêu4	zhou4	赣			120000		
@@ -4637,7 +5115,7 @@
 鬓	pin1	bin1	bin4	赣			101607		
 鬼	kui3	gui3	gui3	赣			120000		
 魁	kʰui1*	kui1*	kui2	赣			120000		
-魂	fun2	fun2	hun2	赣			120000		新
+魂	fun2	fun2	hun2	赣			120000		
 魂	un2	wun2	hun2	赣			120000		本1
 魄	pʰaʔ5*	pak5*	po4	赣			120000		本1
 魄	pʰɛʔ5*	pêk5*	po4	赣			120000		
@@ -4650,7 +5128,6 @@
 鲍	pʰau3	pau3	bao4	赣			145000		
 鲜	sɛn1	sên1	xian1	赣			120000		
 鲤	li3	li3	li3	赣			120000		
-鲤	tʰi3	ti3	li3	赣			120000		
 鲫	tsɛʔ5	zêk5	ji4	赣			120000		本1
 鲫	tɕiɛʔ5	jiêk5	ji4	赣			120000		
 鲸	tɕin1	jin1	jing1	赣			106672		
@@ -4661,545 +5138,6 @@
 鳔	piɛu1	biêu1	biao4	赣			120000		
 鳖	pʰiaiʔ5*	piaik5*	bie1	赣			120000		老
 鳖	piɛt5	biêt5	bie1	赣			120000		本1
-鸟	tʰiɛu3	tiêu3	niao3	赣			120000		
-鸟	tʰiɛu1*	tiêu1*	niao3	白			127500		
-鸠	tɕiu1	jiu1	jiu1	赣			90000		
-鸣	min2	min2	ming2	赣			130964		
-鸦	ŋa1	nga1	ya1	赣			120000		
-鸦	ia1	ya1	ya1	赣			120000		
-鸬	lu2	lu2	lu2	赣			72708		
-鸭	ŋaiʔ5	ngaik5	ya1	赣			120000		老
-鸭	ŋat5	ngat5	ya1	赣			120000		本1
-鸾	luɔn2	luon2	luan2	赣			120000		
-鸿	fuŋ1	fung1	hong2	赣			120000		新
-鸿	uŋ2	wung2	hong2	赣			120000		本1
-鹄	fuʔ5	fuk5	hu2	赣			120000		
-鹅	ŋo2	ngo2	e2	文			120000		
-鹅	ŋai2	ngai2	e2	白			120000		
-鹉	u3	wu3	wu3	赣			106941		
-鹊	tɕʰioʔ5*	qiok5*	que4	赣			130000		
-鹞	iɛu2	yêu2	yao4	赣			120000		
-鹞	iɛu4	yêu4	yao4	赣			120000		
-鹤	hoʔ5*	hok5*	he4	赣			125000		
-鹦	in1	yin1	ying1	赣			120000		
-鹭	lu3	lu3	lu4	赣			120000		
-鹰	in1	yin1	ying1	赣			120000		
-鹿	luʔ5	luk5	lu4	赣			120000		
-鹿	lu1	lu1	lu4	赣			120000		
-麝	sa4	sa4	she4	赣			120000		
-麦	maʔ5	mak5	mai4	赣			120000		
-麦	maʔ0	mak0	mai4	赣			120000		
-麸	fu1	fu1	fu1	赣			120000		
-麻	ma2	ma2	ma2	赣			145000		本1
-麻	ma1	ma1	ma2	白			100000		
-麾	ɸui1	fui1	hui1	赣			71569		
-黄	uoŋ1*	wong1*	huang2	赣			120000		
-黄	uoŋ2	wong2	huang2	赣			120000		本1
-黍	sɿ4	sï4	shu3	赣			120000		
-黎	li2	li2	li2	赣			120000		
-黎	tʰi2	ti2	li2	赣			120000		
-黑	hɛʔ6	hêk6	hei1	赣			125000		
-默	mɛʔ5	mêk5	mo4	赣			120000		
-鼎	lin3	lin3	ding3	赣			120000		
-鼓	ku3	gu3	gu3	赣			120000		
-鼠	ɕyʔ5	xyuk5	shu3	赣			100000		本1
-鼠	høʔ5	hoek5	shu3	赣			130000		
-鼠	søi3	soei3	shu3	赣			120000		
-齈	ȵin1	nin1	nong4	赣			120000		
-齐	tɕʰi2	qi2	qi2	赣			150000		
-齿	tʰi3	ti3	chi3	赣			120000		
-齿	tɕʰi3	qi3	chi3	赣			120000		
-龙	liuŋ2	liung2	long2	赣			120000		
-龙	tʰiuŋ2	tiung2	long2	赣			120000		
-龛	kʰan1*	kan1*	kan1	赣			90000		
-龟	kui1	gui1	gui1	赣			120000		
-一	iət5	yet5	yi1	赣			467830		
-一	it5	yit5	yi1	赣			467830		本1
-上	soŋ3	song3	shang4	赣			508101		本1
-上	soŋ4	song4	shang4	赣			508101		
-上	soŋ1	song1	shang4	白			508101		
-上	soŋ0	song0	shang4	赣			120000		
-个	ko4	go4	ge4	赣	的	de5	120000		
-为	ui2	wi2	wei2	赣			545952		
-为	ui4	wi4	wei4	赣			545952		
-么	ma1	ma1	me5	白			120000		
-么	mo1	mo1	me5	赣			120000		
-义	ȵi4	ni4	yi4	赣			195000		
-乒	pʰin1*	pin1*	ping1	赣			120000		
-乓	pʰoŋ1*	pong1*	pang1	赣			120000		
-仃	tʰiɑŋ1	tiang1	ding1	赣			120000		
-仄	tsɛʔ5	zêk5	ze4	赣			120000		本1
-仄	tɕiɛʔ5	jiêk5	ze4	赣			120000		
-休	siu1	siu1	xiu1	赣			125000		
-伸	sin1	sin1	shen1	赣			120000		
-佑	iu4	yiu4	you4	赣			105446		
-佮	kɔt5	got5	ge2	赣			120000	合	
-修	siu1	siu1	xiu1	赣			310000		
-俵	piɛu2	biêu2	biao4	赣			120000		
-俵	piɛu3	biêu3	biao4	赣			120000		
-倌	kuɔn1	guon1	guan1	赣			120000		
-停	tʰin2	tin2	ting2	赣			170000		
-傣	tai3	dai3	dai3	赣			120000		
-僚	liɛu2	liêu2	liao2	赣			120000		
-典	tiɛn3	diên3	dian3	赣			180000		
-典	liɛn3	liên3	dian3	赣			180000		本1
-冇	mau4	mau4	mao3	赣	无	wu2	120000		
-决	tɕyɔt5	jyuot5	jue2	赣			170000		
-冶	ia3	ya3	ye3	赣			120000		
-凭	pʰin2	pin2	ping2	赣			120000		
-凰	uoŋ2	wong2	huang2	赣			120000		
-凹	ŋɛu1	ngêu1	ao1	赣			120000		
-凼	hoŋ4	hong4	dang4	赣			120000		
-刨	pʰau4	pau4	pao2	赣			108066		
-刮	kuat5	guat5	gua1	赣			120000		
-刹	sat5	sat5	sha1	赣			120000		
-剥	poʔ5	bok5	bo1	赣			120000		
-割	kɔt5	got5	ge1	赣			120000		
-劄	tɕiaʔ5	jiak5	zha1	赣			120000		
-匈	suŋ1	sung1	xiong1	赣			120000		
-匏	pʰu1*	pu1*	pao2	赣			120000		
-匾	piɛn3	biên3	bian3	赣			120000		
-卤	lu3	lu3	lu3	赣			120000		
-厘	li2	li2	li2	赣			120000		
-另	lin4	lin4	ling4	赣			102964		
-叮	tʰiɑŋ1	tiang1	ding1	赣			120000		
-喫	tɕʰiaʔ5*	qiak5*	chi1	赣			120000		
-吨	tun3	dun3	dun1	赣			120000		
-吸	tɕiət5	jiet5	xi1	赣			120000		又1
-吸	ɕit5	xit5	xi1	赣			120000		本1
-呱	kua2	gua2	gu1	赣			120000		
-咕	ku4	gu4	gu1	赣			120000		
-咚	tuŋ1*	dung1*	dong1	赣			120000		
-咚	tuŋ4	dung4	dong1	赣			120000		
-咦	i1*	yi1*	yi2	赣			120000		
-咪	mi1	mi1	mi1	赣			120000		
-哈	hat5*	hat5*	ha1	赣			120000		
-哎	ɔi1	oi1	ai1	赣			120000		
-哑	ŋa3	nga3	ya3	赣			120000		
-哕	ȵyɔt5	nyuot5	hui4	赣			120000		
-唏	ɕi1	xi1	xi1	赣			120000		
-唢	so3	so3	suo3	赣			5678		
-唾	tʰo2	to2	tuo4	赣			120000		
-啄	tɕiaʔ5	jiak5	zhuo2	白			145000		
-啥	sa4	sa4	sha2	赣			120000		
-啥	sa2	sa2	sha2	赣			100000		
-啧	tɕiɛʔ5	jiêk5	ze2	赣			120000		本1
-啧	tɕioʔ5	jiok5	ze2	赣			120000		老
-啰	lo4	lo4	luo1	赣			370000		
-啰	lo1*	lo1*	luo1	赣			100000		本1
-喇	la3	la3	la3	赣			120000		
-喌	tʰiu1	tiu1	zhou1	赣			120000		
-嗡	uŋ4	wung4	weng1	赣			120000		
-嗡	ŋ̍4	ng4	weng1	赣			120000		
-嗦	so1	so1	suo5	赣			120000		
-嗯	ŋ̍1	ng1	ng4	赣			123456		
-嗯	ŋ̍3	ng3	ng4	赣			123456		
-嗯	n̩3	n3	ng4	赣			123456		
-嘭	pʰɑŋ2	pang2	peng1	赣			120000		
-嘻	ɕi1	xi1	xi1	赣			120000		
-嘻	he1	hê1	xi1	赣			120000		
-噪	tɕiau2	jiau2	zao4	赣			120000		
-噪	tsau2	zau2		赣			120000		本1
-嚷	loŋ3	long3	rang3	赣			120000		
-囟	sin2	sin2	xin4	赣			76873		
-园	yɔn4	yuon4	yuan2	赣			145000		
-圳	tun4*	dun4*	zhen4	赣			120000		
-坟	pʰun2	pun2	fen2	赣			120000		老
-坦	tʰan3	tan3	tan3	赣			120000		
-坨	tʰo2	to2	tuo2	赣			120000		
-垘	pʰɛʔ5*	pêk5*	fu2	赣			120000		
-垱	toŋ2	dong2	dang4	赣	地儿	di'er4	120000		
-埘	tsɿ2	zï2	shi2	赣			120000		
-墈	kʰɔn2	kon2	kan4	赣			120000		
-墒	soŋ1	song1	shang1	赣			120000		
-壅	iuŋ1	yung1	yong1	赣			90000		
-夸	kʰua1*	kua1*	kua1	赣			120000		
-妆	tɕioŋ1	jiong1	zhuang1	赣			120000		
-妮	ȵi2	ni2	ni1	赣			120000		
-姆	mu3	mu3	mu3	文			145000		
-姆	m̩1	m1	mu3	赣			100000		本1
-姆	m̩2	m2	mu3	赣			145000		
-姆	m̩0	m0	mu3	赣			145000		
-娟	tɕyɔn1	jyuon1	juan1	赣			120000		
-娼	tʰoŋ4	tong4	chang1	赣			120000		
-婊	piɛu3	biêu3	biao3	赣			120000		
-婸	tʰɑŋ3	tang3	dang4	赣			120000		
-嫂	sau3	sau3	sao3	赣			120000		
-嫌	sɛn2	sên2	xian2	赣			145000		
-嫌	ɕiɛn2	xiên2	xian2	赣			145000		本1
-嬷	mo2	mo2	ma1	赣			120000		
-孱	sɛn2	sên2	can4	赣			120000		
-宇	y3	yu3	yu3	赣			120000		
-尉	uəi2	wui2	wei4	赣			103062		
-屙	uo1	wo1	e1	赣			120000		
-属	sɿʔ5	sïk5	shu3	赣			120000		本1
-履	tʰi3	ti3	lv3	赣			120000		
-岛	tau3	dau3	dao3	赣			120000		
-峨	ŋo2	ngo2	e2	赣			120000		
-崚	lɛn1	lên1	leng2	赣			120000		
-嵋	mi2	mi2	mei2	赣			120000		
-己	tɕi3	ji3	ji3	赣			120000		
-己	tɕi1	ji1	ji3	白			120000		
-巾	tɕin1	jin1	jin1	赣			120000		
-帅	sɔi4	soi4	shuai4	赣			120000		
-希	ɕi1	xi1	xi1	赣			120000		
-度	tʰu4	tu4	du4	赣			386023		
-庸	iuŋ1	yung1	yong1	赣			120000		
-庹	ho1*	ho1*	tuo3	赣			120000		
-建	tɕiɛn2	jiên2	jian4	赣			120000		
-弆	kɛ3	gê3	ju3	赣	藏	cang2	120000	囥	
-弧	u2	wu2	hu2	赣			120000		
-彗	uəi4	wui4	hui4	赣			120000		
-得	tɛʔ5	dêk5	de2	赣			384479		
-得	tɛʔ0	dêk0	de2	赣			384479		
-必	piət5	biet5	bi4	赣			145000		
-必	pit5	bit5	bi4	赣			145000		本1
-怒	lu4	lu4	nu4	赣			120000		
-恺	kʰɔi3	koi3	kai3	赣			78140		
-悉	səʔ5	sek5	xi1	赣			108873		
-悉	sit5	sit5	xi1	赣			108873		本1
-悔	fəi3	fei3	hui3	赣			145000		
-悦	yɔt5	yuot5	yue4	赣			120000		
-慰	uəi4	wui4	wei4	赣			120000		
-戥	tɛn3	dên3	deng3	赣			120000		
-戬	tɕiɛn3	jiên3	jian3	赣			120000		
-扎	tɕiaʔ5	jiak5	zha1	赣			120000		
-扒	pa1	ba1	ba1	赣			120000		
-扳	pan1	ban1	ban1	赣			120000		
-拄	tsʰɿ3	cï3	zhu3	赣			120000		
-拗	ŋau3	ngau3	ao3	赣			130000		
-拦	lan2	lan2	lan2	赣			120000		
-挣	tɕiɑŋ2	jiang2	zheng1	赣			120000		
-挦	tɕʰiɛn2	qiên2	xian2	赣			90000		
-挲	sa1	sa1	sa1	赣			120000		
-挼	lo2	lo2	rua2	赣			120000		
-捡	tɕiɛn3	jiên3	jian3	赣			120000		
-捶	tsuɔi3	zuoi3	chui2	白	殴打	ou1 da3	120000		本1
-捶	tɕiɔi3	jioi3	chui2	白			120000		
-捽	tɕyɔʔ5	jyuok5	zuo2	白	掰折	bai1 zhe2	120000	搣	
-捽	tɕyt5	jyut5	zuo2	赣			120000		本1
-掺	tɕʰian1*	qian1*	can4	赣			120000		
-掺	tsʰan1*	can1*		赣			120000		本1
-揿	tɕʰiun3	qiun3	qin4	赣			120000		
-搞	kau3	gau3	gao3	赣			239085		
-搣	miɛt5	miêt5	mie4	赣	掰折	bai1 zhe2	120000		
-摁	ŋɛn1	ngên1	en4	赣			120000		
-摔	sɔi1	soi1	shuai1	赣			120000		
-撂	liɛu4	liêu4	liao4	赣			120000		
-撒	sat5	sat5	sa1	赣			125000		
-撬	tɕʰiɛu3	qiêu3	qiao4	赣			120000		
-播	poʔ5	bok5	bo1	赣			175000		
-敖	ŋau2	ngau2	ao2	赣			120000		
-敞	tʰoŋ3	tong3	chang3	赣			120000		
-斌	pin1	bin1	bin1	赣			120000		
-断	hɔn3	hon3	duan4	赣			120000		本1
-断	tʰuɔn4	tuon4	duan4	文			120000		新
-晓	sɛu3	sêu3	xiao3	赣			145000		
-晓	sɛu1*	sêu1*	xiao3	白			145000		
-晖	uəi1	wui1	hui1	赣			120000		
-曰	yɔt5	yuot5	yue1	赣			160000		
-月	ȵyɔt5	nyuot5	yue4	赣			120000		本1
-杉	sa1	sa1	shan1	赣			120000		
-杨	ioŋ2	yong2	yang2	赣			120000		
-枸	kɛu3	gêu3	gou3	赣			90000		
-栏	lan2	lan2	lan2	赣			120000		
-栓	suɔn1	suon1	shuan1	赣			120000		
-栽	tsɔi1	zoi1	zai1	赣			120000		本1
-栽	tɕiɔi1	jioi1	zai1	赣			120000		
-桊	tɕyɔn2	jyuon2	juan4	赣			13200		
-桑	soŋ1	song1	sang1	赣			120000		
-桔	tɕyt5	jyut5	ju2	赣			120000	橘	本1
-桔	tɕyɔʔ5	jyuok5	ju2	赣			120000		
-橘	tɕyt5	jyut5	ju2	赣			120000		
-档	toŋ2	dong2	dang4	赣			120000		
-档	toŋ3	dong3	dang4	赣			120000		
-梨	tʰi1*	ti1*	li2	赣			120000		
-梨	li1*	li1*	li2	赣			120000		
-梱	kʰun3	kun3	kun3	赣			120000		
-检	tɕiɛn3	jiên3	jian3	赣			170000		
-椿	tʰun1*	tun1*	chun1	赣			120000		
-榔	loŋ2	long2	lang2	赣			120000		
-榨	tɕia2	jia2	zha4	赣			120000		
-槛	kan2	gan2	kan3	赣			120000		
-槠	tɕy1	jyu1	zhu1	赣			120000		本1
-橛	tɕyɔt5	jyuot5	jue2	赣			120000		
-橱	tɕʰy1*	qyu1*	chu2	赣			145000		本1
-橱	tʰø1*	toe1*	zhu2	赣			370000		
-橱	tsʰɿ1*	cï1*	chu2	赣			145000		
-橹	lu3	lu3	lu3	赣			90000		
-止	tɕi3	ji3	zhi3	赣			145000		
-歹	tai3	dai3	dai3	赣			120000		
-毕	piət5	biet5	bi4	赣			120000		
-毕	pit5	bit5	bi4	赣			120000		本1
-氓	moŋ2	mong2	mang2	赣			120000		
-氢	tɕʰin1*	qin1*	qing1	赣			120000		
-氧	ioŋ3	yong3	yang3	赣			120000		
-汕	sɛn2	sên2	shan4	赣			120000		
-沕	mi4	mi4	mi4	赣			120000		
-沥	liəʔ5	liek5	li4	赣			120000		本1
-沥	lit5	lit5	li4	赣			120000		
-泵	pʰoŋ4	pong4	beng4	赣			120000		
-洇	in2	yin2	yin1	赣			90000		
-涅	ȵiɛt5	niêt5	nie4	赣			120000		
-淀	tʰiɛn4	tiên4	dian4	赣			120000		
-淬	tɕʰi4	qi4	cui4	赣			120000		
-淬	tɕʰiɛ4	qiê4	cui4	赣			120000		
-渝	i4	yi4	yu2	赣			120000		本1
-渝	y2	yu2	yu2	文			120000		
-渝	y4	yu4	yu2	赣			120000		
-渡	tʰu4	tu4	du4	赣			120000		
-溅	tɕʰian4	qian4	jian4	赣			132706		
-溅	tsʰan4	can4		赣			132706		本1
-溶	iuŋ2	yung2	rong2	赣			120000		
-漠	moʔ5	mok5	mo4	赣			120000		
-漩	tɕʰiɛn4	qiên4	xuan2	赣			120000		
-潇	sɛu1	sêu1	xiao1	赣			120000		
-潦	liɛu2	liêu2	lao3	赣			120000		
-澳	ŋau4	ngau4	ao4	赣			120000		
-濂	liɛn2	liên2	lian2	赣			120000		
-炆	un2	wun2	wen2	赣			120000		
-炖	tun1	dun1	dun4	赣			90000		
-炙	taʔ5	dak5	zhi4	赣			90000		
-炳	pin3	bin3	bing3	赣			120000		
-烽	uŋ1	wung1	feng1	赣			120000		
-焊	hɔn4	hon4	han4	赣			120000		
-焖	mun4	mun4	men4	赣			120000		
-焘	tʰau2	tau2	dao4	赣			120000		
-焯	tʰoʔ5*	tok5*	chao1	赣			73647		
-煅	tuɔn2	duon2	duan4	赣			120000		
-煌	uoŋ2	wong2	huang2	赣			120000		
-煞	sat5	sat5	sha1	赣			120000		
-煞	sat0	sat0	sha1	赣			120000		
-煠	sat5	sat5	zha2	赣			120000		
-煺	tʰuoi2	tuoi2	tui4	赣			120000		
-煽	sɛn1	sên1	shan1	赣			120000		
-熨	it5	yit5	yun4	赣			100000		本1
-熨	yɔʔ5	yuok5	yun4	赣			120000		
-熨	øt5	oet5	yun4	赣			120000		
-燃	lɛn2	lên2	ran2	赣			120000		
-燥	tsau1	zau1		赣			120000		本1
-燥	tɕiau1	jiau1	zao4	赣			120000		
-爁	lan3	lan3	lan4	赣			120000		
-爱	ŋɔi2	ngoi2	ai4	赣			145000		
-犁	li2	li2	li2	赣			106597		
-狗	kɛu3	gêu3	gou3	赣			125000		
-狠	hɛn3	hên3	hen3	赣			120000		
-狲	sun1	sun1	sun1	赣			72018		
-猖	tʰoŋ1	tong1	chang1	赣			120000		
-猛	mɑŋ3	mang3	meng3	赣			120000		本1
-猛	muŋ3	mung3	meng3	赣			120000		
-玲	lin2	lin2	ling2	赣			120000		
-珠	tsɿ1	zï1	zhu1	赣			145000		
-珠	tɕy1	jyu1	zhu1	赣			145000		本1
-珠	tø1	doe1	zhu1	赣			120000		
-璨	tɕʰian4	qian4	can4	赣			120000		
-璨	tsʰan4	can4		赣			120000		本1
-甑	tɕiɛn2	jiên2	zeng4	赣			120000		
-甑	tsɛn2	zên2	zeng4	赣			120000		本1
-甩	sai3	sai3	shuai3	赣			145000		
-畴	tɕʰiu1*	qiu1*	chou2	赣			120000		
-疖	tɕiɛt5	jiêt5	jie1	赣			120000		
-痧	sa1	sa1	sha1	赣			120000		
-痨	lau2	lau2	lao2	赣			90000		
-痹	pi2	bi2	bi4	赣			120000		
-瘫	tʰan1*	tan1*	tan1	赣			120000		
-瘾	in3	yin3	yin3	赣			120000		
-癌	ŋai2	ngai2	ai2	赣			120000		
-癫	liɛn1	liên1	dian1	赣			90000		本1
-癫	tiɛn1	diên1	dian1	赣			90000		
-盯	tiɑŋ1	diang1	ding1	赣			120000		
-眯	mi1	mi1	mi1	赣			120000		
-眼	ŋan1*	ngan1*	yan3	赣			370000		
-眼	ŋan3	ngan3	yan3	赣			370000		
-睬	tɕʰiɔi3	qioi3	cai3	赣			120000		
-睬	tsʰɔi3	coi3	cai3	赣			120000		本1
-瞬	sun2	sun2	shun4	赣			104126		本1
-瞬	høn2	hoen2	shun4	赣			104126		
-矺	tɕiaʔ5	jiak5	zhe2	赣			120000		
-矾	ɸan2	fan2	fan2	赣			120000		
-砂	sa1	sa1	sha1	赣			107184		
-砣	tʰo2	to2	tuo2	赣			120000		
-砧	tɕiɛn1	jiên1	zhen1	赣			90000		
-砧	tsɛn1	zên1	zhen1	赣			90000		本1
-砻	luŋ4	lung4	long2	赣			120000		
-硅	kui1	gui1	gui1	赣			120000		
-硙	kʰai4	kai4	wei2	赣			120000		
-硝	sɛu1	sêu1	xiao1	赣			170000		
-硭	moŋ2	mong2	mang2	赣			120000		
-碉	tiɛu1	diêu1	diao1	赣			120000		
-碘	liɛn3	liên3	dian3	赣			120000		本1
-碘	tiɛn3	diên3	dian3	赣			120000		
-磅	pʰoŋ4	pong4	bang4	赣			120000		
-磊	luoi3	luoi3	lei3	赣			120000		
-磺	uoŋ2	wong2	huang2	赣			120000		
-礁	tɕiɛu1	jiêu1	jiao1	赣			120000		
-秤	tɕʰin2	qin2	cheng4	赣			130000		
-秤	tʰɪn2	ten2	cheng4	赣			130000		本1
-竟	tɕin2	jin2	jing4	赣			106930		
-笔	piət5	biet5	bi3	赣			125000		
-笔	pit5	bit5	bi3	赣			125000		本1
-笛	tʰiəʔ5*	tiek5*	di2	赣			120000		
-笛	tʰit6	tit6	di2	赣			120000		本1
-筅	sɛn3	sên3	xian3	赣			120000		
-筲	sau1	sau1	shao1	赣			90000		
-箕	tɕi1	ji1	ji1	赣			120000		
-箝	tɕʰiɛn2	qiên2	qian2	赣			120000		
-箫	sɛu1	sêu1	xiao1	赣			145000		
-籰	ioʔ5	yok5	yue4	赣			5388		
-籽	tsɿ3	zï3	zi3	赣			103974		
-粤	yɔt5	yuot5	yue4	赣			145000		
-紽	tʰo2	to2	tuo2	赣			120000		
-繑	tɕʰiɛu1*	qiêu1*	qiao1	赣			120000		
-纶	lun2	lun2	lun2	赣			120000		
-绊	pan2	ban2	ban4	赣			101835		
-绝	tɕʰyɔt6	qyuot6	jue2	赣			120000		本1
-绝	tɕʰiɛt6	qiêt6	jue2	赣			120000		
-绺	tʰiu4	tiu4	liu3	赣			72503		
-绾	uan3	wan3	wan3	赣			120000		
-罽	kɛ2	gê2	ji4	赣			120000		
-翘	tɕʰiɛu1*	qiêu1*	qiao4	赣			145000		
-翘	tɕʰiɛu2	qiêu2	qiao4	赣			145000		
-老	lau3	lau3	lao3	赣			370000		
-耖	tɕʰiau1*	qiau1*	chao4	赣			120000		
-耖	tsʰau1*	cau1*		赣			120000		本1
-耗	hau2	hau2	hao4	赣			120000		
-肇	tɕiau2	jiau2	zhao4	赣			5319		
-肇	tsau2	zau2		赣			5319		本1
-肖	sɛu1	sêu1	xiao1	赣			120000	萧	
-肖	sɛu2	sêu2	xiao4	赣			120000		
-胁	sɛʔ5	sêk5	xie2	赣			120000		
-胁	ɕiɛt5	xiêt5	xie2	赣			120000		本1
-胗	tɕʰin1*	qin1*	zhen1	赣			120000		
-脉	maʔ5	mak5	mai4	赣			120000		本1
-脉	mɛʔ5	mêk5	mai4	赣			120000		
-腻	ȵi2	ni2	ni4	赣			120000		
-腻	ȵia2	nia2	ni4	赣			120000		
-膀	pʰoŋ3	pong3	bang3	赣			120000		本1
-膀	pɑŋ1	bang1	bang3	白			100000		
-膘	piɛu1	biêu1	biao1	赣			90000		
-膛	tʰoŋ2	tong2	tang2	赣			120000		
-臌	ku3	gu3	gu3	赣			120000		
-舱	tɕʰioŋ1*	qiong1*	cang1	赣			120000		
-舷	ɕiɛn2	xiên2	xian2	赣			170000		
-苞	pau1	bau1	bao1	赣			120000		
-苹	pʰin2	pin2	ping2	赣			160000		
-茅	mau2	mau2	mao2	赣			120000		
-荚	kat5	gat5	jia2	赣			120000		
-荨	tɕʰiɛn2	qiên2	xun2	赣			120000		
-荸	pʰɛt5*	pêt5*	bi2	赣			120000		
-莎	sa1	sa1	sha1	赣			120000		
-莓	mui2	mui2	mei2	赣			120000		
-莝	tsʰo2	co2	cuo4	赣			120000		本1
-莝	tɕʰio2	qio2	cuo4	赣			120000		
-菇	ku1	gu1	gu1	赣			120000		
-萁	tɕi1	ji1	qi2	赣			120000		
-萝	lo2	lo2	luo2	赣			120000		
-营	iun2	yun2	ying2	赣			120000		
-萧	sɛu1	sêu1	xiao1	赣			120000		
-葡	pʰu2	pu2	pu2	赣			120000		
-葫	u2	wu2	hu2	赣			120000		
-蒂	tʰi2	ti2	di4	赣			120000		
-蔑	miɛt5	miêt5	mie4	赣			120000		
-蔸	tɛu1	dêu1	dou1	赣	株	zhu1	120000		
-蕃	uan1	wan1	fan1	赣			120000		
-蕻	uŋ2	wung2	hong2	赣			74826		
-薇	ui1	wi1	wei1	赣			120000		
-薮	sɛu3	sêu3	sou3	赣			120000		
-薸	pʰiɛu2	piêu2	piao2	赣			5491		
-蚂	ma3	ma3	ma3	赣			120000		
-蚊	mɛn1	mên1	wen2	赣			120000		
-蚊	mɛn2	mên2	wen2	赣			120000		
-蚓	in3	yin3	yin3	赣			120000		
-蚜	ŋa2	nga2	ya2	赣			120000		
-蚤	tɕiau3	jiau3	zao3	赣			120000		
-蚤	tsau3	zau3		赣			120000		本1
-蚯	tɕʰiu1*	qiu1*	qiu1	赣			120000		
-蚱	tɕiɛ1	jiê1	zha4	赣			120000		
-蛉	lin2	lin2	ling2	赣			120000		
-蛔	ɔi2	oi2	hui2	赣			90000		
-蛤	kɔt5	got5	ha2	赣			120000		
-蛾	ŋa1	nga1	e2	白			120000		
-蝴	u2	wu2	hu2	赣			120000		
-螕	pʰi2	pi2	bi1	赣			120000		
-螟	min3	min3	ming2	赣			120000		
-裆	toŋ1	dong1	dang1	赣			90000		
-裌	kat5	gat5	jia2	赣			4925	袷	
-袷	kat5	gat5	jia2	赣			4925		
-裟	sa1	sa1	sha1	赣			120000		
-褂	kua2	gua2	gua4	赣			120000		
-觑	tɕʰi1*	qi1*	qu4	赣			120000		
-认	lin4	lin4	ren4	赣			120000		
-认	ȵin4	nin4	ren4	赣			120000		本1
-诀	tɕyɔt5	jyuot5	jue2	赣			125000		
-谁	ɕi1	xi1	shui2	白			120000		
-谁	suoi2	suoi2	shui2	官			120000		
-谁	suəi2	sui2	shui2	官			129163		本1
-货	uo2	wo2	huo4	赣			120000		
-贬	piɛn3	biên3	bian3	赣			120000		
-赏	soŋ3	song3	shang3	赣			120000		
-赡	sɛn4	sên4	shan4	赣			108256		
-赣	kɔn2	gon2	gan4	赣			410000		
-赶	kɔn3	gon3	gan3	赣			120000		
-趄	tɕʰyɔt5*	qyuot5*	ju1	赣			120000		
-越	yɔt5	yuot5	yue4	赣			230000		
-趵	pau2	bau2	bao4	赣			120000		
-趿	tʰaʔ5*	tak5*	ta1	赣			120000		
-跍	ku1	gu1	ku1	赣			120000		
-跛	pɛ3	bê3	bo3	赣			120000		
-跤	kau1	gau1	jiao1	赣			120000		
-跥	to2	do2	duo4	赣			120000		
-跶	tʰaʔ5*	tak5*	da2	赣			120000		
-跷	kʰau1*	kau1*	qiao1	赣			120000		
-跷	tɕʰiɛu1*	qiêu1*	qiao1	赣			120000		
-跻	tɕiɛ1	jiê1	ji1	赣			120000		
-踩	tɕʰiai3	qiai3	cai3	赣			120000		
-踩	tsʰai3	cai3	cai3	赣			120000		本1
-蹩	piɛt5	biêt5	bie2	赣			120000		
-辆	tʰioŋ3	tiong3	liang4	赣			104506		
-辗	tɛn3	dên3	nian3	赣			120000		
-辽	liɛu2	liêu2	liao2	赣			145000		
-返	uan3	wan3	fan3	赣			120000		
-迢	tʰiɛu2	tiêu2	tiao2	赣			120000		
-逻	lo2	lo2	luo2	赣			120000		
-逼	piəʔ5	biek5	bi1	赣			145000		
-逼	pit5	bit5	bi1	赣			145000		本1
-遢	tat5	dat5	ta4	赣			90000		
-遥	iɛu2	yêu2	yao2	赣			120000		
-邦	poŋ1	bong1	bang1	赣			145000		
-邱	tɕʰiu1*	qiu1*	qiu1	赣			120000		
-郝	hau3	hau3	hao3	赣			120000		
-鉴	tɕiɛn2	jiên2	jian4	赣			120000		
-钙	kɔi2	goi2	gai4	赣			120000		
-钾	kat5	gat5	jia3	赣			120000		
-铅	yɔn2	yuon2	yan2	赣			125000		
-铅	tɕʰiɛn1*	qiên1*	qian1	赣			125000		本1
-铆	mau3	mau3	mao3	赣			120000		
-铐	kʰau2	kau2	kao4	赣			120000		
-铝	tʰi3	ti3	lv3	赣			120000		
-锚	mau2	mau2	mao2	赣			120000		
-锯	kɛ2	gê2	ju4	赣			145000		
-镀	tʰu4	tu4	du4	赣			120000		
-镑	pʰoŋ4	pong4	bang4	赣			120000		
-镖	piɛu1	biêu1	biao1	赣			120000		
-镙	lo2	lo2	luo2	赣			120000		
-阀	ɸat5	fat5	fa2	赣			120000		本1
-阅	yɔt5	yuot5	yue4	赣			130000		
-陂	pi1	bi1	bei1	赣			120000		
-陂	pʰi2	pi2	bei1	赣			120000		
-随	ɕi2	xi2	sui2	赣			120000		
-雹	pʰo1*	po1*	bao2	赣			120000		
-霓	ȵi2	ni2	ni2	赣			120000		
-霸	pa2	ba2	ba4	赣			120000		
-靶	pa3	ba3	ba3	赣			120000		
-靶	pa1	ba1	ba3	赣			120000		
-鞋	hai1*	hai1*	xie2	赣			120000		
-韧	ȵin4	nin4	ren4	赣			120000		
-顶	tin3	din3	ding3	赣			120000		
-饰	səʔ5	sek5	shi4	赣			145000		
-饺	kiɛu3	giêu3	jiao3	赣			120000		
-馊	sɛu1	sêu1	sou1	赣			120000		
-驳	poʔ5	bok5	bo2	赣			120000		
-骟	sɛn2	sên2	shan4	赣			120000		
 鱿	iu2	yiu2	you2	赣			4902		
 鲁	lu3	lu3	lu3	赣			145000		
 鲞	soŋ3	song3	xiang3	赣			120000		
@@ -5211,12 +5149,64 @@
 鳗	man4	man4	man2	赣			120000		
 鳙	suŋ2	sung2	yong1	赣			73839		
 鳞	lin2	lin2	lin2	赣			120000		
+鸟	tiɛu3	diêu3	diao3	赣			120000		
+鸟	tiɛu1*	diêu1*	niao3	白			127500		本1
+鸟	tʰiɛu1*	tiêu1*	niao3	白			127500		
+鸠	tɕiu1	jiu1	jiu1	赣			90000		
+鸣	min2	min2	ming2	赣			130964		
+鸦	ŋa1	nga1	ya1	赣			120000		
+鸦	ia1	ya1	ya1	赣			120000		
+鸬	lu2	lu2	lu2	赣			72708		
+鸭	ŋaiʔ5	ngaik5	ya1	赣			120000		老
+鸭	ŋat5	ngat5	ya1	赣			120000		本1
 鸽	kɔt5	got5	ge1	赣			120000		
+鸾	luɔn2	luon2	luan2	赣			120000		
+鸿	fuŋ1	fung1	hong2	赣			120000		
+鸿	uŋ2	wung2	hong2	赣			120000		本1
+鹄	fuʔ5	fuk5	hu2	赣			120000		
+鹅	ŋo2	ngo2	e2	文			120000		
+鹅	ŋai2	ngai2	e2	白			120000		
+鹉	u3	wu3	wu3	赣			106941		
+鹊	tɕʰioʔ5*	qiok5*	que4	赣			130000		
 鹏	pʰuŋ2	pung2	peng2	赣			120000		
+鹞	iɛu2	yêu2	yao4	赣			120000		
+鹞	iɛu4	yêu4	yao4	赣			120000		
+鹤	hoʔ5*	hok5*	he4	赣			125000		
+鹦	in1	yin1	ying1	赣			120000		
+鹭	lu3	lu3	lu4	赣			120000		
+鹰	in1	yin1	ying1	赣			120000		
+鹿	luʔ5	luk5	lu4	赣			120000		
+鹿	lu1	lu1	lu4	赣			120000		
 麂	tɕi3	ji3	ji3	赣			120000		
+麝	sa4	sa4	she4	赣			120000		
+麦	maʔ5	mak5	mai4	赣			120000		
+麦	maʔ0	mak0	mai4	赣			120000		
+麸	fu1	fu1	fu1	赣			120000		
+麻	ma2	ma2	ma2	赣			145000		本1
+麻	ma1	ma1	ma2	白			100000		
+麾	ɸui1	fui1	hui1	赣			71569		
+黄	uoŋ1*	wong1*	huang2	赣			120000		
+黄	uoŋ2	wong2	huang2	赣			120000		本1
+黍	sɿ4	sï4	shu3	赣			120000		
+黎	li2	li2	li2	赣			120000		
 黏	ȵiɛn2	niên2	nian2	赣			120000		
-鼻	pʰiəʔ5*	piek5*	bi2	赣			120000		
+黑	hɛʔ6	hêk6	hei1	赣			125000		
+默	mɛʔ5	mêk5	mo4	赣			120000		
+鼎	lin3	lin3	ding3	赣			120000		
+鼻	pʰiət5*	piet5*	bi2	赣			120000		
 鼻	pʰit6	pit6	bi2	赣			120000		本1
+鼓	ku3	gu3	gu3	赣			120000		
+鼠	ɕyʔ5	xyuk5	shu3	赣			100000		本1
+鼠	høʔ5	hoek5	shu3	赣			130000		
+鼠	søi3	soei3	shu3	赣			120000		
+齈	ȵin1	nin1	nong4	赣			120000		
+齐	tɕʰi2	qi2	qi2	赣			150000		
+齿	tʰi3	ti3	chi3	赣			120000		本1
+齿	tɕʰi3	qi3	chi3	赣			120000		
+龙	liuŋ2	liung2	long2	赣			120000		本1
+龙	tʰiuŋ2	tiung2	long2	赣			120000		
+龛	kʰan1*	kan1*	kan1	赣			90000		
+龟	kui1	gui1	gui1	赣			120000		
 齑	tɕi1	ji1	ji1	赣			120000		
 齚	tɕʰio2	qio2	ze2	赣			120000		
 龄	lin2	lin2	ling2	赣			120000		
@@ -5299,7 +5289,7 @@
 吥	pau0	bau0	fou3	赣			120000		
 嚒	mo1	mo1	me5	赣			100000	么	
 哩	li2	li2	li1	赣			100000		
-哩	li0	li0	li1	赣			100000		
+哩	li0	li0	li5	赣			100000		
 㖠	lai1	lai1	na3	赣	哪	na3	100000		
 嘎	ka1	ga1	ga1	赣			121117	箇下	
 嘎	ka0	ga0	ga1	赣			121117		
@@ -5307,6 +5297,7 @@
 吾	ŋa1*	nga1*	wu2	白			128841	我	
 咋	tsʰai1*	cai1*	za3	赣			100000		
 怎	tsʰɑŋ1*	cang1*	zen3	赣			100000		本1
+怎	tɕʰian1*	qian1*	zen3	赣			120000		
 巅	tɛn1	dên1	dian1	赣			100000		
 仂	liəʔ5	liek5	le4	赣			100000		
 孲	ŋa2	nga2	ya1	赣			100000		
@@ -5331,5 +5322,5 @@
 鸡	tɕi0	ji0	ji1	赣			120000		
 鸡	tɕi1	ji1	ji1	赣			120000		
 冲	tʰuŋ1	tung1	chong1	赣			120000		
-开	kʰɔi1*	koi1*	kai1	赣			370000		
+开	kʰɔi1	koi1	kai1	赣			370000		
 通	tʰuŋ1*	tung1*	tong1	赣			195000		
