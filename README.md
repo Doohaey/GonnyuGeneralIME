@@ -1,4 +1,4 @@
-# 赣语通用输入法 GonnyuGeneralIME | 赣拼 GonPin
+# 赣语通用输入法 GonnyuGeneralIME | 赣拼 GonPin · KomPhin
 
 **简体中文** | [English](README.en.md)
 
@@ -48,7 +48,7 @@
     - [Rime](#rime)
     - [输入设置](#输入设置)
   - [本输入法采用的通用赣语拼音方案](#本输入法采用的通用赣语拼音方案)
-    - [一式（汉拼式）](#一式汉拼式)
+    - [GonPin（一式·汉拼式）](#gonpin一式汉拼式)
       - [声母](#声母)
         - [声母音段](#声母音段)
       - [韵母](#韵母)
@@ -73,7 +73,7 @@
         - [高安（Goungon）](#高安goungon)
         - [靖安中源（Ciangngondengniên）](#靖安中源ciangngondengniên)
         - [构拟赣语共同祖先（Protogom）](#构拟赣语共同祖先protogom)
-    - [二式（组合式）](#二式组合式)
+    - [KomPhin（二式·组合式）](#komphin二式组合式)
     - [额外说明](#额外说明)
   - [参考](#参考)
     - [文献](#文献)
@@ -174,7 +174,7 @@ iOS 上使用输入法时，除法国用户外，请直接到app store下载＂�
 
 ### Linux：Fcitx5
 
-一式与二式分别打包：一式下载 `GonnyuGeneralIME-版本号-fcitx5-gonnyu.tar.gz`，二式下载 `GonnyuGeneralIME-版本号-fcitx5-gonnyu_II.tar.gz`。解压后运行包内安装程序：
+一式（GonPin·汉拼式）与二式（KomPhin·组合式）分别打包：一式（GonPin）下载 `GonnyuGeneralIME-版本号-fcitx5-gonnyu.tar.gz`，二式（KomPhin）下载 `GonnyuGeneralIME-版本号-fcitx5-gonnyu_II.tar.gz`。解压后运行包内安装程序：
 
 ```sh
 mkdir GonnyuGeneralIME-fcitx5
@@ -183,14 +183,14 @@ cd GonnyuGeneralIME-fcitx5
 ./install.sh
 ```
 
-重启 Fcitx5（`fcitx5 -r`）或注销后重新登录，并在 `fcitx5-configtool` 中添加“GonnyuGeneralIME / 赣语（一式·汉拼式）”或“GonnyuGeneralIME / 赣语（二式·组合式）”。
+重启 Fcitx5（`fcitx5 -r`）或注销后重新登录，并在 `fcitx5-configtool` 中添加“GonnyuGeneralIME / 赣语（一式·汉拼式）”（GonPin）或“GonnyuGeneralIME / 赣语（二式·组合式）”（KomPhin）。
 
 ### Rime
 
 每个地区提供两个独立安装包：
 
-- `GonnyuGeneralIME-版本号-rime-地区.zip`：一式（汉拼式）
-- `GonnyuGeneralIME-版本号-rime-地区-II.zip`：二式（组合式）
+- `GonnyuGeneralIME-版本号-rime-地区.zip`：GonPin（一式·汉拼式）
+- `GonnyuGeneralIME-版本号-rime-地区-II.zip`：KomPhin（二式·组合式）
 
 只使用其中一种方案时，下载对应 ZIP 即可。想同时使用一式、二式时，把两个 ZIP 都安装到同一个 Rime 用户目录。
 
@@ -199,7 +199,7 @@ cd GonnyuGeneralIME-fcitx5
 1. 下载需要的 ZIP。
 2. 解压后，把文件复制到 `%APPDATA%\Rime`。
 3. 在输入法菜单中选择“重新部署”。
-4. 在方案菜单中选择“赣语－地区（一式·汉拼式）”或“赣语－地区（二式·组合式）”。
+4. 在方案菜单中选择“赣语－地区（一式·汉拼式）”（GonPin）或“赣语－地区（二式·组合式）”（KomPhin）。
 
 **Linux Fcitx5 Rime**
 
@@ -225,7 +225,7 @@ cd GonnyuGeneralIME-fcitx5
 | 同义词连带 | 控制同义词连带候选及相关注释。与赣普词语连带、副标题分别设置。 |
 | 模糊匹配 | 总开关，下属“普拼兼容”“文白匹配”“其他模糊规则”。普拼兼容允许用普通话拼音匹配词语；文白匹配允许文读、白读互相匹配，关闭后保留文白标题；其他模糊规则控制特殊 i、e、o 音位兼容（ï、ê、ô）之外的模糊匹配。 |
 | 读音模式 | 选择“新老兼有”“新派”或“老派”，同时调整读音匹配和副标题中的新老派显示。 |
-| 方案 | 选择一式（汉拼式）或二式（组合式）；地区未启用二式时只能选一式。 |
+| 方案 | 选择 GonPin（一式·汉拼式）或 KomPhin（二式·组合式）；地区未启用二式时只能选一式。 |
 
 模糊匹配关闭后，三个子项停止生效并保留选择；移动端子项变灰。
 
@@ -235,17 +235,17 @@ cd GonnyuGeneralIME-fcitx5
 | Windows | 使用赣语输入法时，在语言栏打开“输入设置”。 |
 | iOS、Android | 打开赣语输入法主应用，在“输入设置”中调整。 |
 | Rime | 打开所用前端的方案选单，切换对应开关或读音模式。 |
-| Linux Fcitx5 原生版 | 安装“gonnyu”（一式·汉拼式）或“gonnyu_II”（二式·组合式）独立输入法；不提供运行时方案开关。 |
+| Linux Fcitx5 原生版 | 安装“gonnyu”（GonPin·一式·汉拼式）或“gonnyu_II”（KomPhin·二式·组合式）独立输入法；不提供运行时方案开关。 |
 
 ## 本输入法采用的通用赣语拼音方案
 
 本项目设计的通用赣语拼音除尽可能涵盖各点位各音位前提下，处理了一批必要的音位对立，还对赣语内部部分点位的鼻化韵、浊音进行合理化表达。当然，考虑新派归并特点以及输入方便，拼音不对所有语音细节（如气声或弛声等）进行准确刻画，也合并了一批在各个点位无实际差别/仅仅是异读的音值。
 
-本输入法提供一式（汉拼式）与二式（组合式）两套并行方案，可在输入设置中切换。
+本输入法提供 GonPin（一式·汉拼式）与 KomPhin（二式·组合式）两套并行方案，可在输入设置中切换。
 
-### 一式（汉拼式）
+### GonPin（一式·汉拼式）
 
-为符合输入实际，本项目所使用的通用赣语拼音(gon-pin)一式在反映赣语发声实际的基础上，尽可能贴近《汉语拼音方案》的拼写模式。
+为符合输入实际，本项目所使用的通用赣语拼音（gon-pin）一式（GonPin·汉拼式）在反映赣语发声实际的基础上，尽可能贴近《汉语拼音方案》的拼写模式。
 
 这里的ipa对应仅仅就是地区词典里边的ipa对应，不能视为一套确定精确时空点位的共时音系。为输入法考量，里边的一地区ipa同时包含新老派等层次，也可能兼容部分能够兼容的地区又读。
 
@@ -764,7 +764,7 @@ cd GonnyuGeneralIME-fcitx5
 | 7 | 阴入 | — |
 | 8 | 阳入 | — |
 
-### 二式（组合式）
+### KomPhin（二式·组合式）
 
 #### 声母
 

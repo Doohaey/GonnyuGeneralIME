@@ -1,4 +1,4 @@
-# GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method | GonPin
+# GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method | GonPin · KomPhin
 
 [简体中文](README.md) | **English**
 
@@ -48,7 +48,7 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
     - [Rime](#rime)
     - [Input settings](#input-settings)
   - [The General Gon-pin Romanisation](#the-general-gon-pin-romanisation)
-    - [First scheme (Han-Pinyin style)](#first-scheme-han-pinyin-style)
+    - [GonPin (First scheme, Han-Pinyin style)](#gonpin-first-scheme-han-pinyin-style)
       - [Initials](#initials)
         - [Initial segments](#initial-segments)
       - [Finals](#finals)
@@ -73,7 +73,7 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
         - [Goungon (Goungon)](#goungon-goungon)
         - [Ciangngondengniên (Jinganzhongyuan)](#ciangngondengniên-jinganzhongyuan)
         - [Protogom (Protogom)](#protogom-protogom)
-    - [Second scheme (Compositional)](#second-scheme-compositional)
+    - [KomPhin (Second scheme, Compositional)](#komphin-second-scheme-compositional)
     - [Other notes](#other-notes)
   - [References](#references)
     - [Literature](#literature)
@@ -174,7 +174,7 @@ Download and run `GonnyuGeneralIME-version-windows-installer.exe`. After the ins
 
 ### Linux Fcitx5
 
-Each scheme ships separately: download `GonnyuGeneralIME-version-fcitx5-gonnyu.tar.gz` for the first scheme or `GonnyuGeneralIME-version-fcitx5-gonnyu_II.tar.gz` for the second. Extract the archive and run the installer included in it:
+GonPin (first scheme, Han-Pinyin style) and KomPhin (second scheme, Compositional) ship separately: download `GonnyuGeneralIME-version-fcitx5-gonnyu.tar.gz` for GonPin or `GonnyuGeneralIME-version-fcitx5-gonnyu_II.tar.gz` for KomPhin. Extract the archive and run the installer included in it:
 
 ```sh
 mkdir GonnyuGeneralIME-fcitx5
@@ -183,14 +183,14 @@ cd GonnyuGeneralIME-fcitx5
 ./install.sh
 ```
 
-Restart Fcitx5 with `fcitx5 -r`, or sign out and back in. Then add **GonnyuGeneralIME / 赣语（一式·汉拼式）** or **GonnyuGeneralIME / 赣语（二式·组合式）** in `fcitx5-configtool`.
+Restart Fcitx5 with `fcitx5 -r`, or sign out and back in. Then add **GonnyuGeneralIME / 赣语（一式·汉拼式）** (GonPin) or **GonnyuGeneralIME / 赣语（二式·组合式）** (KomPhin) in `fcitx5-configtool`.
 
 ### Rime
 
 Each locality provides two independent packages:
 
-- `GonnyuGeneralIME-version-rime-region.zip`: First scheme (Han-Pinyin style)
-- `GonnyuGeneralIME-version-rime-region-II.zip`: Second scheme (Compositional)
+- `GonnyuGeneralIME-version-rime-region.zip`: GonPin (first scheme, Han-Pinyin style)
+- `GonnyuGeneralIME-version-rime-region-II.zip`: KomPhin (second scheme, Compositional)
 
 Download only the package you need. To use both schemes, install both packages into the same Rime user directory.
 
@@ -199,7 +199,7 @@ Download only the package you need. To use both schemes, install both packages i
 1. Download the required ZIP.
 2. Extract it into `%APPDATA%\Rime`.
 3. Choose **Redeploy** from the input-method menu.
-4. Select the locality in the first or second scheme from the schema menu.
+4. Select the locality in GonPin (first scheme, Han-Pinyin style) or KomPhin (second scheme, Compositional) from the schema menu.
 
 **Linux Fcitx5 Rime**
 
@@ -225,7 +225,7 @@ All switches are enabled by default, with both newer and older readings selected
 | Synonym associations | Control associated synonym candidates and their annotations, independently of Gan–Mandarin associations and annotations. |
 | Fuzzy matching | Master switch for Mandarin Pinyin compatibility, literary–colloquial matching, and other fuzzy rules. Mandarin Pinyin compatibility allows words to be found using Mandarin Pinyin. Literary–colloquial matching links literary and colloquial readings; disabling it preserves their labels. Other fuzzy rules control matching beyond compatibility for the special i, e, and o phonemes (ï, ê, ô). |
 | Reading mode | Select both newer and older readings, newer readings, or older readings. This affects matching and the readings shown in annotations. |
-| Scheme | Select the first scheme (Han-Pinyin style) or the second scheme (Compositional). Localities without the second scheme offer the first scheme only. |
+| Scheme | Select GonPin (first scheme, Han-Pinyin style) or KomPhin (second scheme, Compositional). Localities without the second scheme offer the first scheme only. |
 
 Disabling fuzzy matching suspends its three child options while preserving their selections; these options appear greyed out on mobile.
 
@@ -235,17 +235,17 @@ Disabling fuzzy matching suspends its three child options while preserving their
 | Windows | With the Gan input method active, open **输入设置** in the language bar. |
 | iOS, Android | Open the Gan input method app and adjust **输入设置**. |
 | Rime | Open the front end’s schema menu and select a switch or reading mode. |
-| Native Linux Fcitx5 | Install the `gonnyu` (first scheme, Han-Pinyin style) or `gonnyu_II` (second scheme, Compositional) input method; there is no runtime scheme switch. |
+| Native Linux Fcitx5 | Install the `gonnyu` (GonPin, first scheme, Han-Pinyin style) or `gonnyu_II` (KomPhin, second scheme, Compositional) input method; there is no runtime scheme switch. |
 
 ## The General Gon-pin Romanisation
 
 The system aims to cover phonemes across localities, represents necessary phonemic contrasts, and provides consistent notation for nasalised finals and voiced consonants in some Gon(Gan) varieties. To accommodate mergers in newer varieties and facilitate input, it does not attempt to transcribe every phonetic detail, such as breathy or slack phonation, and merges sound values that are not contrastive within a locality or occur as alternative pronunciations.
 
-The input method provides two parallel schemes: the first scheme (Han-Pinyin style) and the second scheme (Compositional). They can be switched in Input settings.
+The input method provides two parallel schemes: GonPin (first scheme, Han-Pinyin style) and KomPhin (second scheme, Compositional). They can be switched in Input settings.
 
-### First scheme (Han-Pinyin style)
+### GonPin (First scheme, Han-Pinyin style)
 
-The general Gon(Gan) romanisation (gon-pin) first scheme used by this project represents Gon(Gan) pronunciation while keeping its spellings as close as practical to Hanyu Pinyin for everyday input.
+The general Gon(Gan) romanisation (gon-pin) first scheme, GonPin, represents Gon(Gan) pronunciation while keeping its spellings as close as practical to Hanyu Pinyin for everyday input.
 
 The IPA correspondences here are simply those used in the regional dictionaries, and should not be regarded as a synchronic phonology fixed to a precise time and place. For input-method purposes, the IPA for a region may include both older and newer layers, and may also accommodate some compatible regional variant readings.
 
@@ -765,7 +765,7 @@ The Protogom (Protogom) dictionary uses the following tone markers:
 | 7 | yin checked | — |
 | 8 | yang checked | — |
 
-### Second scheme (Compositional)
+### KomPhin (Second scheme, Compositional)
 
 #### Initials
 
