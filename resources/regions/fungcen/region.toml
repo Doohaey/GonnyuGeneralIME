@@ -14,6 +14,8 @@ status = "active"
 [ipa_final_map]
 "ɨn" = "en"
 "ɿ" = "ï"
+"yɵ" = "yuo"
+"yɵʔ" = "yuok"
 
 [phonology]
 syllables = "phonology/syllables.jsonl"

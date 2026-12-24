@@ -508,9 +508,8 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | yu | [y] | [y] | [y] | [y] | - | [ʯ] | [y] | [y] | [y] | [y] | - | - | - | [y] | v (after an initial only), u (after an initial only, never immediately after y) |  |
 | yuae | - | - | - | - | - | [ʯæ] | - | - | - | - | - | - | - | - | — |  |
 | yua | - | - | - | - | - | - | - | [ya] | - | - | - | - | - | [ya] | — |  |
-| yuo | - | - | - | - | - | - | - | - | - | - | - | - | - | [yo] |  |  |
+| yuo | - | [yɵ] | - | - | - | - | - | - | - | - | - | - | - | [yo] |  |  |
 | yue | [ye] | - | - | - | - | - | [yɛ] | [yɛ] | [yə] | [ye] | - | - | - | - | - |  |
-| yueo | - | [yɵ] | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | yui | - | - | - | - | - | - | - | - | - | - | - | - | - | [yi] |  |  |
 | yuai | - | - | - | - | - | [ʯai] | - | - | - | - | - | - | - | - | — |  |
 | yuoi | - | - | - | - | - | - | - | [yoi] | - | - | - | - | - | - | — |  |
@@ -528,9 +527,10 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | yuot | [yot] | - | - | [yɔt] | - | - | - | - | - | - | - | [yɔt] | - | [yot] | yue, yuet, yuek |  |
 | yuk | [yʔ] | [yʔ] | [yʔ] | [yʔ] | - | - | - | [yʔ] | - | - | - | - | - | [yk] | - |  |
 | yuak | - | - | - | - | - | - | - | [yaʔ] | - | - | - | - | - | - | - |  |
-| yuok | - | - | - | [yɔʔ] | - | - | - | [yɔʔ] | - | - | - | - | - | - | - |  |
+| yuok | - | [yɵʔ] | - | [yɔʔ] | - | - | - | [yɔʔ] | - | - | - | - | - | - | - |  |
 | yuek | [yɛʔ] | - | - | [yəʔ] | - | - | - | [yɛʔ] | - | [yeʔ] | - | - | - | - | — |  |
-| yueok | - | [yɵʔ] | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
+
+\* When the element yueo[yɵ] appears in scheme-1 transcription, simplify it to yuo.
 
 ##### Syllabic laterals and nasals
 

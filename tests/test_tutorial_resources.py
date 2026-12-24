@@ -48,3 +48,8 @@ def test_tutorial_documents_second_scheme_precise_spellings() -> None:
     html = (ROOT / "resources/tutorial/tutorial.html").read_text(encoding="utf-8")
     assert "<tr><td>舌面中</td><td>k(kj)[c]</td><td>kh(khj)[cʰ]</td><td>g(gj)[ɟ]</td>" in html
     assert "<code>kj</code>、<code>khj</code>、<code>gj</code> 仅在精确说明时启用。" in html
+
+def test_tutorial_documents_yueo_simplification() -> None:
+    html = (ROOT / "resources/tutorial/tutorial.html").read_text(encoding="utf-8")
+    assert "当一式拼音中出现元素yueo[yɵ]时，简化改写作 yuo。" in html
+    assert html.index("当一式拼音中出现元素yueo[yɵ]时，简化改写作 yuo。") < html.index("<h2>拼音说明</h2>")

@@ -204,7 +204,7 @@ def test_eo_accepts_only_standalone_o_one_way() -> None:
         codas = {rule.target for rule in rules
                  if not rule.source and rule.target in {"p", "t", "k"}}
         assert "eo" in normalize("o6", rules)
-        for source, target in (("e", "eo"), ("go", "geo"), ("oo", "oeo"), ("ot", "eot"), ("et", "eot"), ("got", "geot"), ("get", "geot"), ("gop", "geop"), ("gep", "geop"), ("gok", "geok"), ("gek", "geok"), ("yue", "yueo"), ("yuek", "yueok")):
+        for source, target in (("e", "eo"), ("go", "geo"), ("oo", "oeo"), ("ot", "eot"), ("et", "eot"), ("got", "geot"), ("get", "geot"), ("gop", "geop"), ("gep", "geop"), ("gok", "geok"), ("gek", "geok")):
             assert target not in normalize(source, rules), (region, source, target)
         for reverse in (False, True):
             forms = normalize("eo", rules, reverse=reverse)
@@ -233,11 +233,9 @@ def test_eo_accepts_only_standalone_o_one_way() -> None:
         if region == "yikyan-henfeng":
             assert {"yuon", "yuong"} <= yuo_readings
             assert "yuong" in normalize("yuon", rules)
-        algebra = compile_algebra({"eo", "geot", "yueok"}, rules)
-        assert "    - derive/^Gyueok$/Fyuok/" not in algebra
+        algebra = compile_algebra({"eo", "geot"}, rules)
         assert "    - derive/^Geo$/Fo/" in algebra
-        for target, source in (("eo", "e"), ("geot", "got"), ("geot", "get"),
-                               ("yueok", "yuek")):
+        for target, source in (("eo", "e"), ("geot", "got"), ("geot", "get")):
             assert f"    - derive/^G{target}$/F{source}/" not in algebra
 
 
@@ -957,6 +955,18 @@ def test_n_l_hong_fuzzy_rules_are_scoped_to_registered_prefixes() -> None:
         "goungon": (
             ["nai", "nung", "nen", "nin", "nong"],
             ["ni", "nian", "niong"],
+        ),
+        "jingon": (
+            ["na", "nan", "nau", "nen", "no", "nu", "nung", "nuêi", "nê"],
+            ["ni", "niên", "nyu"],
+        ),
+        "xyucuenn": (
+            ["na", "nae", "nann", "neng", "no", "nu", "nuênn", "nê", "nô"],
+            ["ni", "ninn", "nyu", "niênn"],
+        ),
+        "ciangngondengnien": (
+            ["na", "nai", "nan", "nau", "nen", "neng", "no", "nom", "nong", "nou", "nu", "nêi", "nêng"],
+            ["ni", "niam", "nin"],
         ),
     }
     for region, (positives, negatives) in cases.items():
