@@ -375,7 +375,6 @@ Checked-tone codas follow these spelling and input rules.
 | on | [on] | [on] | [ɔn] | [on] or [ɔn] | [ɔn] | [on] | [on] | [on] | [on] | - | [on] | [ɔn] | [ɔn] | [on] or [ɔn] | — |  |
 | oen | - | - | - | [øn] | - | - | - | - | - | - | - | - | - | - | — |  |
 | en | [ɨn] or [ən] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [ɪn] or [ɛn] | [ən] | [ən] | [ən] | [en] or [ən] or [ɛn] | [ɛn] | - | [en] or [ɛn] | [ən] or [ɛn] | [ən] or [ɛn] | [en] | ing (Fungcen) |  |
-| eon | - | - | - | - | - | - | - | - | - | - | - | [ɵn] | - | - |  |  |
 | ann* | - | - | - | - | - | - | - | - | - | [ã] | - | - | - | - | an |  |
 | ang | [ɑŋ] | [ɑŋ] | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | - | [ɑŋ] | - | [ɑŋ] | [ɑŋ] | [aŋ] | [aŋ] | — |  |
 | ong | [ɔŋ] | [oŋ] | [ɔŋ] | [oŋ] | - | [oŋ] | [ɔŋ] | [ɔŋ] | [oŋ] | [ɔŋ] | [ɔŋ] | [ɔŋ] | [ɔŋ] | [oŋ] | on (Yikyan) | Yikyan does not distinguish front and back variants of ong. |
@@ -484,7 +483,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uan | [uan] | [uan] | [uan] | [uan] | - | [uan] | [uan] | [uan] | [uan] | - | [uan] | [uan] | [uan] | [uan] | - |  |
 | uon | [uon] | [uon] | [uɔn] | [uon] or [uɔn] | - | - | [uon] | [uon] | [uon] | - | [uon] | [uɔn] | [uɔn] | [uon] | uen, wen (no initial) |  |
 | uen | — | [uɛn] | [uɛn] | - | - | [uən] | - | [uen] or [uɛn] | - | - | [uen] | [uən] or [uɛn] | [uən] | - | un (after initial, one-way) |  |
-| ueon | - | - | - | - | - | - | - | - | - | - | - | [uɵn] | - | - |  |  |
 | uin | - | - | - | [uin] | - | - | - | - | - | - | [uin] | - | - | - | - |  |
 | uien | - | - | - | - | - | - | - | - | - | - | [uiɛn] | - | - | - | - |  |
 | uann | - | - | - | - | - | - | - | - | - | [uã] | - | - | - | - | uan |  |
