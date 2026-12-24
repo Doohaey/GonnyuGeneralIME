@@ -681,7 +681,7 @@ def test_builds_fungcen_dictionary(tmp_path: Path) -> None:
 
     assert counts["entries"] > 2800
     assert "插\tGcaek\t121214" in dictionary
-    assert "煠\tGsaep\t120692" in dictionary
+    assert "煠\tGsaek\t120692" in dictionary
     assert "schema_id: gannyu_fungcen" in schema
 
 

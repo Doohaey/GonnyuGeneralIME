@@ -823,6 +823,18 @@
           "origin": {
             "kind": "explicit"
           }
+        },
+        {
+          "id": "F334",
+          "match": [
+            "fenni",
+            "en",
+            "ien"
+          ],
+          "intent": "分宜普通 e 输入 en 匹配 ien（g、k、ng 后）",
+          "origin": {
+            "kind": "explicit"
+          }
         }
       ]
     },

@@ -80,6 +80,7 @@ xyucuenn	rime	an	ann			syllable-final	false	false	primary		遂川鼻化韵可由
 common	rime	ep	et			syllable-final	false	true	secondary	guep	普通 e／ir／er→e 级联组合兼容	none
 common	rime	et	ek			syllable-final	false	true	secondary	bet,cet,det,fet,jyuet,kuet,let,met,pet,qyuet,set,tet,tuet,yet,yuet,zet	普通 e／ir／er→e 级联组合兼容	none
 common	rime	en	iên			syllable-final	false	false	primary	ng,k,g	各地仅匹配带帽 iên 目标	none
+fenni	rime	en	ien			syllable-final	false	false	primary	ng,k,g	分宜普通 e 输入 en 匹配 ien（g、k、ng 后）	none
 common	rime	yan	yên	ian	烟	syllable-final	false	false	primary	yan	仅保留输入 yan→yên 的模糊，不改写现有 yan	none
 lancong	coda		t		客	syllable-final	false	true	fallback		入声尾：输入不带尾可模糊匹配带尾（za→zat）	none
 common	rime	you	yiu	iu	有	anywhere	false	true	primary	you	yiu 可从 you 模糊输入，可接续匹配入声韵尾	none

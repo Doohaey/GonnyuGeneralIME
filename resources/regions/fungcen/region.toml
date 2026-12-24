@@ -13,6 +13,7 @@ status = "active"
 
 [ipa_final_map]
 "ɨn" = "en"
+"ɿ" = "ï"
 
 [phonology]
 syllables = "phonology/syllables.jsonl"
