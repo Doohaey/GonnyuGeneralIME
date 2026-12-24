@@ -266,7 +266,6 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | Blade | — | — | — | zh[tʃ] | ch[tʃʰ] | — | — | — | — | — |
 | Retroflex | — | — | — | zh[tʂ] | ch[tʂʰ] | zzh[dʐ] | sh[ʂ] | r[ʐ] | n[ɳ] | — |
 | Palatal | — | — | — | j[tɕ] | q[tɕʰ] | jj[dʑ] | x[ɕ] | — | n[ȵ] | — |
-| Palatal central | — | — | — | — | — | — | — | — | — | — |
 | Velar | g[k] | k[kʰ] | gg[ɡ] | — | — | — | h[x] | — | ng[ŋ] | — |
 | Glottal | — | — | — | — | — | — | h[h] | — | — | — |
 
@@ -384,12 +383,9 @@ Checked-tone codas follow these spelling and input rules.
 | ot | [ot] | - | - | [ɔt] | [ot] or [ɔt] | - | - | - | - | - | - | [ɔt] | [ot] or [ɔt] | [ot] | — |  |
 | oet | - | - | - | [øt] | - | - | - | - | - | - | - | - | - | - | — |  |
 | et | [ɨt] or [ɛt] | - | - | [ɪt] or [ət] or [ɛt] | - | - | - | - | - | - | - | [ət] or [ɛt] | [ət] or [ɛt] | [et] or [ət] | — |  |
-| eot | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
-| aep | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | ap | - | - | [ap] | - | - | - | - | - | - | - | - | - | [ap] | [ap] | — |  |
 | op | - | - | [ɔp] | - | - | - | - | - | - | - | - | - | [ɔp] | [op] | — |  |
 | ep | - | - | [ɛp] | - | - | - | - | - | - | - | - | - | [əp] | - | - |  |
-| eop | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | aek | - | [æʔ] | - | - | [æʔ] | - | - | - | - | - | - | - | - | - | — |  |
 | ak | [aʔ] | [aʔ] | [aʔ] | [ak] or [aʔ] | [aʔ] | - | - | [aʔ] | - | [aʔ] | - | [aʔ] | [aʔ] | [ak] | — |  |
 | aik | - | - | [aiʔ] | [aiʔ] | - | - | - | - | - | - | - | - | - | - | - |  |
@@ -472,7 +468,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uo | [uo] | [uo] | [uɔ] | [uo] | - | [uo] | [uo] | [uo] | [uo] | [uo] | [uo] | [uɔ] | [uɔ] | [uo] | - |  |
 | ue | [ue] | [ue] | [uɛ] | [ue] or [uɛ] | - | - | [uɛ] | [uɛ] | [uɛ] | [ue] | [uɛ] | - | [uɛ] | [ue] | wei (no initial) |  |
 | uia | - | - | - | - | - | - | - | - | - | - | [uia] | - | - | - |  |  |
-| uie | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | ui | [ui] | [ui] | [ui] | [ui] | - | - | - | [ui] | [ui] | [ui] | - | [ui] | [ui] | [ui] | — |  |
 | uai | [uai] | [uai] | [uai] | [uai] | - | [uai] | [uai] | [uai] | [uai] | - | [uai] | [uai] | [uai] | [uai] | - |  |
 | uoi | - | - | [uɔi] | [uoi] or [uɔi] | - | - | - | [uoi] | - | - | - | - | - | [uoi] | — |  |
@@ -492,12 +487,10 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uong | [uoŋ] or [uɔŋ] | [uoŋ] | [uɔŋ] | [uoŋ] | - | - | [uɔŋ] | [uɔŋ] | [uoŋ] | [uɔ̃ŋ] | [uɔŋ] | [uɔŋ] | [uɔŋ] | [uoŋ] | uon (Yikyan) |  |
 | ueng | - | - | - | - | - | - | - | [ueŋ] | - | - | [ueŋ] | - | - | [ueŋ] | — |  |
 | ut | [ut] | - | - | [ut] | [ut] | - | - | - | - | - | - | - | - | [ut] | - |  |
-| uaet | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uat | [uat] | - | - | [uat] | - | - | - | - | - | - | - | [uat] | [uat] | [uat] | - |  |
 | uot | [uot] | - | - | [uot] or [uɔt] | - | - | - | - | - | - | - | - | [uɔt] | [uot] | - |  |
 | uet | [uəl] or [uɛt] | - | - | [uət] or [uɛt] | - | - | - | - | - | - | - | [uət] or [uɛt] | [uət] | - | - |  |
 | uap | - | - | - | - | - | - | - | - | - | - | - | - | - | [uap] |  |  |
-| uep | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uk | [uʔ] | [uʔ] | [uʔ] | [uʔ] | [uʔ] | - | - | [uʔ] | - | - | - | [uʔ] | [uʔ] | [uk] | - |  |
 | uaek | - | [uæʔ] | - | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uak | [uaʔ] | [uaʔ] | [uaʔ] | [uaʔ] | - | - | - | [uaʔ] | - | [uaʔ] | - | - | [uaʔ] | - | - |  |
@@ -537,9 +530,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | yuing | - | - | - | - | - | - | - | - | - | - | - | - | - | [yiŋ] |  |  |
 | yut | [yt] | - | - | [yt] | - | - | - | - | - | - | - | - | - | [yt] | - |  |
 | yuot | [yot] | - | - | [yɔt] | - | - | - | - | - | - | - | [yɔt] | - | [yot] | yue, yuet, yuek |  |
-| yuet | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |  |
-| yueot | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
-| yuep | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | yuk | [yʔ] | [yʔ] | [yʔ] | [yʔ] | - | - | - | [yʔ] | - | - | - | - | - | [yk] | - |  |
 | yuak | - | - | - | - | - | - | - | [yaʔ] | - | - | - | - | - | - | - |  |
 | yuok | - | - | - | [yɔʔ] | - | - | - | [yɔʔ] | - | - | - | - | - | - | - |  |
