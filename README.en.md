@@ -291,7 +291,7 @@ The table below lists initial spellings by segment; IPA is shown in brackets.
 | k | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | [kʰ] | - | [kʰ] | [kʰ] | [kʰ] |  |  |
 | ng | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | [ŋ] | - | Velar nasal. |
 | h | [h] | [x] or [h] | [h] | [h] | [x] | [x] | [h] | [x] | [x] | [h] | [x] | [h] | [h] | [h] | — | The default [h] is articulated farther back than Mandarin h. |
-| v | - | [v] | [v] | - | [v] | - | - | - | - | - | - | - | - | - | w, wu (at the start of a syllable, one-way) |  |
+| v | - | - | [v] | - | [v] | - | - | - | - | - | - | - | - | - | w, wu (at the start of a syllable, one-way) |  |
 | ch | - | - | - | - | - | [tʂʰ] | - | - | - | - | - | - | - | [tʂʰ] |  |  |
 | r | - | - | - | - | - | [ʐ] | - | - | - | - | - | - | - | [ʐ] or [ɻ] |  |  |
 | sh | - | - | - | - | - | [ʂ] | - | - | - | - | [ʂ] | - | - | [ʂ] |  |  |
@@ -471,9 +471,9 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uae | - | - | - | - | - | [uæ] | - | - | [uæ] | - | - | - | - | - |  |  |
 | ua | [ua] | [ua] | [ua] | [ua] | - | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | [ua] | - |  |
 | uo | [uo] | [uo] | [uɔ] | [uo] | - | [uo] | [uo] | [uo] | [uo] | [uo] | [uo] | [uɔ] | [uɔ] | [uo] | - |  |
-| ue | [ue] | - | [uɛ] | [ue] or [uɛ] | - | - | [uɛ] | [uɛ] | [uɛ] | [ue] | [uɛ] | - | [uɛ] | [ue] | wei (no initial) |  |
+| ue | [ue] | [ue] | [uɛ] | [ue] or [uɛ] | - | - | [uɛ] | [uɛ] | [uɛ] | [ue] | [uɛ] | - | [uɛ] | [ue] | wei (no initial) |  |
 | uia | - | - | - | - | - | - | - | - | - | - | [uia] | - | - | - |  |  |
-| uie | - | [uiɛ] | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
+| uie | - | - | - | - | - | - | - | - | - | - | - | - | - | - | — |  |
 | ui | [ui] | [ui] | [ui] | [ui] | - | - | - | [ui] | [ui] | [ui] | - | [ui] | [ui] | [ui] | — |  |
 | uai | [uai] | [uai] | [uai] | [uai] | - | [uai] | [uai] | [uai] | [uai] | - | [uai] | [uai] | [uai] | [uai] | - |  |
 | uoi | - | - | [uɔi] | [uoi] or [uɔi] | - | - | - | [uoi] | - | - | - | - | - | [uoi] | — |  |
@@ -485,8 +485,8 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uon | [uon] | [uon] | [uɔn] | [uon] or [uɔn] | - | - | [uon] | [uon] | [uon] | - | [uon] | [uɔn] | [uɔn] | [uon] | uen, wen (no initial) |  |
 | uen | — | [uɛn] | [uɛn] | - | - | [uən] | - | [uen] or [uɛn] | - | - | [uen] | [uən] or [uɛn] | [uən] | - | un (after initial, one-way) |  |
 | ueon | - | - | - | - | - | - | - | - | - | - | - | [uɵn] | - | - |  |  |
-| uin | - | [uin] | - | [uin] | - | - | - | - | - | - | [uin] | - | - | - | - |  |
-| uien | - | [uiɛn] | - | - | - | - | - | - | - | - | [uiɛn] | - | - | - | - |  |
+| uin | - | - | - | [uin] | - | - | - | - | - | - | [uin] | - | - | - | - |  |
+| uien | - | - | - | - | - | - | - | - | - | - | [uiɛn] | - | - | - | - |  |
 | uann | - | - | - | - | - | - | - | - | - | [uã] | - | - | - | - | uan |  |
 | uenn | - | - | - | - | - | - | - | - | - | [ũɛ̃] | - | - | - | - | un (after initial, one-way) |  |
 | ung | [uŋ] | [uŋ] | [uŋ] | [uŋ] | [uŋ] | - | [uŋ] | [uŋ] | [uŋ] | - | - | [uŋ] | - | [uŋ] | — |  |
@@ -507,7 +507,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uok | [uɔʔ] | [uoʔ] or [uɔʔ] | [uɔʔ] | [uoʔ] or [uɔʔ] | - | - | - | [uɔʔ] | - | [uoʔ] | - | - | [uɔʔ] | [uok] | ok (Yikyan) |  |
 | uoik | - | - | [uɔiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uek | — | [uɨʔ] or [uɛʔ] | [uɛʔ] | [uɛʔ] | - | - | - | [uəʔ] or [uɛʔ] | - | [ueʔ] | - | - | [uɛʔ] | [uek] | — |  |
-| ueik | - | [uɛiʔ] | - | - | - | - | - | - | - | - | - | - | - | - | uik (after initial, one-way) |  |
+| ueik | - | - | - | - | - | - | - | - | - | - | - | - | - | - | uik (after initial, one-way) |  |
 | uik | - | - | [uiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 
 \* u: Some regions use `û` for IPA [ʊ]; typing `u` alone matches `û`, and `uu` (compositional input) precisely corresponds to Gon-pin `û`. The same applies to `û` in other finals.
