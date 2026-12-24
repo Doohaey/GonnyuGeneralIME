@@ -7,7 +7,6 @@ common	rime	yuen	yuon	yon	渲	syllable-final	false	false	primary	yuen,jyuen,nyue
 common	onset	g	gg			syllable-initial	false	true	primary			none
 common	rime	ue	yue	ye	月	anywhere	false	true	primary	jue,lue,nue,que,xue	ue 系专用桥接，须先于通用 u→yu；只接声母	none
 common	rime	yuet	yuot	yot	月	syllable-final	false	true	primary	yue,jyue,lyue,nyue,qyue,xyue,gyue,shyue,zzyue	正确 t 尾兼容到 yuot	none
-yikyan-henfeng	rime	oi	uoi			syllable-initial	true	true	primary			none
 yikyan-henfeng	rime	uok	ok			syllable-final	true	false	primary		弋阳 uok 与 ok 双向兼容；可接收前序规则输出，但本规则结果不继续扩展	none
 common	rime	e	ek			syllable-final	false	true	fallback	be,bue,ce,cue,de,due,fe,fue,ge,gue,he,hue,jyue,kue,le,lue,me,mue,nyue,pe,pue,qyue,se,sue,te,tue,we,xyue,ye,yue,ze,zue	普通 e／ir／er→e 级联组合兼容	none
 fungcen	rime	ing	en	ɨn		syllable-final	false	false	primary		丰城 ing 输入单向兼容 en	none
@@ -19,11 +18,9 @@ yikyan-henfeng	rime	en	eng			syllable-final	false	true	primary			none
 common	rime	nge	ngiêt		额	syllable-final	false	true	primary	nge	输入 nge 匹配 ngiêt	none
 common	rime	ngee	ngiêt		额	syllable-final	false	false	primary	ngee	输入 ngee 匹配 ngiêt	none
 common	rime	wen	won	uon	碗	syllable-final	false	false	primary	wen	won 可从 wen 模糊输入	none
-yikyan-henfeng	rime	uon	uong			syllable-final	false	true	primary			none
 common	rime	i	ï	ɿ		anywhere	false	false	primary		i 可单向模糊匹配 ï	none
 common	onset	zr	zzh			syllable-initial	false	true	primary			none
 common	rime	yueng	yuen			syllable-final	false	true	primary			none
-fungcen	coda		t		八	syllable-final	false	true	fallback			none
 common	rime	ve	yuek			syllable-final	false	true	fallback	jve,nve,qve,xve	普通 e／ir／er→e 级联组合兼容；只接声母	none
 diqien	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
 xyucuenn	rime	ien	iênn			syllable-final	false	false	primary		鼻化韵普通 e 输入兼容 ê 拼写	none
@@ -54,10 +51,8 @@ common	rime	v	yu	y	与	anywhere	false	false	primary	b,p,m,f,d,t,n,l,g,k,h,j,q,x,
 common	rime	ieu	êu	ɛu	后	syllable-final	false	false	secondary	h	限定 hieu→hêu	none
 common	rime	ieeu	êu	ɛu	后	syllable-final	false	false	secondary	h	限定 hieeu→hêu	none
 common	rime	yao	yêu	iɛu	妖	syllable-final	false	false	primary	yao	普通话 yao 输入匹配 yêu	none
-yikyan-henfeng	rime	oi	ui			syllable-initial	true	true	primary			none
 common	rime	ek	et			syllable-final	false	true	secondary	bek,cek,fek,guek,jyuek,kuek,lek,nek,qyuek,sek,suek,tek,tuek,zek	普通 e／ir／er→e 级联组合兼容	none
 common	rime	w	v			anywhere	false	false	primary	w	w 可单向兼容 v	none
-fungcen	coda		p		煠	syllable-final	false	true	fallback			none
 common	rime	e	et			syllable-final	false	true	fallback	be,ce,fe,gue,jyue,kue,le,ne,qyue,se,sue,te,tue,ze	普通 e／ir／er→e 级联组合兼容	none
 common	rime	cuon	con			syllable-final	false	false	primary	cuon	整音节 cuon→con	none
 xyucuenn	coda		k			syllable-final	false	true	fallback		自动生成：完整音系检测到该入声韵尾，输入省略韵尾时匹配带尾形式	none
@@ -91,7 +86,6 @@ common	onset	zh	zzh			syllable-initial	false	true	primary			none
 common	rime	eu	ieu	iɛu	够	syllable-final	false	true	secondary	ng,g,k	g/k/ng 后可省略 i	none
 common	rime	ou	êu	ɛu	后	syllable-final	false	false	primary	cou,dou,fou,gou,hou,jou,kou,lou,mou,ngou,pou,sou,tou,you,zou	普通话 ou 输入兼容带帽 ê 形式	none
 lancong	coda		k		学	syllable-final	false	true	fallback		入声尾：输入不带尾可模糊匹配带 k 形式（lok）	none
-fungcen	coda	t	p			syllable-final	true	true	secondary			none
 diqien	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 sinyi	coda		k			syllable-final	false	true	fallback			none
 common	onset	z	zz			syllable-initial	false	true	primary			none
@@ -115,8 +109,6 @@ common	rime	un	uen	uən		syllable-final	false	true	primary	b,p,m,f,v,d,t,n,l,g,k
 common	rime	un	uên	uɛn		syllable-final	false	true	primary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh	输入省写匹配全写存储；声母后单向	none
 common	rime	un	uênn	ũɛ̃		syllable-final	false	true	primary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh	输入省写匹配全写存储；声母后单向	none
 common	rime	uen	uênn	ũɛ̃		syllable-final	false	true	primary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh	输入省写匹配全写存储；声母后单向	none
-common	rime	uik	ueik	ueik		syllable-final	false	true	primary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh	输入省写匹配全写存储；声母后单向	none
-common	rime	uik	uêik	uɛiʔ		syllable-final	false	true	primary	b,p,m,f,v,d,t,n,l,g,k,h,j,q,x,r,z,c,s,ng,zh,ch,sh	输入省写匹配全写存储；声母后单向	none
 lancong	onset	n	l		南	syllable-initial	false	false	primary	na,no,nu,nêt,nêu	南昌泥母洪音今读 l，输入 n 匹配 l；限登记前缀	none
 fenni	onset	n	l		南	syllable-initial	false	false	primary	nai,nak,nan,nau,nei,nen,neu,no,nu	分宜泥母洪音今读 l，输入 n 匹配 l；限登记前缀	none
 fungcen	onset	n	l		南	syllable-initial	false	false	primary	naek,nai,nan,nau,nok,non,nu,nên	丰城泥母洪音今读 l，输入 n 匹配 l；限登记前缀	none

@@ -484,7 +484,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uenn | - | - | - | - | - | - | - | - | - | [ũɛ̃] | - | - | - | - | un (after initial, one-way) |  |
 | ung | [uŋ] | [uŋ] | [uŋ] | [uŋ] | [uŋ] | - | [uŋ] | [uŋ] | [uŋ] | - | - | [uŋ] | - | [uŋ] | — |  |
 | uang | [uɑŋ] | [uɑŋ] | [uɑŋ] | [uɑŋ] | - | [uɑŋ] | [uɑŋ] | - | [uɑŋ] | [uɑ̃ŋ] | [uɑŋ] | [uɑŋ] | [uaŋ] | [uaŋ] | - |  |
-| uong | [uɔŋ] | [uoŋ] | [uɔŋ] | [uoŋ] | - | - | [uɔŋ] | [uɔŋ] | [uoŋ] | [uɔ̃ŋ] | [uɔŋ] | [uɔŋ] | [uɔŋ] | [uoŋ] | uon (Yikyan) |  |
+| uong | [uɔŋ] | [uoŋ] | [uɔŋ] | [uoŋ] | - | - | [uɔŋ] | [uɔŋ] | [uoŋ] | [uɔ̃ŋ] | [uɔŋ] | [uɔŋ] | [uɔŋ] | [uoŋ] | — |  |
 | ueng | - | - | - | - | - | - | - | [ueŋ] | - | - | [ueŋ] | - | - | [ueŋ] | — |  |
 | ut | [ut] | - | - | [ut] | [ut] | - | - | - | - | - | - | - | - | [ut] | - |  |
 | uat | [uat] | - | - | [uat] | - | - | - | - | - | - | - | [uat] | [uat] | [uat] | - |  |
@@ -498,7 +498,6 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uok | [uɔʔ] | [uɔʔ] | [uɔʔ] | [uoʔ] or [uɔʔ] | - | - | - | [uɔʔ] | - | [uoʔ] | - | - | [uɔʔ] | [uok] | ok (Yikyan) |  |
 | uoik | - | - | [uɔiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 | uek | — | [uɨʔ] or [uɛʔ] | [uɛʔ] | [uɛʔ] | - | - | - | [uəʔ] or [uɛʔ] | - | [ueʔ] | - | - | [uɛʔ] | [uek] | — |  |
-| ueik | - | - | - | - | - | - | - | - | - | - | - | - | - | - | uik (after initial, one-way) |  |
 | uik | - | - | [uiʔ] | - | - | - | - | - | - | - | - | - | - | - | - |  |
 
 \* u: Some regions use `û` for IPA [ʊ]; typing `u` alone matches `û`, and `uu` (compositional input) precisely corresponds to Gon-pin `û`. The same applies to `û` in other finals.

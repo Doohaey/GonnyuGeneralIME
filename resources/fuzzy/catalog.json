@@ -102,30 +102,6 @@
           "origin": {
             "kind": "explicit"
           }
-        },
-        {
-          "id": "F306",
-          "match": [
-            "common",
-            "uik",
-            "ueik"
-          ],
-          "intent": "输入省写匹配全写存储；声母后单向",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
-          "id": "F307",
-          "match": [
-            "common",
-            "uik",
-            "uêik"
-          ],
-          "intent": "输入省写匹配全写存储；声母后单向",
-          "origin": {
-            "kind": "explicit"
-          }
         }
       ]
     },
@@ -633,18 +609,6 @@
           }
         },
         {
-          "id": "F079",
-          "match": [
-            "yikyan-henfeng",
-            "uon",
-            "uong"
-          ],
-          "intent": "n 尾输入兼容 ng 尾",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
           "id": "F080",
           "match": [
             "yikyan-henfeng",
@@ -784,30 +748,6 @@
             "iêt"
           ],
           "intent": "普通 e 输入 nget 匹配 ngiêt",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
-          "id": "F155",
-          "match": [
-            "yikyan-henfeng",
-            "oi",
-            "uoi"
-          ],
-          "intent": "oi 输入兼容 uoi",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
-          "id": "F156",
-          "match": [
-            "yikyan-henfeng",
-            "oi",
-            "ui"
-          ],
-          "intent": "oi 输入兼容 ui",
           "origin": {
             "kind": "explicit"
           }
@@ -1176,30 +1116,6 @@
           }
         },
         {
-          "id": "F086",
-          "match": [
-            "fungcen",
-            "",
-            "t"
-          ],
-          "intent": "省略入声 t 尾的输入匹配带尾形式",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
-          "id": "F087",
-          "match": [
-            "fungcen",
-            "",
-            "p"
-          ],
-          "intent": "省略入声 p 尾的输入匹配带尾形式",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
           "id": "F088",
           "match": [
             "fungcen",
@@ -1207,18 +1123,6 @@
             "k"
           ],
           "intent": "省略入声 k 尾的输入匹配带尾形式",
-          "origin": {
-            "kind": "explicit"
-          }
-        },
-        {
-          "id": "F089",
-          "match": [
-            "fungcen",
-            "t",
-            "p"
-          ],
-          "intent": "入声 t/p 尾互兼容",
           "origin": {
             "kind": "explicit"
           }
