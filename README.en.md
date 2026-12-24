@@ -247,7 +247,9 @@ The input method provides two parallel schemes: the first scheme (Han-Pinyin sty
 
 The general Gon(Gan) romanisation (gon-pin) first scheme used by this project represents Gon(Gan) pronunciation while keeping its spellings as close as practical to Hanyu Pinyin for everyday input.
 
-The Proto-Gan IPA listed here is adapted from W. South Coblin’s reconstruction of Proto-Gan. However, the specific “reconstructed phonetic values” of an ancient language are in fact meaningless; the sound categories themselves are what have reference value. Readers should be aware of this.
+The IPA correspondences here are simply those used in the regional dictionaries, and should not be regarded as a synchronic phonology fixed to a precise time and place. For input-method purposes, the IPA for a region may include both older and newer layers, and may also accommodate some compatible regional variant readings.
+
+In addition, the Proto-Gan IPA listed here is adapted from W. South Coblin’s reconstruction of Proto-Gan. However, the specific “reconstructed phonetic values” of an ancient language are in fact meaningless; the sound categories themselves are what have reference value. Readers should be aware of this.
 
 #### Initials
 
