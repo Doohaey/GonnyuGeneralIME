@@ -1739,6 +1739,42 @@
           "origin": {
             "kind": "linguistic"
           }
+        },
+        {
+          "id": "F335",
+          "match": [
+            "jingon",
+            "n",
+            "l"
+          ],
+          "intent": "吉安泥母洪音今读来母，输入 n 匹配 l；限登记前缀",
+          "origin": {
+            "kind": "linguistic"
+          }
+        },
+        {
+          "id": "F336",
+          "match": [
+            "xyucuenn",
+            "n",
+            "l"
+          ],
+          "intent": "遂川泥母洪音今读来母，输入 n 匹配 l；限登记前缀",
+          "origin": {
+            "kind": "linguistic"
+          }
+        },
+        {
+          "id": "F337",
+          "match": [
+            "ciangngondengnien",
+            "n",
+            "l"
+          ],
+          "intent": "靖安中源泥母洪音今读来母，输入 n 匹配 l；限登记前缀",
+          "origin": {
+            "kind": "linguistic"
+          }
         }
       ]
     }
@@ -1864,7 +1900,10 @@
         "F310",
         "F311",
         "F312",
-        "F313"
+        "F313",
+        "F335",
+        "F336",
+        "F337"
       ]
     },
     {

@@ -125,6 +125,24 @@ fn n_l_hong_fuzzy_rules_are_scoped_to_registered_prefixes() {
             &["nai", "nung", "nen", "nin", "nong"],
             &["ni", "nian", "niong"],
         ),
+        (
+            "jingon",
+            &["na", "nan", "nau", "nen", "no", "nu", "nung", "nuêi", "nê"],
+            &["ni", "niên", "nyu"],
+        ),
+        (
+            "xyucuenn",
+            &["na", "nae", "nann", "neng", "no", "nu", "nuênn", "nê", "nô"],
+            &["ni", "ninn", "nyu", "niênn"],
+        ),
+        (
+            "ciangngondengnien",
+            &[
+                "na", "nai", "nan", "nau", "nen", "neng", "no", "nom", "nong", "nou", "nu", "nêi",
+                "nêng",
+            ],
+            &["ni", "niam", "nin"],
+        ),
     ];
     for (region, positives, negatives) in cases {
         let map = FuzzyMap::load_tsv_for_region(fuzzy_path(), region).expect("load regional rules");

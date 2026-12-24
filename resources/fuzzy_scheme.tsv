@@ -132,3 +132,6 @@ protogom	coda		t			syllable-final	false	true	fallback		自动生成：完整音�
 protogom	coda	k	p			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 protogom	coda	k	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
 protogom	coda	p	t			syllable-final	true	true	secondary		自动生成：完整音系检测到两种入声韵尾，允许互相模糊	none
+jingon	onset	n	l		南	syllable-initial	false	false	primary	na,nen,no,nu,nê	吉安泥母洪音今读来母，输入 n 匹配 l；限登记前缀	none
+xyucuenn	onset	n	l		南	syllable-initial	false	false	primary	na,neng,no,nu,nê,nô	遂川泥母洪音今读来母，输入 n 匹配 l；限登记前缀	none
+ciangngondengnien	onset	n	l		南	syllable-initial	false	false	primary	na,nen,neng,no,nu,nêi,nêng	靖安中源泥母洪音今读来母，输入 n 匹配 l；限登记前缀	none
