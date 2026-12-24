@@ -484,7 +484,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 | uenn | - | - | - | - | - | - | - | - | - | [ũɛ̃] | - | - | - | - | un (after initial, one-way) |  |
 | ung | [uŋ] | [uŋ] | [uŋ] | [uŋ] | [uŋ] | - | [uŋ] | [uŋ] | [uŋ] | - | - | [uŋ] | - | [uŋ] | — |  |
 | uang | [uɑŋ] | [uɑŋ] | [uɑŋ] | [uɑŋ] | - | [uɑŋ] | [uɑŋ] | - | [uɑŋ] | [uɑ̃ŋ] | [uɑŋ] | [uɑŋ] | [uaŋ] | [uaŋ] | - |  |
-| uong | [uoŋ] or [uɔŋ] | [uoŋ] | [uɔŋ] | [uoŋ] | - | - | [uɔŋ] | [uɔŋ] | [uoŋ] | [uɔ̃ŋ] | [uɔŋ] | [uɔŋ] | [uɔŋ] | [uoŋ] | uon (Yikyan) |  |
+| uong | [uɔŋ] | [uoŋ] | [uɔŋ] | [uoŋ] | - | - | [uɔŋ] | [uɔŋ] | [uoŋ] | [uɔ̃ŋ] | [uɔŋ] | [uɔŋ] | [uɔŋ] | [uoŋ] | uon (Yikyan) |  |
 | ueng | - | - | - | - | - | - | - | [ueŋ] | - | - | [ueŋ] | - | - | [ueŋ] | — |  |
 | ut | [ut] | - | - | [ut] | [ut] | - | - | - | - | - | - | - | - | [ut] | - |  |
 | uat | [uat] | - | - | [uat] | - | - | - | - | - | - | - | [uat] | [uat] | [uat] | - |  |
