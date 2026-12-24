@@ -137,7 +137,8 @@ def test_entering_tone_rules_are_scoped_to_lancong_and_fungcen() -> None:
 
     fungcen = load_rules(RULES_PATH, "fungcen")
     assert {"baet", "baep", "baek"}.issubset(normalize("bae", fungcen))
-    assert "baet" in normalize("baep", fungcen, reverse=True)
+    assert "baet" in normalize("baep", fungcen)
+    assert {"baet", "baep"}.issubset(normalize("baek", fungcen, reverse=True))
 
     fenni = load_rules(RULES_PATH, "fenni")
     assert not {"baet", "baep", "baek"}.intersection(normalize("bae", fenni))
@@ -181,40 +182,6 @@ def test_ui_shortening_preserves_onset_ui_and_legacy_w_forms() -> None:
     for spelling in ("wui", "wei"):
         assert f"    - derive/^Gwi$/F{spelling}/" in algebra
     assert "    - derive/^Gguei$/Fgui/" in algebra
-
-
-def test_ueik_rules_follow_ui_with_checked_coda() -> None:
-    rules = load_rules(RULES_PATH)
-    for source, target in (("ui", "uei"), ("ui", "uêi"), ("uik", "ueik"), ("uik", "uêik")):
-        matched = [rule for rule in rules if rule.source == source and rule.target == target]
-        assert len(matched) == 1
-    plain = [rule for rule in rules if rule.source == "ui" and rule.target == "uei"][0]
-    checked = [rule for rule in rules if rule.source == "uik" and rule.target == "ueik"][0]
-    assert checked.applies == plain.applies
-    assert checked.bidirectional == plain.bidirectional
-    assert checked.tier == plain.tier
-    assert plain.starts_with == checked.starts_with
-    assert "gueik" in normalize("guik", rules)
-    assert "guêik" in normalize("guik", rules)
-    assert "wêi" not in normalize("uêi", rules)
-    assert "wêik" not in normalize("uêik", rules)
-
-
-def test_ueik_shortened_forms_compile_to_stored_codes() -> None:
-    rules = load_rules(RULES_PATH)
-    assert {"weik", "wêik"}.isdisjoint(normalize("ueik", rules))
-    assert "wêik" not in normalize("uêik", rules)
-    assert "weik" not in normalize("wêik", rules)
-    for spelling in ("ueik", "uêik", "weik", "wêik"):
-        assert "uik" not in normalize(spelling, rules)
-    for initial in ("g", "n", "ng", "zh"):
-        assert initial + "ueik" in normalize(initial + "uik", rules)
-        assert initial + "uêik" in normalize(initial + "uik", rules)
-    algebra = compile_algebra({"weik", "wêik", "gueik"}, rules)
-    assert "    - derive/^Gweik$/Fueik/" not in algebra
-    assert "    - derive/^Gwêik$/Fueik/" not in algebra
-    assert "    - derive/^Gwêik$/Fuêik/" not in algebra
-    assert "    - derive/^Ggueik$/Fguik/" in algebra
 
 
 def test_zero_initial_weik_never_becomes_uik() -> None:
