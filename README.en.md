@@ -1,4 +1,4 @@
-# GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method | GonPin · KomPhin
+# GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method | General Kom Romanisation (GKR)
 
 [简体中文](README.md) | **English**
 
@@ -47,7 +47,7 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
     - [Linux Fcitx5](#linux-fcitx5)
     - [Rime](#rime)
     - [Input settings](#input-settings)
-  - [The General Gon-pin Romanisation](#the-general-gon-pin-romanisation)
+  - [The General Gon-pin Romanisation (GKR)](#the-general-gon-pin-romanisation-gkr)
     - [GonPin (First scheme, Han-Pinyin style)](#gonpin-first-scheme-han-pinyin-style)
       - [Initials](#initials)
         - [Initial segments](#initial-segments)
@@ -237,15 +237,15 @@ Disabling fuzzy matching suspends its three child options while preserving their
 | Rime | Open the front end’s schema menu and select a switch or reading mode. |
 | Native Linux Fcitx5 | Install the `gonnyu` (GonPin, first scheme, Han-Pinyin style) or `gonnyu_II` (KomPhin, second scheme, Compositional) input method; there is no runtime scheme switch. |
 
-## The General Gon-pin Romanisation
+## The General Gon-pin Romanisation (GKR)
 
-The system aims to cover phonemes across localities, represents necessary phonemic contrasts, and provides consistent notation for nasalised finals and voiced consonants in some Gon(Gan) varieties. To accommodate mergers in newer varieties and facilitate input, it does not attempt to transcribe every phonetic detail, such as breathy or slack phonation, and merges sound values that are not contrastive within a locality or occur as alternative pronunciations.
+General Kom Romanisation (GKR), the general Gon(Gan) romanisation designed by this project, aims to cover phonemes across localities, represents necessary phonemic contrasts, and provides consistent notation for nasalised finals and voiced consonants in some Gon(Gan) varieties. To accommodate mergers in newer varieties and facilitate input, it does not attempt to transcribe every phonetic detail, such as breathy or slack phonation, and merges sound values that are not contrastive within a locality or occur as alternative pronunciations.
 
-The input method provides two parallel schemes: GonPin (first scheme, Han-Pinyin style) and KomPhin (second scheme, Compositional). They can be switched in Input settings.
+GKR provides two parallel schemes: GonPin (first scheme, Han-Pinyin style) and KomPhin (second scheme, Compositional). They can be switched in Input settings.
 
 ### GonPin (First scheme, Han-Pinyin style)
 
-The general Gon(Gan) romanisation (gon-pin) first scheme, GonPin, represents Gon(Gan) pronunciation while keeping its spellings as close as practical to Hanyu Pinyin for everyday input.
+The general Gon(Gan) romanisation (GKR) first scheme, GonPin, represents Gon(Gan) pronunciation while keeping its spellings as close as practical to Hanyu Pinyin for everyday input.
 
 The IPA correspondences here are simply those used in the regional dictionaries, and should not be regarded as a synchronic phonology fixed to a precise time and place. For input-method purposes, the IPA for a region may include both older and newer layers, and may also accommodate some compatible regional variant readings.
 
