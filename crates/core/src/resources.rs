@@ -101,30 +101,6 @@ where
     Ok(tone_classes)
 }
 
-#[cfg(test)]
-mod tests {
-    use super::RegionConfig;
-
-    fn config_with_tone_marker(marker: &str) -> String {
-        format!(
-            "[region]\nid = \"test\"\nname_zh = \"测试\"\nstatus = \"active\"\n\n[tone_classes]\n\"{marker}\" = {{ name = \"测试\", value = \"1\" }}\n"
-        )
-    }
-
-    #[test]
-    fn tone_class_markers_accept_digits_with_optional_star() {
-        assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker("1")).is_ok());
-        assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker("5*")).is_ok());
-    }
-
-    #[test]
-    fn tone_class_markers_reject_other_forms() {
-        for marker in ["*", "1**", "1a", "a1"] {
-            assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker(marker)).is_err());
-        }
-    }
-}
-
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct RegionResource {
     pub entry: RegionEntry,
@@ -291,4 +267,28 @@ pub fn load_region_from_manifest(
         config,
         root: region_root,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::RegionConfig;
+
+    fn config_with_tone_marker(marker: &str) -> String {
+        format!(
+            "[region]\nid = \"test\"\nname_zh = \"测试\"\nstatus = \"active\"\n\n[tone_classes]\n\"{marker}\" = {{ name = \"测试\", value = \"1\" }}\n"
+        )
+    }
+
+    #[test]
+    fn tone_class_markers_accept_digits_with_optional_star() {
+        assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker("1")).is_ok());
+        assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker("5*")).is_ok());
+    }
+
+    #[test]
+    fn tone_class_markers_reject_other_forms() {
+        for marker in ["*", "1**", "1a", "a1"] {
+            assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker(marker)).is_err());
+        }
+    }
 }
