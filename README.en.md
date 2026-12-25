@@ -24,7 +24,7 @@ Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fu
 ## Release 1.4.3
 
 - feat: Add n→l fuzzy input rules for Jingon, Xyucuenn and Ciangngondengnien.
-- fix: Normalize Fungcen yueo→yuo, Sinyi ok values, Lancong uong and entering-tone IPA, and remove unused finals.
+- fix: Normalize scheme-1 yueo→yuo, Sinyi ok values, Lancong uong and entering-tone IPA, and remove unused finals.
 - data: Clean low-frequency fragment entries, low-meaning surname entries, quantity fragments and duplicate entries for Fenni and Lancong.
 - data: Systematically correct Lancong polyphone register readings, old/new and base/alternate pairings and cascaded word readings; revise homophone alignment, Mandarin counterpart and synonym links, and add new entries.
 - data: Correct readings, IPA, tones and regional syllable configuration across regions, and refine Goungon register readings and related annotations.
