@@ -237,11 +237,13 @@ Disabling fuzzy matching suspends its three child options while preserving their
 | Rime | Open the front end’s schema menu and select a switch or reading mode. |
 | Native Linux Fcitx5 | Install the `gonnyu` (GonPin, first scheme, Han-Pinyin style) or `gonnyu_II` (KomPhin, second scheme, Compositional) input method; there is no runtime scheme switch. |
 
-## The General Gon-pin Romanisation (GKR)
+## The General Kom Romanisation (GKR)
 
 General Kom Romanisation (GKR), the general Gon(Gan) romanisation designed by this project, aims to cover phonemes across localities, represents necessary phonemic contrasts, and provides consistent notation for nasalised finals and voiced consonants in some Gon(Gan) varieties. To accommodate mergers in newer varieties and facilitate input, it does not attempt to transcribe every phonetic detail, such as breathy or slack phonation, and merges sound values that are not contrastive within a locality or occur as alternative pronunciations.
 
-GKR provides two parallel schemes: GonPin (first scheme, Han-Pinyin style) and KomPhin (second scheme, Compositional). They can be switched in Input settings.
+During design, GKR examined the phonology of more than two hundred Gan-speaking localities documented by phonological or character-list data, drawing on sources such as the *Nanchang Fangyan Cidian*, the *Lichuan Fangyan Cidian*, the Hanzi Yindian character-list database, the *Gazetteer of the Dialects of Jiangxi Province*, and local county gazetteers, to avoid merging genuine phonemic contrasts at a given time and locality.
+
+GKR provides two parallel schemes: GonPin (first scheme, Han-Pinyin style) and KomPhin (second scheme, Compositional). They can be switched in Input settings. The first scheme simplifies phonemic representation without merging synchronic contrasts within a locality, while the second scheme provides a more phonetically precise pure-ASCII representation.
 
 ### GonPin (First scheme, Han-Pinyin style)
 
