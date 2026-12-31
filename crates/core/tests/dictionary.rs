@@ -120,7 +120,7 @@ fn lookup_by_dialect_pinyin() {
     );
     let path = write_fixture("lookup.tsv", &body);
     let dictionary = Dictionary::load_tsv(&path).expect("load dictionary");
-    assert_eq!(dictionary.by_dialect_pinyin("min4").len(), 3);
+    assert_eq!(dictionary.by_dialect_pinyin("min5").len(), 3);
 }
 
 #[test]
@@ -186,8 +186,8 @@ fn runtime_cache_preserves_final_lookup_indexes() {
             .collect::<Vec<_>>()
     };
     assert_eq!(
-        texts(loaded.by_dialect_pinyin("tot6")),
-        texts(dictionary.by_dialect_pinyin("tot6"))
+        texts(loaded.by_dialect_pinyin("tot7")),
+        texts(dictionary.by_dialect_pinyin("tot7"))
     );
     assert_eq!(
         texts(loaded.by_mandarin_pinyin("tuo1")),

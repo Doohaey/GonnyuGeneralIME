@@ -7,10 +7,10 @@ status = "active"
 1 = { name = "阴平", value = "42" }
 2 = { name = "阳平", value = "24" }
 3 = { name = "上声", value = "213" }
-4 = { name = "阴去", value = "445" }
-5 = { name = "阳去", value = "21" }
-6 = { name = "阴入", value = "5" }
-7 = { name = "阳入", value = "1/2" }
+5 = { name = "阴去", value = "445" }
+6 = { name = "阳去", value = "21" }
+7 = { name = "阴入", value = "5" }
+8 = { name = "阳入", value = "1/2" }
 
 [phonology]
 editor_hat_e = true

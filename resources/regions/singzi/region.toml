@@ -7,10 +7,10 @@ status = "active"
 1 = { name = "阴平", value = "33" }
 2 = { name = "阳平", value = "213" }
 3 = { name = "上声", value = "42" }
-4 = { name = "阴去甲", value = "34" }
-"4*" = { name = "阴去乙", value = "324" }
-5 = { name = "阳去", value = "21" }
-6 = { name = "入声", value = "35" }
+5 = { name = "阴去甲", value = "34" }
+"5*" = { name = "阴去乙", value = "324" }
+6 = { name = "阳去", value = "21" }
+7 = { name = "入声", value = "35" }
 
 [ipa_tone_map]
 0 = 0
@@ -20,6 +20,7 @@ status = "active"
 4 = 4
 5 = 5
 6 = 6
+7 = 7
 
 [ipa_initial_map]
 "b" = "bb"

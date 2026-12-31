@@ -1,4 +1,4 @@
-use crate::dictionary::{distinct_mandarin_words, split_list_values, Dictionary};
+use crate::dictionary::{distinct_mandarin_words, split_list_values, strip_tone, Dictionary};
 use serde::Deserialize;
 use std::collections::{HashMap, HashSet};
 use std::error::Error;
@@ -505,15 +505,6 @@ fn reading_segments(reading: &str) -> Vec<&str> {
         .split(|character: char| character == '\'' || character.is_ascii_whitespace())
         .filter(|item| !item.is_empty())
         .collect()
-}
-
-fn strip_tone(value: &str) -> &str {
-    if let Some(last) = value.chars().last() {
-        if last.is_ascii_digit() {
-            return &value[..value.len() - last.len_utf8()];
-        }
-    }
-    value
 }
 
 #[cfg(test)]

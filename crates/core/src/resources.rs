@@ -91,8 +91,8 @@ where
 {
     let tone_classes = BTreeMap::<String, ToneClass>::deserialize(deserializer)?;
     for marker in tone_classes.keys() {
-        let digits = marker.strip_suffix('*').unwrap_or(marker);
-        if digits.is_empty() || !digits.chars().all(|character| character.is_ascii_digit()) {
+        let digit = marker.strip_suffix('*').unwrap_or(marker);
+        if digit.len() != 1 || !digit.starts_with(|character: char| character.is_ascii_digit()) {
             return Err(serde::de::Error::custom(format!(
                 "invalid tone class marker {marker}"
             )));
@@ -287,7 +287,7 @@ mod tests {
 
     #[test]
     fn tone_class_markers_reject_other_forms() {
-        for marker in ["*", "1**", "1a", "a1"] {
+        for marker in ["*", "1**", "1a", "a1", "33", "10*"] {
             assert!(toml::from_str::<RegionConfig>(&config_with_tone_marker(marker)).is_err());
         }
     }
