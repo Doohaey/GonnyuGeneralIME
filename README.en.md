@@ -607,7 +607,7 @@ The Sinyi (Yushui, Xinyu City) dictionary uses the following tone markers:
 | 8 | yang checked | 3 |
 | 9 | high rising | 36 |
 
-Yin departing, yang checked, and high rising occur around Shuibei. In the other areas, yang checked merged with yin checked (A or B, depending on aspiration); high rising is equivalent to yin level B. Yin departing merged with yang level in the urban area, whilst in other rural areas, it became a free variant between yang level and yang departing.
+Yin departing, yang checked, and high rising occur around Shuibei. In the other areas, yang checked merged with yin checked (A or B, depending on aspiration); yin departing divided into yang level if the character is aspirated and into yang departing if not; high rising is equivalent to yin level B.
 
 ##### Songau (Shanggao)
 
