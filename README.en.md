@@ -545,212 +545,38 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 
 #### Tones
 
-`0` denotes the neutral tone.
+`0` denotes the neutral tone. A marker with `*` is a secondary tone; where starred and unstarred markers contrast, the unstarred marker is the full tone and the starred marker is the secondary tone. “—” means the region has no such tone category or pitch value.
 
-##### Lancong (Nanchang)
+| Marker | Lancong | Fungcen | Diqien | Sinyi | Songau | Seusong | Jingon | Yikyan-Henfeng | Jisuibaedu | Xyucuenn | Singzï | Goungon (literature/source data) | Goungon (project interpretation) | Ciangngondengniên | Protogom |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | yin level 42 | yin level 35 | yin level 22 | yin level A 45 | yin level 31 | yin level 22 | yin level 334 | yin level 44 | yin level 44 | yin level 52 | yin level 33 | yin level 35 | yin level 25 | yin level 42 | yin level — |
+| 1* | — | — | — | yin level B 24 | — | — | — | — | — | — | — | — | — | — | — |
+| 2 | yang level 24 | yang level 33 | yang level 35 | yang level 31 | yang level 24 | yang level 35 | yang level 11 | yang level 24 | yang level 53 | yang level 22 | yang level 213 | yang level 13 | yang level 213 | yang level 13 | yang level — |
+| 3 | rising 213 | rising 31 | rising 44 | rising 213 | rising 213 | rising 51 | rising 53 | rising 42 | rising 213 | yin rising 21 | rising 42 | rising 42 | rising 42 | rising 35 | yin rising — |
+| 4 | — | — | — | — | — | — | — | — | — | yang rising 25 | — | — | — | — | yang rising — |
+| 5 | yin departing 44(5) | departing 213 | yin departing 53 | yin departing 33 | departing 51 | yin departing 21 | departing 214 | yin departing 35 | departing 31 | departing A 215 | yin departing A 34 | yin departing 33 | yin departing 33 | yin departing 44 | yin departing — |
+| 5* | — | — | — | — | — | — | — | — | — | departing B 55 | yin departing B 324 | — | — | — | — |
+| 6 | yang departing 21 | — | yang departing 13 | yang departing 11 | — | yang departing 314 | — | yang departing 21 | — | — | yang departing 21 | yang departing 11 | yang departing 11 | yang departing 22 | yang departing — |
+| 7 | yin checked 5 | yin checked 1 | yin checked 3 | yin checked A 5 | checked 4 | checked 55 | — | yin checked 5 | — | checked 5 | checked 35 | yin checked 5 | yin checked 3 | yin checked 5 | yin checked — |
+| 7* | — | — | — | yin checked B 24 | — | — | — | — | — | — | — | — | — | — | — |
+| 8 | yang checked 1 or 2 | yang checked 5 | yang checked 5 | yang checked 3 | — | — | — | yang checked 4 | — | — | — | yang checked 1 | yang checked 1 | yang checked 2 | yang checked — |
+| 9 | — | — | — | high rising 36 | — | — | high rising 35 | — | — | — | — | — | — | — | — |
 
-The Lancong (Nanchang) dictionary uses seven tone markers:
+**Notes**
 
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 42 |
-| 2 | yang level | 24 |
-| 3 | rising | 213 |
-| 5 | yin departing | 44(5) |
-| 6 | yang departing | 21 |
-| 7 | yin checked | 5 |
-| 8 | yang checked | 1 or 2 |
+- **Lancong (Nanchang)**: When yin departing syllables are aspirated, their pitch value approaches that of rising.
+- **Sinyi (Xinyu City)**: Yin departing, yang checked, and high rising occur around Shuibei. In the other areas, yang checked merged with yin checked (A or B, depending on aspiration); yin departing divided into yang level if the character is aspirated and into yang departing if not; high rising is equivalent to yin level B.
+- **Goungon**: Goungon tones are shown under the same tone markers with separate columns for literature and source-data notation and the project's interpretation. The source-data column retains the dictionary source's pitch values. The project's interpretation was proposed by the Goungon dictionary contributor from auditory observations, experimental phonetic measurements, and comparison with the literature.
 
-When yin departing syllables are aspirated, their pitch value approaches that of rising.
+  The Goungon dictionary contributor supplied the following two sets of measurements. The table gives measured values. In the first set, yang level and rising were originally notated as 213 and 42; in the second set, yang level was originally notated as 13.
 
-##### Fungcen (Fengcheng)
+  | Measurement | Yin level | Yang level | Rising | Yin departing | Yang departing | Yin checked | Yang checked |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | Set 1 | 25 | 112 | 41 | 33 | 11 | 3 | 1 |
+  | Set 2 | 25 | 12 | 41 | 33 | 11 | 3 | 1 |
 
-The Fungcen (Fengcheng) dictionary uses six tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 35 |
-| 2 | yang level | 33 |
-| 3 | rising | 31 |
-| 5 | departing | 213 |
-| 7 | yin checked | 1 |
-| 8 | yang checked | 5 |
-
-##### Diqien (Lichuan)
-
-The Diqien (Lichuan) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 22 |
-| 2 | yang level | 35 |
-| 3 | rising | 44 |
-| 5 | yin departing | 53 |
-| 6 | yang departing | 13 |
-| 7 | yin checked | 3 |
-| 8 | yang checked | 5 |
-
-##### Sinyi (Xinyu City)
-
-The Sinyi (Yushui, Xinyu City) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level A | 45 |
-| 1* | yin level B | 24 |
-| 2 | yang level | 31 |
-| 3 | rising | 213 |
-| 5 | yin departing | 33 |
-| 6 | yang departing | 11 |
-| 7 | yin checked A | 5 |
-| 7* | yin checked B | 24 |
-| 8 | yang checked | 3 |
-| 9 | high rising | 36 |
-
-Yin departing, yang checked, and high rising occur around Shuibei. In the other areas, yang checked merged with yin checked (A or B, depending on aspiration); yin departing divided into yang level if the character is aspirated and into yang departing if not; high rising is equivalent to yin level B.
-
-##### Songau (Shanggao)
-
-The Songau (Shanggao) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 31 |
-| 2 | yang level | 24 |
-| 3 | rising | 213 |
-| 5 | departing | 51 |
-| 7 | checked | 4 |
-
-##### Seusong (Susong)
-
-The Seusong (Susong) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 22 |
-| 2 | yang level | 35 |
-| 3 | rising | 51 |
-| 5 | yin departing | 21 |
-| 6 | yang departing | 314 |
-| 7 | checked | 55 |
-
-##### Jingon (Jian City)
-
-The Jingon (Jian City) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 334 |
-| 2 | yang level | 11 |
-| 3 | rising | 53 |
-| 5 | departing | 214 |
-| 9 | high rising | 35 |
-
-##### Yikyan-Henfeng (Yiyang-Hengfeng)
-
-The Yikyan-Henfeng (Yiyang-Hengfeng) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 44 |
-| 2 | yang level | 24 |
-| 3 | rising | 42 |
-| 5 | yin departing | 35 |
-| 6 | yang departing | 21 |
-| 7 | yin checked | 5 |
-| 8 | yang checked | 4 |
-
-##### Jisuibaedu (Jishuibadou)
-
-The Jisuibaedu (Jishuibadou) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 44 |
-| 2 | yang level | 53 |
-| 3 | rising | 213 |
-| 5 | departing | 31 |
-
-##### Xyucuênn (Suichuan)
-
-The Xyucuênn (Suichuan) dictionary uses the following tone markers:
-
-| Marker | Tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 52 |
-| 2 | yang level | 22 |
-| 3 | yin rising | 21 |
-| 4 | yang rising | 25 |
-| 5 | departing A | 215 |
-| 5* | departing B | 55 |
-| 7 | checked | 5 |
-
-##### Singzï (Xingzi)
-
-The Singzï (Xingzi) dictionary uses the following tone markers:
-
-| Marker | Traditional tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 33 |
-| 2 | yang level | 213 |
-| 3 | rising | 42 |
-| 5 | yin departing A | 34 |
-| 5* | yin departing B | 324 |
-| 6 | yang departing | 21 |
-| 7 | checked | 35 |
-
-##### Goungon (Goungon)
-
-Goungon tones are shown under the same tone markers with separate columns for literature and source-data notation and the project's interpretation. The source-data column retains the dictionary source's pitch values. The project's interpretation was proposed by the Goungon dictionary contributor from auditory observations, experimental phonetic measurements, and comparison with the literature.
-
-| Marker | Traditional tone category | Literature and source-data pitch value | Project interpretation |
-| --- | --- | --- | --- |
-| 1 | yin level | 35 | 25 |
-| 2 | yang level | 13 | 213 |
-| 3 | rising | 42 | 42 |
-| 5 | yin departing | 33 | 33 |
-| 6 | yang departing | 11 | 11 |
-| 7 | yin checked | 5 | 3 |
-| 8 | yang checked | 1 | 1 |
-
-The Goungon dictionary contributor supplied the following two sets of measurements. The table gives measured values. In the first set, yang level and rising were originally notated as 213 and 42; in the second set, yang level was originally notated as 13.
-
-| Measurement | Yin level | Yang level | Rising | Yin departing | Yang departing | Yin checked | Yang checked |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Set 1 | 25 | 112 | 41 | 33 | 11 | 3 | 1 |
-| Set 2 | 25 | 12 | 41 | 33 | 11 | 3 | 1 |
-
-The contributor also reports alternative literature notations of 213 for yang level, 44 or 55 for yin departing, 22 or 33 for yang departing, 4 or 3 for yin checked, and 2 or 3 for yang checked. Repeated measurements gave 12 or 112 for yang level, with the rise remaining below level 3; 41 or 42 for the rising tone; and usually 3, approaching level 4, for yin checked. Yang checked was also measured as 21 with a falling contour.
-
-
-##### Ciangngondengniên (Jinganzhongyuan)
-
-The Ciangngondengniên (Jinganzhongyuan) dictionary uses the following tone markers:
-
-| Marker | Traditional tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | 42 |
-| 2 | yang level | 13 |
-| 3 | rising | 35 |
-| 5 | yin departing | 44 |
-| 6 | yang departing | 22 |
-| 7 | yin checked | 5 |
-| 8 | yang checked | 2 |
-
-#### Protogom (Protogom)
-
-The Protogom (Protogom) dictionary uses the following tone markers:
-
-| Marker | Traditional tone category | Pitch value |
-| --- | --- | --- |
-| 1 | yin level | — |
-| 2 | yang level | — |
-| 3 | yin rising | — |
-| 4 | yang rising | — |
-| 5 | yin departing | — |
-| 6 | yang departing | — |
-| 7 | yin checked | — |
-| 8 | yang checked | — |
+  The contributor also reports alternative literature notations of 213 for yang level, 44 or 55 for yin departing, 22 or 33 for yang departing, 4 or 3 for yin checked, and 2 or 3 for yang checked. Repeated measurements gave 12 or 112 for yang level, with the rise remaining below level 3; 41 or 42 for the rising tone; and usually 3, approaching level 4, for yin checked. Yang checked was also measured as 21 with a falling contour.
+- **Protogom**: This is a reconstructed system and has no concrete pitch values.
 
 ### KomPhin (Second scheme, Compositional)
 
