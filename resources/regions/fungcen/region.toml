@@ -7,9 +7,9 @@ status = "active"
 1 = { name = "阴平", value = "35" }
 2 = { name = "阳平", value = "33" }
 3 = { name = "上声", value = "31" }
-4 = { name = "去声", value = "213" }
-5 = { name = "阴入", value = "1" }
-6 = { name = "阳入", value = "5" }
+5 = { name = "去声", value = "213" }
+7 = { name = "阴入", value = "1" }
+8 = { name = "阳入", value = "5" }
 
 [ipa_final_map]
 "ɨn" = "en"

@@ -7,10 +7,10 @@ status = "active"
 1 = { name = "阴平", value = "22" }
 2 = { name = "阳平", value = "35" }
 3 = { name = "上声", value = "44" }
-4 = { name = "阴去", value = "53" }
-5 = { name = "阳去", value = "13" }
-6 = { name = "阴入", value = "3" }
-7 = { name = "阳入", value = "5" }
+5 = { name = "阴去", value = "53" }
+6 = { name = "阳去", value = "13" }
+7 = { name = "阴入", value = "3" }
+8 = { name = "阳入", value = "5" }
 
 [phonology]
 syllables = "phonology/syllables.jsonl"

@@ -7,17 +7,17 @@ status = "active"
 1 = { name = "阴平", value = "334" }
 2 = { name = "阳平", value = "11" }
 3 = { name = "上声", value = "53" }
-4 = { name = "去声", value = "214" }
-5 = { name = "高升调", value = "35" }
+5 = { name = "去声", value = "214" }
+9 = { name = "高升调", value = "35" }
 
 [ipa_tone_map]
 0 = 0
 1 = 1
 2 = 2
 3 = 3
-5 = 4
-6 = 4
-9 = 5
+5 = 5
+6 = 5
+9 = 9
 
 [ipa_final_map]
 "əŋ" = "eng"

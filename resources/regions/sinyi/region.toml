@@ -8,11 +8,12 @@ status = "active"
 "1*" = { name = "阴平乙", value = "24" }
 2 = { name = "阳平", value = "31" }
 3 = { name = "上声", value = "213" }
-4 = { name = "去声甲", value = "11" }
-"4*" = { name = "去声乙", value = "33" }
-5 = { name = "阴入甲", value = "5" }
-"5*" = { name = "阴入乙", value = "24" }
-6 = { name = "阳入", value = "3" }
+5 = { name = "阴去", value = "33" }
+6 = { name = "阳去", value = "11" }
+7 = { name = "阴入甲", value = "5" }
+"7*" = { name = "阴入乙", value = "24" }
+8 = { name = "阳入", value = "3" }
+9 = { name = "高升调", value = "36" }
 
 [phonology]
 syllables = "phonology/syllables.jsonl"
