@@ -566,7 +566,7 @@ With no initial consonant, namely u-initial: prepend w when u is the only vowel;
 
 **Notes**
 
-- **Lancong (Nanchang)**: When yin departing syllables are aspirated, their pitch value approaches that of rising.
+- **Lancong (Nanchang)**: Aspiration-conditioned tone splitting is present. When yin departing syllables are aspirated, their pitch value tends to merge with that of rising. When yang level syllables are unaspirated, their pitch value approaches merging with that of yin departing.
 - **Sinyi (Xinyu City)**: Yin departing, yang checked, and high rising occur around Shuibei. In the other areas, yang checked merged with yin checked (A or B, depending on aspiration); yin departing divided into yang level if the character is aspirated and into yang departing if not; high rising is equivalent to yin level B.
 - **Goungon**: Goungon tones are shown under the same tone markers with separate columns for literature and source-data notation and the project's interpretation. The source-data column retains the dictionary source's pitch values. The project's interpretation was proposed by the Goungon dictionary contributor from auditory observations, experimental phonetic measurements, and comparison with the literature.
 
