@@ -21,14 +21,16 @@ Currently supports: **Lancong (Nanchang), Fenni (Fenyi), Fungcen (Fengcheng), Di
 
 Rime schema repositories are available for Lancong (Nanchang), Fenni (Fenyi), Fungcen, Yikyan-Henfeng, Sinyi (Xinyu), and Goungon (Gao'an). Other installation options are available in the [Installation](#installation) section below.
 
-## Release 1.4.4
+## Release 1.4.5
 
-- feat: Additions to the Lancong dictionary.
+- feat: Unify Gon-pin and IPA tone numbering across all regions to universal 1-9 markers, including marker 9.
+- docs: Consolidate first-scheme tone tables into a regional master table and update the tutorial accordingly.
+- data: Revise readings, character usage, literary/colloquial distinctions, and Mandarin counterpart links in the Lancong and Sinyi dictionaries.
 
 ## Contents
 
 - [GonnyuGeneralIME — A General Gon(Gan) Chinese Input Method](#gonnyugeneralime--a-general-gongan-chinese-input-method)
-  - [Release 1.4.4](#release-144)
+  - [Release 1.4.5](#release-145)
   - [Contents](#contents)
   - [Overview](#overview)
     - [What it provides](#what-it-provides)
