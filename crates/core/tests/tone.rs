@@ -11,7 +11,7 @@ fn lancong_tone_classes_parsed() {
     let yin_ping = tone_classes.get("1").expect("tone class 1 should exist");
     assert_eq!(yin_ping.name, "阴平");
     assert_eq!(yin_ping.value, "42");
-    let yang_ru = tone_classes.get("7").expect("tone class 7 should exist");
+    let yang_ru = tone_classes.get("8").expect("tone class 8 should exist");
     assert_eq!(yang_ru.name, "阳入");
     assert_eq!(yang_ru.value, "1/2");
 }

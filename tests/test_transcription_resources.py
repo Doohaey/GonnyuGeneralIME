@@ -17,7 +17,7 @@ def test_build_region_writes_core_lookup_tables(tmp_path: Path) -> None:
     assert gon[0] == "scheme1\tscheme2"
     assert "ba\tpa" in gon
     assert tone[0] == "scheme1\tscheme2"
-    assert "4\t5" in tone
+    assert "5\t5" in tone
     assert (target / "scheme2_map.tsv").read_text(encoding="utf-8").splitlines()[0] == "scheme2\tscheme1"
 
 

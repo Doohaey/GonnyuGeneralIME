@@ -75,7 +75,7 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
             );
             assert_eq!(
                 pipeline
-                    .retrieve("yang4niu4")
+                    .retrieve("yang5niu5")
                     .iter()
                     .any(|candidate| candidate.text == "放牛"),
                 relations
@@ -179,12 +179,12 @@ fn hot_options_filter_before_lookup_and_restore_original_candidates() {
         .all(|entry| !entry.new_old.starts_with('老')));
     assert!(pipeline
         .dictionary()
-        .by_dialect_pinyin("yi5")
+        .by_dialect_pinyin("yi6")
         .iter()
         .any(|entry| entry.headword.as_ref() == "义"));
     assert!(!pipeline
         .dictionary()
-        .by_dialect_pinyin("ni5")
+        .by_dialect_pinyin("ni6")
         .iter()
         .any(|entry| entry.headword.as_ref() == "义"));
     options.reading_mode = ReadingMode::Old;
@@ -211,26 +211,26 @@ fn wenbai_options_preserve_labels_and_independent_lookup_paths() {
     };
     pipeline.set_input_options(wenbai);
     assert!(pipeline
-        .retrieve("jiang1ji4")
+        .retrieve("jiang1ji5")
         .iter()
         .any(|candidate| candidate.text == "经济"));
     assert!(pipeline
-        .retrieve("len4kiêu3")
+        .retrieve("len5kiêu3")
         .iter()
         .any(|candidate| candidate.text == "人口"));
     wenbai.wenbai = false;
     pipeline.set_input_options(wenbai);
     assert!(!pipeline
-        .retrieve("jiang1ji4")
+        .retrieve("jiang1ji5")
         .iter()
         .any(|candidate| candidate.text == "经济"));
     assert!(!pipeline
         .dictionary()
-        .by_dialect_pinyin("len4kiêu3")
+        .by_dialect_pinyin("len5kiêu3")
         .iter()
         .any(|entry| entry.headword.as_ref() == "人口"));
     assert!(pipeline
-        .retrieve("jin1ji4")
+        .retrieve("jin1ji5")
         .iter()
         .any(|candidate| candidate.text == "经济"));
     let annotated = pipeline.retrieve("jin1");
@@ -260,13 +260,13 @@ fn wenbai_options_preserve_labels_and_independent_lookup_paths() {
     wenbai.fuzzy = false;
     pipeline.set_input_options(wenbai);
     assert!(!pipeline
-        .retrieve("jiang1ji4")
+        .retrieve("jiang1ji5")
         .iter()
         .any(|candidate| candidate.text == "经济"));
     wenbai.fuzzy = true;
     pipeline.set_input_options(wenbai);
     assert!(pipeline
-        .retrieve("jiang1ji4")
+        .retrieve("jiang1ji5")
         .iter()
         .any(|candidate| candidate.text == "经济"));
     pipeline.set_input_options(InputOptions::default());

@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+import tomllib
 
 from platforms.rime.build import (
     Entry,
@@ -32,7 +33,7 @@ RULES_PATH = Path(__file__).resolve().parents[1] / "resources" / "fuzzy_scheme.t
 def test_selected_modes_use_source_pairs_in_words_and_keep_only_selected_annotations() -> None:
     _, source = load_entries("lancong")
     source = [entry for entry in source if entry.word in {"义", "主义"}]
-    for mode, expected, excluded, label in (("new", "zu3 yi5", "老", "新"), ("old", "zu3 ni5", "新", "老")):
+    for mode, expected, excluded, label in (("new", "zu3 yi6", "老", "新"), ("old", "zu3 ni6", "新", "老")):
         entries = selected_entries(source, mode, True)
         assert next(entry.gan for entry in entries if entry.word == "主义") == expected
         assert all(not entry.new_old.startswith(excluded) for entry in entries)
@@ -210,7 +211,7 @@ def test_eo_accepts_only_standalone_o_one_way() -> None:
             forms = normalize("eo", rules, reverse=reverse)
             assert "o" not in forms and "e" not in forms
         dictionary = RULES_PATH.parent / "regions" / region / "dictionaries" / "chars.tsv"
-        yuo_readings = {reading.rstrip("01234567*")
+        yuo_readings = {reading.rstrip("0123456789*")
                         for line in dictionary.read_text(encoding="utf-8").splitlines()[1:]
                         for reading in line.split("\t")[2].split() if "yuo" in reading}
         for source in yuo_readings:
@@ -363,7 +364,7 @@ def test_yun_to_yung_compatibility_is_yikyan_only_and_one_way() -> None:
     for region in regions:
         rules = load_rules(RULES_PATH, region)
         for source, target in (("yun2", "yung"), ("jyun1", "jyung"),
-                               ("qyun5", "qyung"), ("xyun1", "xyung")):
+                               ("qyun6", "qyung"), ("xyun1", "xyung")):
             assert (target in normalize(source, rules)) == (region == "yikyan-henfeng")
             assert source[:-1] not in normalize(target, rules)
             assert source[:-1] not in normalize(target, rules, reverse=True)
@@ -396,10 +397,10 @@ def test_builds_rime_dictionary_annotations_and_relations(tmp_path: Path) -> Non
     assert "䁐牛\tGyang Gniu\t156320" in dictionary
     assert "䁐牛\tying niu\t156320" in dictionary
     annotations = (tmp_path / "lua/gannyu_lancong_annotations.bin").read_bytes()
-    assert "䁐牛yang4 niu4 [义]放牛".encode() in annotations
+    assert "䁐牛yang5 niu5 [义]放牛".encode() in annotations
     assert 'require("gannyu_annotation_store").open("gannyu_lancong")' in data
     assert '  ["我"] = "ngo3",' in data
-    assert '  ["们"] = "men4",' in data
+    assert '  ["们"] = "men5",' in data
     assert '  ["嗰"] = "go0",' in data
     assert 'single_character_frequencies' in data
     assert not any(
@@ -517,10 +518,10 @@ def test_rime_package_manifest_only_lists_packaged_files(tmp_path: Path) -> None
 
 def test_rime_mandarin_only_annotation_includes_dialect_reading() -> None:
     annotations, _, _ = build_metadata([
-        Entry("混混", "", "fen5 fen5", "hun4 hun4", "官", "", 100, "", ""),
+        Entry("混混", "", "fen6 fen6", "hun4 hun4", "官", "", 100, "", ""),
     ])
 
-    assert annotations["混混"] == "[少用] fen5 fen5"
+    assert annotations["混混"] == "[少用] fen6 fen6"
 
 
 def test_rime_heteronym_word_annotation_marks_only_second_reading() -> None:
@@ -530,12 +531,12 @@ def test_rime_heteronym_word_annotation_marks_only_second_reading() -> None:
         Entry("手心", "", "shou1 xin1", "", "赣", "", 100, "", ""),
         Entry("语", "", "yu3", "", "赣", "", 100, "", "新1"),
         Entry("语", "", "nyu3", "", "赣", "", 100, "", "老1"),
-        Entry("语言", "", "nyu3 nien4", "", "赣", "", 100, "", ""),
+        Entry("语言", "", "nyu3 nien5", "", "赣", "", 100, "", ""),
     ]
     new_old, heteronyms = build_new_old(entries)
 
     assert annotated_reading(entries[2], new_old, heteronyms) == "(shou1/[又]sou1) xin1"
-    assert annotated_reading(entries[5], new_old, heteronyms) == "([新]yu3/[老]nyu3) nien4"
+    assert annotated_reading(entries[5], new_old, heteronyms) == "([新]yu3/[老]nyu3) nien5"
 
 
 def test_rime_single_char_heteronym_annotation_shows_full_pair() -> None:
@@ -556,50 +557,50 @@ def test_word_reading_outside_pair_is_not_substituted() -> None:
         Entry("手", "", "sou1", "", "赣", "", 100, "", "又1"),
         Entry("语", "", "yu3", "", "赣", "", 100, "", "新1"),
         Entry("语", "", "nyu3", "", "赣", "", 100, "", "老1"),
-        Entry("谜语", "", "mi5 xi5", "", "赣", "", 100, "", ""),
+        Entry("谜语", "", "mi6 xi6", "", "赣", "", 100, "", ""),
         Entry("歌手", "", "ge1 xiu1", "", "赣", "", 100, "", ""),
     ]
     new_old, heteronyms = build_new_old(entries)
 
-    assert annotated_reading(entries[4], new_old, heteronyms) == "mi5 xi5"
+    assert annotated_reading(entries[4], new_old, heteronyms) == "mi6 xi6"
     assert annotated_reading(entries[5], new_old, heteronyms) == "ge1 xiu1"
 
 
 def test_neutral_word_annotation_uses_first_matching_pair_only() -> None:
     entries = [
-        Entry("辑", "", "qit6", "", "赣", "", 100, "", "本1"),
-        Entry("辑", "", "jit6", "", "赣", "", 100, "", "又1"),
-        Entry("辑", "", "lap6", "", "赣", "", 100, "", "本2"),
-        Entry("辑", "", "nap6", "", "赣", "", 100, "", "又2"),
-        Entry("逻辑", "", "lo5 qit0", "", "赣", "", 100, "", ""),
+        Entry("辑", "", "qit7", "", "赣", "", 100, "", "本1"),
+        Entry("辑", "", "jit7", "", "赣", "", 100, "", "又1"),
+        Entry("辑", "", "lap7", "", "赣", "", 100, "", "本2"),
+        Entry("辑", "", "nap7", "", "赣", "", 100, "", "又2"),
+        Entry("逻辑", "", "lo6 qit0", "", "赣", "", 100, "", ""),
     ]
     new_old, heteronyms = build_new_old(entries)
     paired_readings = build_paired_readings(entries)
 
-    assert annotated_reading(entries[4], new_old, heteronyms, paired_readings) == "lo5 (qit0/[又]jit0)"
+    assert annotated_reading(entries[4], new_old, heteronyms, paired_readings) == "lo6 (qit0/[又]jit0)"
 
 
 def test_neutral_word_annotation_skips_non_matching_pair() -> None:
     entries = [
-        Entry("辑", "", "lap6", "", "赣", "", 100, "", "本1"),
-        Entry("辑", "", "nap6", "", "赣", "", 100, "", "又1"),
-        Entry("辑", "", "qit6", "", "赣", "", 100, "", "本2"),
-        Entry("辑", "", "jit6", "", "赣", "", 100, "", "又2"),
-        Entry("逻辑", "", "lo5 qit0", "", "赣", "", 100, "", ""),
+        Entry("辑", "", "lap7", "", "赣", "", 100, "", "本1"),
+        Entry("辑", "", "nap7", "", "赣", "", 100, "", "又1"),
+        Entry("辑", "", "qit7", "", "赣", "", 100, "", "本2"),
+        Entry("辑", "", "jit7", "", "赣", "", 100, "", "又2"),
+        Entry("逻辑", "", "lo6 qit0", "", "赣", "", 100, "", ""),
     ]
     new_old, heteronyms = build_new_old(entries)
     paired_readings = build_paired_readings(entries)
 
-    assert annotated_reading(entries[4], new_old, heteronyms, paired_readings) == "lo5 (qit0/[又]jit0)"
+    assert annotated_reading(entries[4], new_old, heteronyms, paired_readings) == "lo6 (qit0/[又]jit0)"
 
 
 def test_rime_entry_codes_stay_within_matching_pair_only() -> None:
     entries = [
-        Entry("还", "", "hat6", "", "赣", "", 100, "", "本1"),
-        Entry("还", "", "hai6", "", "赣", "", 100, "", "又1"),
+        Entry("还", "", "hat7", "", "赣", "", 100, "", "本1"),
+        Entry("还", "", "hai7", "", "赣", "", 100, "", "又1"),
         Entry("还", "", "wan6", "", "赣", "", 100, "", "本2"),
         Entry("还", "", "fan6", "", "赣", "", 100, "", "又2"),
-        Entry("还有", "", "hat6 yiu3", "", "赣", "", 100, "", ""),
+        Entry("还有", "", "hat7 yiu3", "", "赣", "", 100, "", ""),
     ]
     paired_readings = build_paired_readings(entries)
     codes = entry_codes(entries[4], paired_readings)
@@ -617,15 +618,15 @@ def test_rime_subtitle_prefers_newold_over_heteronym_and_keeps_wenbai_nonpaired(
         Entry("横", "", "vang2", "", "赣", "", 100, "", "本2"),
         Entry("横", "", "fang2", "", "赣", "", 100, "", "又2"),
         Entry("横额", "", "vang2 ngak8", "", "赣", "", 100, "", ""),
-        Entry("明", "", "ming5", "", "文", "", 100, "", ""),
-        Entry("明", "", "miang5", "", "白", "", 100, "", ""),
-        Entry("明年", "", "ming5 nien4", "", "文", "", 100, "", ""),
+        Entry("明", "", "ming6", "", "文", "", 100, "", ""),
+        Entry("明", "", "miang6", "", "白", "", 100, "", ""),
+        Entry("明年", "", "ming6 nien5", "", "文", "", 100, "", ""),
     ]
     new_old, heteronyms = build_new_old(entries)
     paired_readings = build_paired_readings(entries)
 
     assert annotated_reading(entries[4], new_old, heteronyms, paired_readings) == "([新]vang2/[老]wang2) ngak8"
-    assert annotated_reading(entries[7], new_old, heteronyms, paired_readings) == "[文]ming5 nien4"
+    assert annotated_reading(entries[7], new_old, heteronyms, paired_readings) == "[文]ming6 nien5"
 
 
 def test_builds_separate_fenni_schema(tmp_path: Path) -> None:
@@ -656,8 +657,8 @@ def test_builds_sinyi_dictionary_with_starred_tone_markers(tmp_path: Path) -> No
     dictionary = (tmp_path / "gannyu_sinyi.dict.yaml").read_text(encoding="utf-8")
     assert counts["entries"] > 0
     assert "切\tGqiêt\t" in dictionary
-    assert "Gqiêt5" not in dictionary
-    assert "Gqiêt5*" not in dictionary
+    assert "Gqiêt7" not in dictionary
+    assert "Gqiêt7*" not in dictionary
     schema = (tmp_path / "gannyu_sinyi.schema.yaml").read_text(encoding="utf-8")
     assert "derive/^Gqiêt$/Fqiet/" in schema
     assert "丝\tGsï\t" in dictionary
@@ -668,7 +669,7 @@ def test_sentence_readings_use_highest_frequency_toned_character_entries() -> No
     _, entries = load_entries("lancong")
     readings = build_preferred_readings(entries)
 
-    assert " ".join(readings[character] for character in "我们嗰") == "ngo3 men4 go0"
+    assert " ".join(readings[character] for character in "我们嗰") == "ngo3 men5 go0"
 
 
 def test_annotation_filter_rebuilds_sentence_readings_and_cleans_internal_marker() -> None:
@@ -813,7 +814,7 @@ def test_xyucuenn_zero_onset_uen_does_not_match_wenn() -> None:
 def test_fi_to_fui_is_one_way_and_lancong_only() -> None:
     for region in active_regions():
         rules = load_rules(RULES_PATH, region)
-        for source in ("fi", "fi1", "fi3", "fi4", "fi5"):
+        for source in ("fi", "fi1", "fi3", "fi5", "fi6"):
             assert ("fui" in normalize(source, rules)) == (region == "lancong")
             assert "fêi" in normalize(source, rules)
             assert "fei" not in normalize(source, rules)
@@ -994,8 +995,8 @@ def test_fungcen_n_l_merger_rule_has_no_n_duplicates() -> None:
         ("奶", "nai3"),
         ("挠", "nau2"),
         ("耐", "nai4"),
-        ("诺", "nok6"),
-        ("弱", "nok6"),
+        ("诺", "nok7"),
+        ("弱", "nok7"),
         ("熔", "nung2"),
         ("难", "nan2"),
     }
@@ -1028,7 +1029,6 @@ def test_scheme2_is_built_from_dictionary_ipa_without_fuzzy_rules(tmp_path: Path
     assert "spellings = {" in display
     assert "tones = {" in display
     assert '["qit"] = "chit"' in display
-    assert '["5"] = "7"' in display
     assert "konny_songau_II" in (tmp_path / "default.custom.yaml").read_text(encoding="utf-8")
 
     fenni_counts = build("fenni", tmp_path)
@@ -1036,9 +1036,11 @@ def test_scheme2_is_built_from_dictionary_ipa_without_fuzzy_rules(tmp_path: Path
     assert not (tmp_path / "konny_fenni_II.schema.yaml").exists()
 
 
-def test_scheme2_tone_map_keeps_starred_subclasses() -> None:
-    tones = transcription.build_tone_map({"tone_classes": {"5*": {"name": "阴入乙"}}})
-    assert tones["5*"] == "7*"
+def test_scheme2_tones_match_scheme1_in_every_region() -> None:
+    for path in sorted((RULES_PATH.parent / "regions").glob("*/region.toml")):
+        config = tomllib.loads(path.read_text(encoding="utf-8"))
+        tones = transcription.build_tone_map(config)
+        assert all(marker == value for marker, value in tones.items()), (path.parent.name, tones)
 
 
 def test_scheme2_build_cache_is_idempotent(tmp_path: Path, capsys) -> None:

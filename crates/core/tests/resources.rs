@@ -38,10 +38,12 @@ fn sinyi_starred_tone_classes_load() {
     let resource =
         load_region_from_manifest(MANIFEST_PATH, "sinyi").expect("sinyi resource should load");
     assert_eq!(resource.config.tone_classes["1*"].name, "阴平乙");
-    assert_eq!(resource.config.tone_classes["4*"].name, "去声乙");
-    assert_eq!(resource.config.tone_classes["5*"].name, "阴入乙");
     assert_eq!(resource.config.tone_classes["2"].name, "阳平");
     assert_eq!(resource.config.tone_classes["3"].name, "上声");
+    assert_eq!(resource.config.tone_classes["5"].name, "阴去");
+    assert_eq!(resource.config.tone_classes["6"].name, "阳去");
+    assert_eq!(resource.config.tone_classes["7*"].name, "阴入乙");
+    assert_eq!(resource.config.tone_classes["8"].name, "阳入");
 }
 
 #[test]
