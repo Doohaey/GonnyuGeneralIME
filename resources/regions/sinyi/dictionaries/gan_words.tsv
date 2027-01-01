@@ -216,15 +216,16 @@
 家公	ka1 kuŋ2	ga1 gung2	jia1 gong1	赣	公公	gong1 gong1	100000		
 家公	ka1 kuŋ1	ga1 gung1	jia1 gong1	赣	公公	gong1 gong1	100000		
 家婆	ka1 pʰo2	ga1 po2	jia1 po2	赣	婆婆	po2 po2	100000		
-亲家公	tɕʰin1 ka1 kuŋ1	qin1 ga1 gung1	qing4 jia1 gong1	赣	亲家公	qing4 jia5 gong1	100000		
-亲家母	tɕʰin1 ka1 mu0	qin1 ga1 mu0	qing4 jia1 mu3	赣	亲家母	qing4 jia5 mu3	120000		
+亲家公	tɕʰin1 ka1 kuŋ1	qin1 ga1 gung1	qing4 jia5 gong1	赣			100000		
+亲家母	tɕʰin1 ka1 mu0	qin1 ga1 mu0	qing4 jia5 mu3	赣			100000		
 崽仔	tsɔi3 tɛ0	zoi3 dê0	zai3 zai3	赣	儿子	er2 zi5	127000		
 孙仔	sun1 tɛ0	sun1 dê0	sun1 zai3	赣	孙子	zhi2 zi5	126096		
 侄女	tʰit8 ȵi3	tit8 ni3	zhi2 nv3	赣	侄子/侄女	zhi2 zi5/zhi2 nv3	125096		
 孙仂	sun1 liəʔ7	sun1 liek7	sun1 le5	赣	侄子	zhi2 zi5	126096		
 丈母	tʰoŋ6 mu0	tong6 mu0	zhang4 mu3	赣	丈母娘	zhang4 mu3 niang2	120000		
 丈人	tʰoŋ6 ȵin1	tong6 nin1	zhang4 ren2	赣	老丈人	lao3 zhang4 ren2	120000		
-兄阿子	ɕiɑŋ1 ŋa0 tsɿ1	xiang1 nga0 zï1	xiong1 a1 zi5	赣	哥哥	ge1 ge1	128000	哥哥	
+兄阿子	ɕiɑŋ1 ŋa0 tsɿ1	xiang1 nga0 zï1	xiong1 a1 zi5	赣	哥哥	ge1 ge5	128000	哥哥	
+哥哥	ko3 ko0	go3 go0	ge1 ge1	赣			127000		
 老弟	lau3 tʰi6	lau3 ti6	lao3 di4	赣	弟弟	di4 di5	127000		
 老弟仔	lau3 tʰi6 tɛ0	lau3 ti6 dê0	lao3 di4 zai3	赣	弟弟	di4 di5	127000		
 妹仔	muɔi6 tɛ0	muoi6 dê0	mei4 zai3	赣	妹妹	mei4 mei5	127000		
@@ -441,16 +442,25 @@
 掇得来	tuot7 tɛʔ0 lai2	duot7 dêk0 lai2	duo1 de5 lai2	赣	端上来	duan1 shang4 lai2	120000		
 挜得去	ŋa6 tɛʔ0 tɕʰiɛ1*	nga6 dêk0 qiê1*	ya4 de5 qu4	赣	硬塞	ying4 sai1	120000		
 挜进去	ŋa6 tɕin5 tɕʰiɛ0	nga6 jin5 qiê0	ya4 jin4 qu4	赣	硬塞进	ying4 sai1 jin4	120000		
+卖不抛	mai6 put7 pʰau1*	mai6 but7 pau1*	mai4 bu4 pao1	赣	卖不掉	mai4 bu4 diao4	120000		
+掷不抛	tiɑŋ5 put7 pʰau1*	diang5 but7 pau1*	zhi4 bu4 pao1	赣	扔不掉	reng1 bu4 diao4	110000		
+甩不抛	sai3 put7 pʰau1*	sai3 but7 pau1*	shuai3 bu4 pao1	赣	扔不掉	shuai3 bu4 diao4	110000		
+装不落	tsoŋ1 put7 loʔ7	zong1 but7 lok7	zhuang1 bu4 luo4	赣	装不下	zhuang1 bu4 xia4	120000		
+兜不落	tɛu1 put7 loʔ7	dêu1 but7 lok7	dou1 bu4 luo4	赣	装不下	zhuang1 bu4 xia4	120000		
+放不落	foŋ5 put7 loʔ7	fong5 but7 lok7	fang4 bu4 luo4	赣	放不下	fang4 bu4 xia4	120000		
+坐不落	tsʰo6 put7 loʔ7	co6 but7 lok7	zuo4 bu4 luo4	赣	坐不下	zuo4 bu4 xia4	120000		
+挤不落	tɕiɛ3 put7 loʔ7	jiê3 but7 lok7	ji3 bu4 luo4	赣	挤不下	ji3 bu4 xia4	120000		
 瞪开	lɛn1 kʰɔi1*	lên1 koi1*	deng4 kai1	赣	睁开	zheng1 kai1	120000		
 劐开	uaʔ7 kʰɔi1*	wak7 koi1*	huo1 kai1	赣	划开	hua2 kai1	120000		
 操到	tsʰau1* tau5	cau1* dau5	cao1 dao4	赣	想着	xiang4 zhe5	106972		
 搣吥	miɛt7 po0	miêt7 bo0	mie4 fou3	赣	掰折	bai1 she2	120000		
 搣开	miɛt7 kʰɔi1*	miêt7 koi1*	mie4 kai1	赣	掰开	bai1 kai1	120000		
 搣断	miɛt7 hɔn3	miêt7 hon3	mie4 duan4	赣	掰断	bai1 duan4	120000		
-䋎到	tan5 tau5	dan5 dau5	zhan4 dao4	赣	展开摊着	zhan3 kai1 tan1 zhe5	127586	袒到/袒哩	
-袒到	tan3 tau5	dan3 dau5	tan3 dao4	赣	展开摊着	zhan3 kai1 tan1 zhe5	127586	袒哩	
-袒哩许里	tan3 li2 hɛ1* li1	dan3 li2 hê1* li1	tan3 li5 xu3 li3	赣	展开摊在那	zhan3 kai1 tan1 zai4 na4	127586		
+䋎到	tan5 tau5	dan5 dau5	zhan4 dao4	赣	展开摊着	zhan3 kai1 tan1 zhe5	127586	袒到	
 䋎起来	tan5 tɕʰi3 lai1	dan5 qi3 lai1	zhan4 qi3 lai2	赣	摊开来	tan1 kai1 lai2	127586	袒起来	
+袒到	tan3 tau5	dan3 dau5	tan3 dao4	赣	展开摊着	zhan3 kai1 tan1 zhe5	127586		
+袒起来	tan3 tɕʰi3 lai2	dan3 qi3 lai2	tan3 qi3 lai2	赣			100000		
+袒哩许里	tan3 li2 hɛ1* li1	dan3 li2 hê1* li1	tan3 li5 xu3 li3	赣	展开摊在那	zhan3 kai1 tan1 zai4 na4	127586		
 撴到	tun5 tau0	dun5 dau0	dun1 dao4	赣	竖着	shu4 zhe5	106972		
 撴哩许里	tun5 li2 hɛ1* li1	dun5 li2 hê1* li1	dun1 li5 xu3 li3	赣	竖在那	shu4 zai4 na4	106972		
 撴起来	tun5 tɕʰi3 lai1	dun5 qi3 lai1	dun1 qi3 lai2	赣	竖起来	shu4 qi3 lai2	106972		
@@ -585,6 +595,7 @@
 斗钱	tɛu5 tɕʰiɛn2	dêu5 qiên2	dou4 qian2	赣	凑钱	cou4 qian2	100000		
 话事	ua5 sɿ6	wa5 sï6	hua4 shi4	赣	说话	shuo1 hua4	129000		
 讲事	koŋ3 sɿ6	gong3 sï6	jiang3 shi4	赣	说事儿	shuo1 shi4 er5	125000		
+讲口压嘴	koŋ3 kʰɛu3 ŋat7 tɕi3	gong3 kêu3 ngat7 ji3	jiang3 kou3 ya1 zui3	赣	顶嘴	ding3 zui3	100000		
 打乱话	ta3 luɔn6 ua6	da3 luon6 wa6	da3 luan4 hua4	赣	胡说	hu2 shuo1	120000		
 榷门	kʰɔʔ7 mun2	kok7 mun2	que4 men2	赣	敲门	qiao1 men2	100000		
 榷毛栗子	kʰɔʔ7 mau2 lit7 tsɿ0	kok7 mau2 lit7 zï0	que4 mao2 li4 zi5	赣	敲脑壳	qiao1 nao3 ke2	100000		
@@ -684,7 +695,8 @@
 乏哩	fat7 li0	fat7 li0	fa2 li5	赣	完了/尽了	wan2 le5/jin4 le5	127285		
 乏了	fat7 liɛu3	fat7 liêu3	fa2 liao3	赣	结束	jie2 shu4	127285		
 乏世	fat7 ɕi5	fat7 xi5	fa2 shi4	赣	绝世	jue2 shi4	100000		
-乏世冇	fat7 ɕi5 mau6	fat7 xi5 mau6	fa2 shi4 mao3	赣	从未	jue2 shi4	100000	从来冇	
+乏世冇	fat7 ɕi5 mau6	fat7 xi5 mau6	fa2 shi4 mao3	赣	从未	cong2 wei4	100000	从来冇	
+从来冇	tɕʰiuŋ2 lai2 mau6	qiung2 lai2 mau6	cong2 lai2 mao3	赣	从未	cong2 wei4	100000		
 好了	hau1* liɛu3	hau1* liêu3	hao3 liao3	赣	结束	jie2 shu4	127285		
 交哩	kau1 li0	gau1 li0	jiao1 li5	赣	做够了/够了	zuo4 gou4 le5/gou4 le5	121000		
 寻交哩	tɕʰin2 kau1 li0	qin2 gau1 li0	xun2 jiao1 li5	赣	找遍了	zhao3 bian4 le5	121090		
@@ -733,7 +745,7 @@
 你埋人	ȵi1 mai2 ȵin2	ni1 mai2 nin2	ni3 mai2 ren2	赣	你妈的	ni3 ma1 de5	125000		
 你俚埋人	ȵi3 li2 mai2 ȵin2	ni3 li2 mai2 nin2	ni3 li2 mai2 ren2	赣	你们妈的	ni3 men5 ma1 de5	125000		
 佢俚埋人	kɛ3 li2 mai2 ȵin2	gê3 li2 mai2 nin2	qu2 li2 mai2 ren2	赣	他们妈的	ta1 men5 ma1 de5	125000		
-去死	tɕʰiɛ1* sɿ3	qiê1* sï3	qu4 si3	赣			125000		
+去死	tɕʰiɛ5 sɿ3	qiê5 sï3	qu4 si3	赣			125000		
 埋吥	mai2 po0	mai2 bo0	mai2 fou3	赣	死掉	si3 diao4	125000	死吥	
 埋吥去	mai2 po0 tɕʰiɛ1*	mai2 bo0 qiê1*	mai2 fou3 qu4	赣	死掉去	si3 diao4 qu4	125000	死吥去	
 埋吥	mai2 pau0	mai2 bau0	mai2 fou3	赣	死掉	si3 diao4	125000		
@@ -752,12 +764,18 @@
 死西	sɿ3 ɕi0	sï3 xi0	si3 xi1	赣	完蛋	wan2 dan4	100000		
 你死西	ȵi1 sɿ3 ɕi0	ni1 sï3 xi0	ni3 si3 xi3	赣	你妈的	ni3 ma1 de5	125000		
 你俚死西	ȵi1 li2 sɿ3 ɕi0	ni1 li2 sï3 xi0	ni3 li2 si3 xi3	赣	你们妈的	ni3 men5 ma1 de5	125000		
-倒灶	tau3 tsau5	dau3 zau5	dao3 zao4	赣	麻烦/垮台	ma2 fan2/kua3 tai2	120000		
+倒灶	tau3 tsau5	dau3 zau5	dao3 zao4	赣	出事/垮台	chu1 shi4/kua3 tai2	120000		
+狗屁倒灶	kɛu3 pʰi5 tau3 tsau5	gêu3 pi5 dau3 zau5	gou3 pi4 dao3 zao4	赣	乱七八糟/一团糟	luan4 qi1 ba1 zao1/yi1 tuan2 zao1	110000		
 屋里倒灶	uʔ7 li1 tau3 tsau5	wuk7 li1 dau3 zau5	wu1 li3 dao3 zao4	赣	家里败落	jia1 li3 bai4 luo4	120000		
 你俚倒灶	ȵi3 li2 tau3 tsau5	ni3 li2 dau3 zau5	ni3 li2 dao3 zao4	赣	你家败落	ni3 jia1 bai4 luo4	125000		
+结赖	tɕiɛt7 lai6	jiêt7 lai6	jie2 lai4	赣	麻烦/不利索	ma2 fan4/bu4 li4 suo5	130000		
+结结赖赖	tɕiɛt7 tɕiɛt7 lai6 lai6	jiêt7 jiêt7 lai6 lai6	jie2 jie2 lai4 lai4	赣	非常麻烦/拖泥带水	fei1 chang2 ma2 fan4/tuo1 ni2 dai4 shui3	120000		
 倒楣	tau3 mi2	dau3 mi2	dao3 mei2	赣	不顺利/气运差	bu4 shun4 li4/qi4 yun4 cha4	120000		
 倒哩灶	tau3 li0 tsau5	dau3 li0 zau5	dao3 li5 zao4	赣	出了麻烦/垮了台	chu1 le5 ma2 fan2/kua3 le5 tai2	120000		
 倒哩楣	tau3 li0 mi2	dau3 li0 mi2	dao3 li5 mei2	赣	倒了楣/气运差	dao3 le5 mei2/qi4 yun4 cha4	120000		
+嚂佢	kan1 kɛ1	gan1 gê1	lan4 qu2	赣	叫他	jiao4 ta1	125000		
+嚂你	kan1 ȵi1	gan1 ni1	lan4 ni3	赣	叫你	jiao4 ni3	125000		
+嚂我	kan1 ŋo1	gan1 ngo1	lan4 wo3	赣	叫我	jiao4 wo3	125000		
 下仔	a0 tɛ0	a0 dê0	xia4 zai3	赣	下/下子	xia4/xia4 zi5	122000		
 一下仔	it7 ha1* tɛ0	yit7 ha1* dê0	yi1 xia4 zai3	赣	一下子	yi1 xia4 zi5	122000		
 吔仔	ia0 tɛ0	ya0 dê0	ye1 zai3	白	一会儿	yi1 hui4 er5	120000		
@@ -796,7 +814,7 @@
 墓脑仔	mu6 lau1 tɛ0	mu6 lau1 dê0	mu4 nao3 zai3	赣	坟墓	fen2 mu4	120000		
 劈柴	pʰaʔ7* tɕʰiai2	pak7* qiai2	pi3 chai2	赣	干柴	gan1 chai2	120907		
 衫袖	san1 tɕʰiu6	san1 qiu6	shan1 xiu4	赣	衣袖	yi1 xiu4	124979		
-衫袖	sa1 tɕʰiu6	sa1 qiu6	shan1 xiu4	赣	衣袖	yi1 xiu4	124979		
+衫袖	sa1 tɕʰiu6	sa1 qiu6	shan1 xiu4	赣	衣袖	yi1 xiu4	124979		又1
 衣裳	i1 soŋ0	yi1 song0	yi1 shang5	赣	衣服	yi1 fu5	124500		
 褂仔	kua5 tɛ0	gua5 dê0	gua4 zi5	赣	外套	wai4 tao4	125000		
 褡仔	tat7 tɛ0	dat7 dê0	da2 zi5	赣	背心	bei4 xin1	125000		
@@ -968,7 +986,7 @@
 零生	liɑŋ2 sɑŋ0	liang2 sang0	ling2 sheng1	赣	零食	ling2 shi2	100000		
 霉豆腐	mi1 hɛu6 u0	mi1 hêu6 wu0	mei2 dou4 fu5	赣	腐乳	fu3 ru3	120000		
 啥么	sa2 ma0	sa2 ma0	sha2 me5	赣	什么	shen2 me5	125163		又1
-田埂	tʰiɛn2 koŋ1	tiên2 gong1	tian2 geng3	赣	田埂/田地	tian2 geng3/tian2 di4	128553		
+田埂	tʰiɛn2 koŋ1	tiên2 gong1	tian2 geng3	赣	田地	tian2 di4	128553		
 埂里	koŋ1 li1	gong1 li1	geng3 li3	赣	田地里	tian2 di4 li3	128553		
 许个	hɛ3 ko5	hê3 go5	xu3 ge4	赣	那个	na4 ge4	126269		
 许尐	hɛ3 tɕit7	hê3 jit7	xu3 jie2	赣	那些	na4 xie1	127586		
@@ -1280,7 +1298,6 @@
 发射	fat7 sa6	fat7 sa6	fa1 she4	赣			120000		
 将军	tɕioŋ1 tɕiun1	jiong1 jiun1	jiang1 jun1	赣			110000		
 尊重	tsun1 tʰuŋ6	zun1 tung6	zun1 zhong4	赣			120000		
-少年	sɛu5 ȵiɛn2	sêu5 niên2	shao4 nian2	赣			120000		
 尔尔	ɵ3 ɵ3	eo3 eo3	er3 er3	赣			120000		
 品尝	pʰin3 soŋ2	pin3 song2	pin3 chang2	官			105000		
 尤其	iu2 tɕʰi2	yiu2 qi2	you2 qi2	官			145000		
@@ -1329,7 +1346,7 @@
 转弯	tuɔn5 uan1	duon5 wan1	zhuan4 wan1	赣			120000		
 弯转	uan1 tuɔn3	wan1 duon3	wan1 zhuan3	赣			120000		
 弱势	ȵioʔ7 ɕi6	niok7 xi6	ruo4 shi4	赣			120000		
-弱小	ȵioʔ7 sɛu3	niok7 sêu3	ruo4 xiao3	官			120000		
+弱小	ȵioʔ7 sɛu3	niok7 sêu3	ruo4 xiao3	赣			120000		
 强弱	tɕʰioŋ2 ȵioʔ7	qiong2 niok7	qiang2 ruo4	赣			120000		
 强迫	tɕioŋ3 pɛʔ7	jiong3 bêk7	qiang3 po4	官			120000		
 勉强	miɛn3 tɕioŋ3	miên3 jiong3	mian3 qiang3	赣			120000		
@@ -1343,18 +1360,18 @@
 形式	ɕin2 səʔ7	xin2 sek7	xing2 shi4	赣			145000		
 彩色	tsʰɔi3 sɛʔ7	coi3 sêk7	cai3 se4	赣			120000		
 色彩	sɛʔ7 tsʰɔi3	sêk7 coi3	se4 cai3	赣			120000		
-影响	in3 ɕioŋ3	yin3 xiong3	ying3 xiang3	官			120000		
+影响	in3 ɕioŋ3	yin3 xiong3	ying3 xiang3	赣			120000		
 服役	fuʔ7 yt7	fuk7 yut7	fu2 yi4	赣			120000		
 兵役	pin1 yt7	bin1 yut7	bing1 yi4	赣			120000		
 徭役	iɛu2 yt7	yêu2 yut7	yao2 yi4	赣			120000		
 彻底	tʰɛt7* ti3	têt7* di3	che4 di3	赣			120000		
-此起彼伏	tsʰɿ3 tɕʰi3 pʰi6 fuʔ7	cï3 qi3 pi6 fuk7	ci3 qi3 bi3 fu5	官			120000		
+此起彼伏	tsʰɿ3 tɕʰi3 pʰi6 fuʔ7	cï3 qi3 pi6 fuk7	ci3 qi3 bi3 fu5	赣			120000		
 征收	tɪn1 sɪu1	den1 seu1	zheng1 shou1	赣			120000		
 等待	tɛn3 tʰɔi6	dên3 toi6	deng3 dai4	赣			120000		
 律师	lit7 sɿ1	lit7 sï1	lv4 shi1	赣			120000		
 徒劳	tʰu2 lau2	tu2 lau2	tu2 lao2	官			120000		
 微型	uəi1 ɕin2	wui1 xin2	wei1 xing2	官			120000		
-微型计算机	uəi1 ɕin2 tɕi5 suɔn5 tɕi1	wui1 xin2 ji5 suon5 ji1	wei1 xing2 ji4 suan4 ji1	官			120000		
+微型计算机	uəi1 ɕin2 tɕi5 suɔn5 tɕi1	wui1 xin2 ji5 suon5 ji1	wei1 xing2 ji4 suan4 ji1	赣			120000		
 德国	tɛʔ7 kuɛʔ7	dêk7 guêk7	de2 guo2	赣			124589		
 妒忌	tu5 tɕʰi6	du5 qi6	du4 ji4	赣			125000		
 忌讳	tɕʰi6 fəi5	qi6 fei5	ji4 hui4	赣			125000		
@@ -1511,6 +1528,8 @@
 瞄准镜	miɛu2 tun3 tɕiɑŋ5	miêu2 dun3 jiang5	miao2 zhun3 jing4	官			120000		
 瞌睡	kʰɔt7* suəi6	kot7* suei6	ke1 shui4	官			120000		
 打地	ta3 tʰi6	da3 ti6	da3 di4	赣	种地	zhong4 di4	120000		
+作地	tsoʔ7 tʰi6	zok7 ti6	zuo4 di4	赣	种地	zhong4 di4	120000		
+作田	tsoʔ7 tʰiɛn2	zok7 tiên2	zuo4 tian2	赣	种田	zhong4 tian2	120000		
 种谷	tuŋ3 kuʔ7	dung3 guk7	zhong3 gu3	赣	种子	zhong3 zi5	120000		
 谷种	kuʔ7 tuŋ3	guk7 dung3	gu3 zhong3	赣	种子	zhong3 zi5	120000		
 插秧	tsʰat7* ioŋ1	cat7* yong1	cha1 yang1	赣			120000		
@@ -1544,8 +1563,12 @@
 辞职	sɿ2 təʔ7	sï2 dek7	ci2 zhi2	赣			120000		
 聒噪	kuɛt7 tsau5	guêt7 zau5	guo1 zao4	赣			100000		
 聚会	tɕʰi6 fəi6	qi6 fei6	ju4	赣			115000		
-肚肚	tu3 tu0	du3 du0	du4 du4	赣	肚子	du4 zi5	120000		
+肚肚	tu3 tu0	du3 du0	du4 du4	赣	肚子/胃	du4 zi5/wei4	120000		
 肚子	tu3 tsɿ0	du3 zï0	du4 zi5	赣			120000		
+牛肚	ȵiu2 tu3	niu2 du3	niu2 du3	赣			120000		
+猪肚	tɕy1 tu3	jyu1 du3	zhu1 du3	赣			120000		
+羊肚	ioŋ2 tu3	yong2 du3	yang2 du3	赣			120000		
+鸡胗	tɕi1 tɕʰin1*	ji1 qin1*	ji1 zhen1	赣			120000		
 不肯	put7 kʰɛn3	but7 kên3	bu4 ken3	赣			120000		
 背到	pi1 tau5	bi1 dau5	bei1 dao4	赣	背着	bei1 zhe5	120000	揹到	
 揹到	pi1 tau5	bi1 dau5	bei1 dao4	赣	背着	bei1 zhe5	120000		
@@ -1579,9 +1602,9 @@
 豁口	yɔt7 kʰɛu3	yuot7 kêu3	huo4 kou3	赣	缺口	que1 kou3	90000		
 马镫	ma3 tɛn5	ma3 dên5	ma3 deng4	官			120000		
 镫骨	tɛn5 kuət7	dên5 guet7	deng4 gu3	官			120000		
-火镬	fo3 uo1	fo3 wo1	huo3 huo4	赣	火锅	huo3 guo1	72695		
-炒镬	tsʰau3 uoʔ7	cau3 wok7	chao3 huo4	赣	炒锅	chao3 guo1	72695		
-镬里	uoʔ7 li1	wok7 li1	huo4 li3	赣	锅里	guo1 li3	72695		
+火镬	fo3 uo1	fo3 wo1	huo3 huo4	赣			72695	火锅	
+炒镬	tsʰau3 uoʔ7	cau3 wok7	chao3 huo4	赣			72695	炒锅	
+镬里	uoʔ7 li1	wok7 li1	huo4 li3	赣			72695	锅里	
 镰刀	liɛn2 tau1	liên2 dau1	lian2 dao1	赣			120000		
 蛮长	man2 tʰoŋ2	man2 tong2	man2 chang2	赣	个子高	ge4 zi5 gao1	120000		
 长大	tʰoŋ2 hai6	tong2 hai6	chang2 da4	赣	高大	gao1 da4	120000		
@@ -1634,7 +1657,7 @@
 档案	toŋ5 ŋɔn5	dong5 ngon5	dang4 an4	官			100000		
 橱柜	tɕʰy1* kʰui6	qyu1* kui6	chu2 gui4	赣			100000		
 毕业	pit7 ȵiɛt7	bit7 niêt7	bi4 ye4	赣			120000		
-汕头	sɛn5 tʰɛu2	sên5 têu2	shan4 tou2	赣			90000		
+汕头	san5 tʰɛu2	san5 têu2	shan4 tou2	赣			90000		
 沕水	mi1 sui3	mi1 sui3	mi4 shui3	赣	潜水	qian2 shui3	120000		
 沕咕	mi1 ku1	mi1 gu1	mi4 gu1	白	潜水	qian2 shui3	120000		
 沥干	liəʔ7 kɔn1	liek7 gon1	li4 gan1	赣			120000		
@@ -1690,3 +1713,4 @@
 鞋仔	hai1* tɛ0	hai1* dê0	xie2 zai3	赣	鞋子	xie2 zi5	120000		
 玻璃	po1 li1	bo1 li1	bo1 li2	赣			120000		
 个啊	ko0 a1	go0 a1	ge4 a5	赣	的啊	de5 a1	100000		
+穑诞	saʔ7 tʰan6	sak7 tan6	se4 dan4	赣			100000		
